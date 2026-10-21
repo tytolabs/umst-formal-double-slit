@@ -73,12 +73,10 @@ Static visual surrogate.
   - [3.3 Acting sibling](#33-acting-sibling)
   - [3.4 Time / provenance](#34-time--provenance)
 - [§4 Layout](#4-layout)
-- [§5 Surfaces & verification layers](#5-surfaces--verification-layers)
-  - [Lean modules (52 lakefile roots)](#5-surfaces--verification-layers)
+- [§5 Surfaces & verification layers](#5-surfaces--verification-layers) ([Lean modules (52 lakefile roots)](#5-surfaces--verification-layers))
 - [Machine-checked scope](#machine-checked-scope)
 - [§6 Usage](#6-usage)
-- [§7 Cross-language verification](#7-cross-language-verification)
-  - [Downstream manifold integration](#downstream-manifold-integration)
+- [§7 Cross-language verification](#7-cross-language-verification) ([Downstream manifold integration](#downstream-manifold-integration))
 - [§8 Documentation hub](#8-documentation-hub)
 - [§9 Agent protocol](#9-agent-protocol)
   - [9.1 Shared stack](#91-shared-stack)
@@ -595,7 +593,7 @@ Measurement is irreversible. The compiler confirms it. The second law confirmed 
 
 **Explicitly outside scope:**
 - Full quantum derivation from Schrödinger dynamics (partial spatial coverage in `sim/`)
-- Empirical laboratory verification (the formal chain is complete; experimental confirmation is separate work)
+- Empirical laboratory verification, separate from the complete formal chain
 - Arbitrary multi-Kraus CPTP data-processing inequality as a single headline theorem
 
 ---
@@ -675,7 +673,7 @@ to the table in `umst-formal`, regenerate in both repositories, and build.
 
 Where these constants enter the second law:
 
-- k_B: under the second law in SI form, erasing one bit at temperature T costs at least k_B T ln 2 joules (Constants.SIBridge.landauerBoundSI), and the bound is attained (LandauerLaw.SecondLaw_landauerTight, in units of k_B).
+k_B: under the second law in SI form, erasing one bit at temperature T costs at least k_B T ln 2 joules (Constants.SIBridge.landauerBoundSI), and the bound is attained (LandauerLaw.SecondLaw_landauerTight, in units of k_B).
 
 Values marked ≈ are shown to twelve significant digits; the modules hold them as exact rationals.
 <!-- constants:end -->
@@ -806,7 +804,7 @@ Results, findings and follow-up items.
 
 - **Observation is continuous payment** — the PMIC / Englert curve is machine-checked: partial which-path extraction destroys interference proportionally, not as a binary switch.
 - **Landauer + complementarity close** — density matrices → Kraus channels → diagonal von Neumann entropy → cost–coherence identity, with the second law as one explicit hypothesis (`SecondLaw`).
-- **Multi-language mirrors with distinct roles** — Lean is authoritative; Haskell/Coq/Agda/Python support verification and pedagogy without substituting for `lake build` (see §7).
+- **Multi-language mirrors with distinct roles** — the authority is Lean, while Haskell/Coq/Agda/Python support verification and pedagogy without substituting for `lake build` (see §7).
 
 ### Findings
 
