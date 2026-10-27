@@ -673,7 +673,7 @@ to the table in `umst-formal`, regenerate in both repositories, and build.
 
 Where these constants enter the second law:
 
-k_B: under the second law in SI form, erasing one bit at temperature T costs at least k_B T ln 2 joules (Constants.SIBridge.landauerBoundSI), and the bound is attained (LandauerLaw.SecondLaw_landauerTight, in units of k_B).
+- k_B: under the second law in SI form, erasing one bit at temperature T costs at least k_B T ln 2 joules (Constants.SIBridge.landauerBoundSI), and the bound is attained (LandauerLaw.SecondLaw_landauerTight, in units of k_B).
 
 Values marked ≈ are shown to twelve significant digits; the modules hold them as exact rationals.
 <!-- constants:end -->
