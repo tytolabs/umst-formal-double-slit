@@ -363,3 +363,38 @@ Proof.
   pose proof kB_pos. pose proof (EpistemicMI_le_ln2 p rho).
   apply Rmult_le_compat_l; [apply Rmult_le_pos; lra | lra].
 Qed.
+
+(* ------------------------------------------------------------------ *)
+(*  A history of repeated which-path readouts                          *)
+(* ------------------------------------------------------------------ *)
+
+(** The states left by repeating the which-path readout: rho, then the channel applied k times. *)
+Fixpoint whichPathRollout (rho : DensityMatrix2) (k : nat) : DensityMatrix2 :=
+  match k with
+  | O => rho
+  | S k' => whichPathApply (whichPathRollout rho k')
+  end.
+
+(** The cost of n which-path readouts on the rollout states. *)
+Fixpoint historyCostWhichPath (rho : DensityMatrix2) (n : nat) (T : R) : R :=
+  match n with
+  | O => 0
+  | S n' => historyCostWhichPath rho n' T + measurementCost whichPathProbe (whichPathRollout rho n') T
+  end.
+
+(** Every repetition of the which-path readout costs what the first one did. *)
+Lemma measurementCost_whichPathRollout (rho : DensityMatrix2) (T : R) (k : nat) :
+  measurementCost whichPathProbe (whichPathRollout rho k) T = measurementCost whichPathProbe rho T.
+Proof. induction k as [| k IH]; [reflexivity |]. simpl. exact IH. Qed.
+
+(** Repeating the which-path readout n times costs n times the first readout: the first look decoheres the state
+    and later looks are charged in full, though they read only what the first recorded. *)
+Theorem historyCost_whichPath_repeat (rho : DensityMatrix2) (n : nat) (T : R) :
+  historyCostWhichPath rho n T = INR n * measurementCost whichPathProbe rho T.
+Proof.
+  induction n as [| n IH].
+  - simpl. ring.
+  - change (historyCostWhichPath rho (S n) T) with
+      (historyCostWhichPath rho n T + measurementCost whichPathProbe (whichPathRollout rho n) T).
+    rewrite IH, measurementCost_whichPathRollout, S_INR. ring.
+Qed.

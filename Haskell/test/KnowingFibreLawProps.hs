@@ -252,6 +252,19 @@ prop_measurementCost_le_landauerBitEnergy :: PathProbe -> Property
 prop_measurementCost_le_landauerBitEnergy p = forAll genPathQubit $ \q -> forAll genTemp $ \t ->
   leTol (measurementCost p q t) (landauerBitEnergy t)
 
+-- | The Lüders which-path channel: the Born weights kept, the coherence removed.
+whichPathApply :: PathQubit -> PathQubit
+whichPathApply q = q { coherence = 0 }
+
+-- | The cost of n which-path readouts on the states the channel leaves.
+historyCostWhichPath :: Int -> PathQubit -> Double -> Double
+historyCostWhichPath n q t = sum [measurementCost WhichPathProbe (iterate whichPathApply q !! k) t | k <- [0 .. n - 1]]
+
+-- | Repeating the which-path readout n times costs n times the first readout.
+prop_historyCost_whichPath_repeat :: Property
+prop_historyCost_whichPath_repeat = forAll genPathQubit $ \q -> forAll genTemp $ \t -> forAll (choose (0, 20)) $ \n ->
+  eqTol (historyCostWhichPath n q t) (fromIntegral n * measurementCost WhichPathProbe q t)
+
 checks :: [(String, Property)]
 checks =
   [ ("shannonEntropy_pathBornDist", prop_shannonEntropy_pathBornDist)
@@ -281,6 +294,7 @@ checks =
   , ("measure_then_erase_no_net_work", prop_measure_then_erase_no_net_work)
   , ("resetProcess_of_secondLaw", prop_resetProcess_of_secondLaw)
   , ("measurementCost_le_landauerBitEnergy", property prop_measurementCost_le_landauerBitEnergy)
+  , ("historyCost_whichPath_repeat", prop_historyCost_whichPath_repeat)
   ]
 
 main :: IO ()

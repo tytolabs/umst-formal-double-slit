@@ -26,6 +26,7 @@ open import Data.Rational.Properties
          <-irrefl; ≤-<-trans; nonNegative⁻¹; nonNeg*nonNeg⇒nonNeg;
          +-assoc; +-comm; +-identityˡ; +-identityʳ; +-inverseʳ; neg-distrib-+;
          *-assoc; *-comm; *-identityˡ; *-zeroˡ; *-distribˡ-+; *-distribʳ-+; neg-distribʳ-*)
+open import Data.Nat using (ℕ; zero; suc)
 open import Data.Product using (_×_; _,_)
 open import Data.Empty using (⊥-elim)
 open import Relation.Binary.Definitions using (tri<; tri≈; tri>)
@@ -409,3 +410,30 @@ fringeVisibility-whichPath-apply ρ = refl
 
 measurementCost-le-landauerBitEnergy : ∀ L p ρ kT → 0ℚ ≤ kT → measurementCost L p ρ kT ≤ landauerBitEnergy L kT
 measurementCost-le-landauerBitEnergy L p ρ kT hk = mono-kT kT hk (EpistemicMI-le-ln2 L p ρ)
+
+-- A history of repeated which-path readouts: the states left by the channel, and the cost of n readouts on them.
+whichPathRollout : DensityMatrix2 → ℕ → DensityMatrix2
+whichPathRollout ρ zero = ρ
+whichPathRollout ρ (suc k) = whichPathApply (whichPathRollout ρ k)
+
+historyCostWhichPath : PathLog → DensityMatrix2 → ℕ → ℚ → ℚ
+historyCostWhichPath L ρ zero kT = 0ℚ
+historyCostWhichPath L ρ (suc n) kT = historyCostWhichPath L ρ n kT + measurementCost L whichPathProbe (whichPathRollout ρ n) kT
+
+-- n copies of a cost, added.
+copies : ℕ → ℚ → ℚ
+copies zero c = 0ℚ
+copies (suc n) c = copies n c + c
+
+-- Every repetition of the which-path readout costs what the first one did.
+measurementCost-whichPathRollout : ∀ L ρ k kT →
+  measurementCost L whichPathProbe (whichPathRollout ρ k) kT ≡ measurementCost L whichPathProbe ρ kT
+measurementCost-whichPathRollout L ρ zero kT = refl
+measurementCost-whichPathRollout L ρ (suc k) kT = measurementCost-whichPathRollout L ρ k kT
+
+-- Repeating the which-path readout n times costs n copies of the first readout.
+historyCost-whichPath-repeat : ∀ L ρ n kT →
+  historyCostWhichPath L ρ n kT ≡ copies n (measurementCost L whichPathProbe ρ kT)
+historyCost-whichPath-repeat L ρ zero kT = refl
+historyCost-whichPath-repeat L ρ (suc n) kT =
+  cong₂ _+_ (historyCost-whichPath-repeat L ρ n kT) (measurementCost-whichPathRollout L ρ n kT)

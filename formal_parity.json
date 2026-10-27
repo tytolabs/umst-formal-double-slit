@@ -1402,6 +1402,30 @@
    }
   },
   {
+   "id": "knowing.historyCost_whichPath_repeat",
+   "statement": "repeating the which-path readout n times costs n times the first readout: the first look decoheres the state and every later look, which reads only what the first recorded, is charged in full (against umst-formal conditionalInformation.readout_conditional_zero, by which such a re-read carries zero conditional information)",
+   "lean": {
+    "name": "historyCost_whichPath_repeat",
+    "file": "Lean/MeasurementCost.lean"
+   },
+   "coq": {
+    "name": "historyCost_whichPath_repeat",
+    "file": "Coq/KnowingFibreLaw.v"
+   },
+   "agda": {
+    "name": "historyCost-whichPath-repeat",
+    "file": "Agda/KnowingFibreLaw.agda"
+   },
+   "haskell": {
+    "name": "\"historyCost_whichPath_repeat\"",
+    "file": "Haskell/test/KnowingFibreLawProps.hs"
+   },
+   "second_law": {
+    "class": "disconnected",
+    "reason": "a sum of the readout costs over the which-path rollout, proved from the definition of the cost and the channel keeping the Born weights, without a SecondLaw case; each summand is bounded under the measure-feedback case by knowing.law.readoutCost_le_landauerBitEnergy_of_secondLaw"
+   }
+  },
+  {
    "id": "learning.evidenceBits_cost_ge",
    "statement": "a verification is an observation: resetting its record of b evidence bits under the erase case costs at least b k_B T ln 2 (Lean through umst-formal CostOfInformation.bitErasure_cost; Coq and Agda carry the record's b ln 2 nats as the entropy the erase case removes)",
    "lean": {
