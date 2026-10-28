@@ -7,4 +7,5 @@ DensityStateSpec.v
 ComplementaritySpec.v
 VonNeumannEntropySpec.v
 KnowingFibreLaw.v
+EpistemicGalois.v
 Learning/EvidenceCost.v
