@@ -14,19 +14,23 @@
    "statement": "the capacity of a subshell: 2(2l + 1) electrons",
    "lean": {
     "name": "capacity",
-    "file": "Lean/Chem/GroundStates.lean"
+    "file": "Lean/Chem/GroundStates.lean",
+    "twin_kind": "Spec"
    },
    "coq": {
     "name": "capacity",
-    "file": "Coq/Chem/GroundStates.v"
+    "file": "Coq/Chem/GroundStates.v",
+    "twin_kind": "Spec"
    },
    "agda": {
     "name": "capacity",
-    "file": "Agda/Chem/GroundStates.agda"
+    "file": "Agda/Chem/GroundStates.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "capacity",
-    "file": "Haskell/src/UMST/Chem/GroundStates.hs"
+    "file": "Haskell/src/UMST/Chem/GroundStates.hs",
+    "twin_kind": "Spec"
    },
    "second_law": {
     "class": "chemistry data",
@@ -38,19 +42,23 @@
    "statement": "the one-electron states of a subshell",
    "lean": {
     "name": "states",
-    "file": "Lean/Chem/GroundStates.lean"
+    "file": "Lean/Chem/GroundStates.lean",
+    "twin_kind": "Spec"
    },
    "coq": {
     "name": "states",
-    "file": "Coq/Chem/GroundStates.v"
+    "file": "Coq/Chem/GroundStates.v",
+    "twin_kind": "Spec"
    },
    "agda": {
     "name": "states",
-    "file": "Agda/Chem/GroundStates.agda"
+    "file": "Agda/Chem/GroundStates.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "states",
-    "file": "Haskell/src/UMST/Chem/GroundStates.hs"
+    "file": "Haskell/src/UMST/Chem/GroundStates.hs",
+    "twin_kind": "Spec"
    },
    "second_law": {
     "class": "chemistry data",
@@ -62,19 +70,23 @@
    "statement": "the capacity of shell n: the sum of its subshells",
    "lean": {
     "name": "shellCapacity",
-    "file": "Lean/Chem/GroundStates.lean"
+    "file": "Lean/Chem/GroundStates.lean",
+    "twin_kind": "Spec"
    },
    "coq": {
     "name": "shellCapacity",
-    "file": "Coq/Chem/GroundStates.v"
+    "file": "Coq/Chem/GroundStates.v",
+    "twin_kind": "Spec"
    },
    "agda": {
     "name": "shellCapacity",
-    "file": "Agda/Chem/GroundStates.agda"
+    "file": "Agda/Chem/GroundStates.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "shellCapacity",
-    "file": "Haskell/src/UMST/Chem/GroundStates.hs"
+    "file": "Haskell/src/UMST/Chem/GroundStates.hs",
+    "twin_kind": "Spec"
    },
    "second_law": {
     "class": "chemistry data",
@@ -86,19 +98,23 @@
    "statement": "the Madelung rank of a subshell: n + l, then n",
    "lean": {
     "name": "madelungRank",
-    "file": "Lean/Chem/GroundStates.lean"
+    "file": "Lean/Chem/GroundStates.lean",
+    "twin_kind": "Spec"
    },
    "coq": {
     "name": "madelungRank",
-    "file": "Coq/Chem/GroundStates.v"
+    "file": "Coq/Chem/GroundStates.v",
+    "twin_kind": "Spec"
    },
    "agda": {
     "name": "madelungRank",
-    "file": "Agda/Chem/GroundStates.agda"
+    "file": "Agda/Chem/GroundStates.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "madelungRank",
-    "file": "Haskell/src/UMST/Chem/GroundStates.hs"
+    "file": "Haskell/src/UMST/Chem/GroundStates.hs",
+    "twin_kind": "Spec"
    },
    "second_law": {
     "class": "chemistry data",
@@ -110,19 +126,23 @@
    "statement": "the subshells in Madelung order",
    "lean": {
     "name": "madelungOrder",
-    "file": "Lean/Chem/GroundStates.lean"
+    "file": "Lean/Chem/GroundStates.lean",
+    "twin_kind": "Spec"
    },
    "coq": {
     "name": "madelungOrder",
-    "file": "Coq/Chem/GroundStates.v"
+    "file": "Coq/Chem/GroundStates.v",
+    "twin_kind": "Spec"
    },
    "agda": {
     "name": "madelungOrder",
-    "file": "Agda/Chem/GroundStates.agda"
+    "file": "Agda/Chem/GroundStates.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "madelungOrder",
-    "file": "Haskell/src/UMST/Chem/GroundStates.hs"
+    "file": "Haskell/src/UMST/Chem/GroundStates.hs",
+    "twin_kind": "Spec"
    },
    "second_law": {
     "class": "chemistry data",
@@ -134,19 +154,23 @@
    "statement": "filling subshells in order with z electrons",
    "lean": {
     "name": "fill",
-    "file": "Lean/Chem/GroundStates.lean"
+    "file": "Lean/Chem/GroundStates.lean",
+    "twin_kind": "Spec"
    },
    "coq": {
     "name": "fill",
-    "file": "Coq/Chem/GroundStates.v"
+    "file": "Coq/Chem/GroundStates.v",
+    "twin_kind": "Spec"
    },
    "agda": {
     "name": "fill",
-    "file": "Agda/Chem/GroundStates.agda"
+    "file": "Agda/Chem/GroundStates.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "fill",
-    "file": "Haskell/src/UMST/Chem/GroundStates.hs"
+    "file": "Haskell/src/UMST/Chem/GroundStates.hs",
+    "twin_kind": "Spec"
    },
    "second_law": {
     "class": "chemistry data",
@@ -158,19 +182,23 @@
    "statement": "the Madelung prediction of a ground state",
    "lean": {
     "name": "madelung",
-    "file": "Lean/Chem/GroundStates.lean"
+    "file": "Lean/Chem/GroundStates.lean",
+    "twin_kind": "Spec"
    },
    "coq": {
     "name": "madelung",
-    "file": "Coq/Chem/GroundStates.v"
+    "file": "Coq/Chem/GroundStates.v",
+    "twin_kind": "Spec"
    },
    "agda": {
     "name": "madelung",
-    "file": "Agda/Chem/GroundStates.agda"
+    "file": "Agda/Chem/GroundStates.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "madelung",
-    "file": "Haskell/src/UMST/Chem/GroundStates.hs"
+    "file": "Haskell/src/UMST/Chem/GroundStates.hs",
+    "twin_kind": "Spec"
    },
    "second_law": {
     "class": "chemistry data",
@@ -182,19 +210,23 @@
    "statement": "the electron count of a configuration",
    "lean": {
     "name": "electrons",
-    "file": "Lean/Chem/GroundStates.lean"
+    "file": "Lean/Chem/GroundStates.lean",
+    "twin_kind": "Spec"
    },
    "coq": {
     "name": "electrons",
-    "file": "Coq/Chem/GroundStates.v"
+    "file": "Coq/Chem/GroundStates.v",
+    "twin_kind": "Spec"
    },
    "agda": {
     "name": "electrons",
-    "file": "Agda/Chem/GroundStates.agda"
+    "file": "Agda/Chem/GroundStates.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "electrons",
-    "file": "Haskell/src/UMST/Chem/GroundStates.hs"
+    "file": "Haskell/src/UMST/Chem/GroundStates.hs",
+    "twin_kind": "Spec"
    },
    "second_law": {
     "class": "chemistry data",
@@ -206,19 +238,23 @@
    "statement": "no subshell holds more than its capacity",
    "lean": {
     "name": "withinCapacity",
-    "file": "Lean/Chem/GroundStates.lean"
+    "file": "Lean/Chem/GroundStates.lean",
+    "twin_kind": "Spec"
    },
    "coq": {
     "name": "withinCapacity",
-    "file": "Coq/Chem/GroundStates.v"
+    "file": "Coq/Chem/GroundStates.v",
+    "twin_kind": "Spec"
    },
    "agda": {
     "name": "withinCapacity",
-    "file": "Agda/Chem/GroundStates.agda"
+    "file": "Agda/Chem/GroundStates.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "withinCapacity",
-    "file": "Haskell/src/UMST/Chem/GroundStates.hs"
+    "file": "Haskell/src/UMST/Chem/GroundStates.hs",
+    "twin_kind": "Spec"
    },
    "second_law": {
     "class": "chemistry data",
@@ -230,19 +266,23 @@
    "statement": "the cited NIST ground states, Z = 1 … 103",
    "lean": {
     "name": "observed",
-    "file": "Lean/Chem/GroundStates.lean"
+    "file": "Lean/Chem/GroundStates.lean",
+    "twin_kind": "Spec"
    },
    "coq": {
     "name": "observed",
-    "file": "Coq/Chem/GroundStates.v"
+    "file": "Coq/Chem/GroundStates.v",
+    "twin_kind": "Spec"
    },
    "agda": {
     "name": "observed",
-    "file": "Agda/Chem/GroundStates.agda"
+    "file": "Agda/Chem/GroundStates.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "observed",
-    "file": "Haskell/src/UMST/Chem/GroundStates.hs"
+    "file": "Haskell/src/UMST/Chem/GroundStates.hs",
+    "twin_kind": "Spec"
    },
    "second_law": {
     "class": "chemistry data",
@@ -254,19 +294,23 @@
    "statement": "a state (j, s) is in subshell l exactly when j < 2l + 1",
    "lean": {
     "name": "mem_states",
-    "file": "Lean/Chem/GroundStates.lean"
+    "file": "Lean/Chem/GroundStates.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "in_states",
-    "file": "Coq/Chem/GroundStates.v"
+    "file": "Coq/Chem/GroundStates.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "∈-states",
-    "file": "Agda/Chem/GroundStates.agda"
+    "file": "Agda/Chem/GroundStates.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"states are the pairs with j < 2l + 1\"",
-    "file": "Haskell/src/UMST/Chem/GroundStates.hs"
+    "file": "Haskell/src/UMST/Chem/GroundStates.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "chemistry data",
@@ -278,19 +322,23 @@
    "statement": "the states of a subshell are distinct",
    "lean": {
     "name": "states_nodup",
-    "file": "Lean/Chem/GroundStates.lean"
+    "file": "Lean/Chem/GroundStates.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "states_nodup",
-    "file": "Coq/Chem/GroundStates.v"
+    "file": "Coq/Chem/GroundStates.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "states-unique",
-    "file": "Agda/Chem/GroundStates.agda"
+    "file": "Agda/Chem/GroundStates.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"states without repetition\"",
-    "file": "Haskell/src/UMST/Chem/GroundStates.hs"
+    "file": "Haskell/src/UMST/Chem/GroundStates.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "chemistry data",
@@ -302,19 +350,23 @@
    "statement": "the capacity of a subshell is the number of its states (Pauli exclusion)",
    "lean": {
     "name": "capacity_eq_length",
-    "file": "Lean/Chem/GroundStates.lean"
+    "file": "Lean/Chem/GroundStates.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "capacity_eq_length",
-    "file": "Coq/Chem/GroundStates.v"
+    "file": "Coq/Chem/GroundStates.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "capacity-states",
-    "file": "Agda/Chem/GroundStates.agda"
+    "file": "Agda/Chem/GroundStates.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"capacity is the number of states\"",
-    "file": "Haskell/src/UMST/Chem/GroundStates.hs"
+    "file": "Haskell/src/UMST/Chem/GroundStates.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "chemistry data",
@@ -326,19 +378,23 @@
    "statement": "a right fold of sums with seed c is the fold with seed 0 plus c",
    "lean": {
     "name": "foldr_add_shift",
-    "file": "Lean/Chem/GroundStates.lean"
+    "file": "Lean/Chem/GroundStates.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "fold_add_shift",
-    "file": "Coq/Chem/GroundStates.v"
+    "file": "Coq/Chem/GroundStates.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "foldr-add-shift",
-    "file": "Agda/Chem/GroundStates.agda"
+    "file": "Agda/Chem/GroundStates.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "prop_foldr_add_shift",
-    "file": "Haskell/src/UMST/Chem/GroundStates.hs"
+    "file": "Haskell/src/UMST/Chem/GroundStates.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "chemistry data",
@@ -350,19 +406,23 @@
    "statement": "shell n holds 2n² electrons",
    "lean": {
     "name": "shellCapacity_eq",
-    "file": "Lean/Chem/GroundStates.lean"
+    "file": "Lean/Chem/GroundStates.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "shellCapacity_eq",
-    "file": "Coq/Chem/GroundStates.v"
+    "file": "Coq/Chem/GroundStates.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "shell-capacity",
-    "file": "Agda/Chem/GroundStates.agda"
+    "file": "Agda/Chem/GroundStates.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"shell n holds 2n^2\"",
-    "file": "Haskell/src/UMST/Chem/GroundStates.hs"
+    "file": "Haskell/src/UMST/Chem/GroundStates.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "chemistry data",
@@ -374,19 +434,23 @@
    "statement": "the Madelung order is strictly increasing in rank",
    "lean": {
     "name": "madelungOrder_sorted",
-    "file": "Lean/Chem/GroundStates.lean"
+    "file": "Lean/Chem/GroundStates.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "madelungOrder_sorted",
-    "file": "Coq/Chem/GroundStates.v"
+    "file": "Coq/Chem/GroundStates.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "madelungOrder-sorted",
-    "file": "Agda/Chem/GroundStates.agda"
+    "file": "Agda/Chem/GroundStates.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"madelung order sorted\"",
-    "file": "Haskell/src/UMST/Chem/GroundStates.hs"
+    "file": "Haskell/src/UMST/Chem/GroundStates.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "chemistry data",
@@ -398,19 +462,23 @@
    "statement": "every subshell with n < 8 and l < min(n, 4) is in the order",
    "lean": {
     "name": "madelungOrder_complete",
-    "file": "Lean/Chem/GroundStates.lean"
+    "file": "Lean/Chem/GroundStates.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "madelungOrder_complete",
-    "file": "Coq/Chem/GroundStates.v"
+    "file": "Coq/Chem/GroundStates.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "madelungOrder-complete",
-    "file": "Agda/Chem/GroundStates.agda"
+    "file": "Agda/Chem/GroundStates.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"madelung order complete\"",
-    "file": "Haskell/src/UMST/Chem/GroundStates.hs"
+    "file": "Haskell/src/UMST/Chem/GroundStates.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "chemistry data",
@@ -422,19 +490,23 @@
    "statement": "the prediction for each z ≤ 118 holds z electrons (computed)",
    "lean": {
     "name": "madelung_electrons_check",
-    "file": "Lean/Chem/GroundStates.lean"
+    "file": "Lean/Chem/GroundStates.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "madelung_electrons_check",
-    "file": "Coq/Chem/GroundStates.v"
+    "file": "Coq/Chem/GroundStates.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "madelung-electrons",
-    "file": "Agda/Chem/GroundStates.agda"
+    "file": "Agda/Chem/GroundStates.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"madelung electrons\"",
-    "file": "Haskell/src/UMST/Chem/GroundStates.hs"
+    "file": "Haskell/src/UMST/Chem/GroundStates.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "chemistry data",
@@ -446,19 +518,23 @@
    "statement": "for every z ≤ 118 the prediction holds z electrons",
    "lean": {
     "name": "madelung_electrons",
-    "file": "Lean/Chem/GroundStates.lean"
+    "file": "Lean/Chem/GroundStates.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "madelung_electrons",
-    "file": "Coq/Chem/GroundStates.v"
+    "file": "Coq/Chem/GroundStates.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "madelung-electrons-at",
-    "file": "Agda/Chem/GroundStates.agda"
+    "file": "Agda/Chem/GroundStates.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"madelung electrons\"",
-    "file": "Haskell/src/UMST/Chem/GroundStates.hs"
+    "file": "Haskell/src/UMST/Chem/GroundStates.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "chemistry data",
@@ -470,19 +546,23 @@
    "statement": "the prediction for each z ≤ 118 respects capacities (computed)",
    "lean": {
     "name": "madelung_withinCapacity_check",
-    "file": "Lean/Chem/GroundStates.lean"
+    "file": "Lean/Chem/GroundStates.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "madelung_withinCapacity_check",
-    "file": "Coq/Chem/GroundStates.v"
+    "file": "Coq/Chem/GroundStates.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "madelung-withinCapacity",
-    "file": "Agda/Chem/GroundStates.agda"
+    "file": "Agda/Chem/GroundStates.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"madelung within capacity\"",
-    "file": "Haskell/src/UMST/Chem/GroundStates.hs"
+    "file": "Haskell/src/UMST/Chem/GroundStates.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "chemistry data",
@@ -494,19 +574,23 @@
    "statement": "for every z ≤ 118 the prediction respects capacities",
    "lean": {
     "name": "madelung_withinCapacity",
-    "file": "Lean/Chem/GroundStates.lean"
+    "file": "Lean/Chem/GroundStates.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "madelung_withinCapacity",
-    "file": "Coq/Chem/GroundStates.v"
+    "file": "Coq/Chem/GroundStates.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "madelung-withinCapacity-at",
-    "file": "Agda/Chem/GroundStates.agda"
+    "file": "Agda/Chem/GroundStates.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"madelung within capacity\"",
-    "file": "Haskell/src/UMST/Chem/GroundStates.hs"
+    "file": "Haskell/src/UMST/Chem/GroundStates.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "chemistry data",
@@ -518,19 +602,23 @@
    "statement": "the cited ground states are exactly Z = 1 … 103",
    "lean": {
     "name": "observed_atomic_numbers",
-    "file": "Lean/Chem/GroundStates.lean"
+    "file": "Lean/Chem/GroundStates.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "observed_atomic_numbers",
-    "file": "Coq/Chem/GroundStates.v"
+    "file": "Coq/Chem/GroundStates.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "observed-atomic-numbers",
-    "file": "Agda/Chem/GroundStates.agda"
+    "file": "Agda/Chem/GroundStates.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"observed atomic numbers\"",
-    "file": "Haskell/src/UMST/Chem/GroundStates.hs"
+    "file": "Haskell/src/UMST/Chem/GroundStates.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "chemistry data",
@@ -542,19 +630,23 @@
    "statement": "each cited ground state holds Z electrons",
    "lean": {
     "name": "observed_electrons",
-    "file": "Lean/Chem/GroundStates.lean"
+    "file": "Lean/Chem/GroundStates.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "observed_electrons",
-    "file": "Coq/Chem/GroundStates.v"
+    "file": "Coq/Chem/GroundStates.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "observed-electrons",
-    "file": "Agda/Chem/GroundStates.agda"
+    "file": "Agda/Chem/GroundStates.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"observed electrons\"",
-    "file": "Haskell/src/UMST/Chem/GroundStates.hs"
+    "file": "Haskell/src/UMST/Chem/GroundStates.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "chemistry data",
@@ -566,19 +658,23 @@
    "statement": "each cited ground state respects capacities",
    "lean": {
     "name": "observed_withinCapacity",
-    "file": "Lean/Chem/GroundStates.lean"
+    "file": "Lean/Chem/GroundStates.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "observed_withinCapacity",
-    "file": "Coq/Chem/GroundStates.v"
+    "file": "Coq/Chem/GroundStates.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "observed-withinCapacity",
-    "file": "Agda/Chem/GroundStates.agda"
+    "file": "Agda/Chem/GroundStates.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"observed within capacity\"",
-    "file": "Haskell/src/UMST/Chem/GroundStates.hs"
+    "file": "Haskell/src/UMST/Chem/GroundStates.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "chemistry data",
@@ -590,19 +686,23 @@
    "statement": "the cited ground states differ from the Madelung prediction exactly at Z = 24, 29, 41, 42, 44–47, 57, 58, 64, 78, 79, 89–93, 96, 103",
    "lean": {
     "name": "madelung_exceptions",
-    "file": "Lean/Chem/GroundStates.lean"
+    "file": "Lean/Chem/GroundStates.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "madelung_exceptions",
-    "file": "Coq/Chem/GroundStates.v"
+    "file": "Coq/Chem/GroundStates.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "madelung-exceptions",
-    "file": "Agda/Chem/GroundStates.agda"
+    "file": "Agda/Chem/GroundStates.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"madelung exceptions\"",
-    "file": "Haskell/src/UMST/Chem/GroundStates.hs"
+    "file": "Haskell/src/UMST/Chem/GroundStates.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "chemistry data",
@@ -614,19 +714,23 @@
    "statement": "the Born weights of the path qubit as a two-state distribution: the prior of the erase case",
    "lean": {
     "name": "pathBornDist",
-    "file": "Lean/KnowingFibreInstance.lean"
+    "file": "Lean/KnowingFibreInstance.lean",
+    "twin_kind": "Spec"
    },
    "coq": {
     "name": "pathBornDist",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Spec"
    },
    "agda": {
     "name": "pathBornDist",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "pathBornDist",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Spec"
    },
    "second_law": {
     "class": "infrastructure",
@@ -638,19 +742,23 @@
    "statement": "the Shannon entropy of the path prior (less that of the Dirac state) is the diagonal von Neumann entropy of the path qubit",
    "lean": {
     "name": "shannonEntropy_pathBornDist",
-    "file": "Lean/KnowingFibreInstance.lean"
+    "file": "Lean/KnowingFibreInstance.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "shannonEntropy_pathBornDist",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "shannonEntropy-pathBornDist",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"shannonEntropy_pathBornDist\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "infrastructure",
@@ -662,19 +770,23 @@
    "statement": "the erasure of the path prior at work T·S (units of k_B times kelvin)",
    "lean": {
     "name": "pathBornEraseProcess",
-    "file": "Lean/KnowingFibreInstance.lean"
+    "file": "Lean/KnowingFibreInstance.lean",
+    "twin_kind": "Spec"
    },
    "coq": {
     "name": "pathBornEraseProcess",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Spec"
    },
    "agda": {
     "name": "pathBornEraseProcess",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "pathBornEraseProcess",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Spec"
    },
    "second_law": {
     "class": "vocabulary",
@@ -686,19 +798,23 @@
    "statement": "erasing the path prior at work T·S satisfies the erase case of SecondLaw, with equality",
    "lean": {
     "name": "pathBornErase_secondLaw",
-    "file": "Lean/KnowingFibreInstance.lean"
+    "file": "Lean/KnowingFibreInstance.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "pathBornErase_secondLaw",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "pathBornErase-secondLaw",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"pathBornErase_secondLaw\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "infrastructure",
@@ -710,19 +826,23 @@
    "statement": "the path erasure is a member of the process family: SecondLaw (.erase _) (.erasure (pathBornDist ρ)); the same process refused against a feedback prior (Haskell)",
    "lean": {
     "name": "pathBornErase_processFamily",
-    "file": "Lean/KnowingFibreInstance.lean"
+    "file": "Lean/KnowingFibreInstance.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "pathBornErase_processFamily",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "pathBornErase-processFamily",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"pathBornErase_processFamily\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "composed",
@@ -734,19 +854,23 @@
    "statement": "the diagonal Landauer cost k_B T ln 2 · (S / ln 2) of the path qubit is k_B times the work of its tight erasure, in joules",
    "lean": {
     "name": "landauerCostDiagonal_eq_kB_eraseWork",
-    "file": "Lean/KnowingFibreInstance.lean"
+    "file": "Lean/KnowingFibreInstance.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "landauerCostDiagonal_eq_kB_eraseWork",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "landauerCostDiagonal-eq-kB-eraseWork",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"landauerCostDiagonal_eq_kB_eraseWork\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "infrastructure",
@@ -758,19 +882,23 @@
    "statement": "the erase hypothesis of the path qubit: admissibility of its erasure under SecondLaw (Haskell: held only when secondLaw holds)",
    "lean": {
     "name": "PathEraseHypothesis",
-    "file": "Lean/KnowingFibreInstance.lean"
+    "file": "Lean/KnowingFibreInstance.lean",
+    "twin_kind": "Spec"
    },
    "coq": {
     "name": "PathEraseHypothesis",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Spec"
    },
    "agda": {
     "name": "PathEraseHypothesis",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Spec"
    },
    "haskell": {
     "name": "\"PathEraseHypothesis\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "composed",
@@ -782,19 +910,23 @@
    "statement": "every path qubit at a positive temperature has its erase hypothesis, from the tight erasure",
    "lean": {
     "name": "pathEraseHypothesis_default",
-    "file": "Lean/KnowingFibreInstance.lean"
+    "file": "Lean/KnowingFibreInstance.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "pathEraseHypothesis_default",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "pathEraseHypothesis-default",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"pathEraseHypothesis_default\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "composed",
@@ -806,19 +938,23 @@
    "statement": "the probe's readout as a measurement with feedback: work its measurement cost, no free-energy change, at the bath",
    "lean": {
     "name": "epistemicMeasureFeedback",
-    "file": "Lean/KnowingFibreInstance.lean"
+    "file": "Lean/KnowingFibreInstance.lean",
+    "twin_kind": "Spec"
    },
    "coq": {
     "name": "epistemicMeasureFeedback",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Spec"
    },
    "agda": {
     "name": "epistemicMeasureFeedback",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "epistemicMeasureFeedback",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Spec"
    },
    "second_law": {
     "class": "vocabulary",
@@ -830,19 +966,23 @@
    "statement": "the probe's measurement cost is k_B T times its epistemic mutual information (nats)",
    "lean": {
     "name": "measurementCost_eq_kBT_epistemicMI",
-    "file": "Lean/KnowingFibreInstance.lean"
+    "file": "Lean/KnowingFibreInstance.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "measurementCost_eq_kBT_epistemicMI",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "measurementCost-eq-kBT-epistemicMI",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"measurementCost_eq_kBT_epistemicMI\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "infrastructure",
@@ -854,19 +994,23 @@
    "statement": "the measure-feedback hypothesis: a record whose mutual information is the probe's, and the measure-feedback case of SecondLaw",
    "lean": {
     "name": "MeasureFeedbackHypothesis",
-    "file": "Lean/KnowingFibreInstance.lean"
+    "file": "Lean/KnowingFibreInstance.lean",
+    "twin_kind": "Spec"
    },
    "coq": {
     "name": "MeasureFeedbackHypothesis",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Spec"
    },
    "agda": {
     "name": "MeasureFeedbackHypothesis",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Spec"
    },
    "haskell": {
     "name": "\"MeasureFeedbackHypothesis\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "composed",
@@ -878,19 +1022,23 @@
    "statement": "against a record aligned with the probe, the readout satisfies the measure-feedback case iff its cost is at most k_B T I",
    "lean": {
     "name": "measureFeedback_admissible_iff",
-    "file": "Lean/KnowingFibreInstance.lean"
+    "file": "Lean/KnowingFibreInstance.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "measureFeedback_admissible_iff",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "measureFeedback-admissible-iff",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"measureFeedback_admissible_iff\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "composed",
@@ -902,19 +1050,23 @@
    "statement": "the null probe (no readout, no cost) satisfies the measure-feedback case against an uncorrelated record (zero information)",
    "lean": {
     "name": "measureFeedback_null_instance",
-    "file": "Lean/KnowingFibreInstance.lean"
+    "file": "Lean/KnowingFibreInstance.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "measureFeedback_null_instance",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "measureFeedback-null-instance",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"measureFeedback_null_instance\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "composed",
@@ -926,19 +1078,23 @@
    "statement": "the record of a Lüders which-path measurement: the joint law of path and record, the record equal to the path",
    "lean": {
     "name": "pathRecordJoint",
-    "file": "Lean/KnowingFibreLaw.lean"
+    "file": "Lean/KnowingFibreLaw.lean",
+    "twin_kind": "Spec"
    },
    "coq": {
     "name": "pathRecordJoint",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Spec"
    },
    "agda": {
     "name": "pathRecordJoint",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "pathRecordJoint",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Spec"
    },
    "second_law": {
     "class": "infrastructure",
@@ -950,19 +1106,23 @@
    "statement": "the path marginal of the record joint is the Born prior",
    "lean": {
     "name": "pathRecordJoint_marginalX",
-    "file": "Lean/KnowingFibreLaw.lean"
+    "file": "Lean/KnowingFibreLaw.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "pathRecordJoint_marginalX",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "pathRecordJoint-marginalX",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"pathRecordJoint_marginalX\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "infrastructure",
@@ -974,19 +1134,23 @@
    "statement": "the record marginal of the record joint is the Born prior",
    "lean": {
     "name": "pathRecordJoint_marginalY",
-    "file": "Lean/KnowingFibreLaw.lean"
+    "file": "Lean/KnowingFibreLaw.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "pathRecordJoint_marginalY",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "pathRecordJoint-marginalY",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"pathRecordJoint_marginalY\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "infrastructure",
@@ -998,19 +1162,23 @@
    "statement": "the joint entropy of the record joint is the entropy of the path",
    "lean": {
     "name": "pathRecordJoint_jointEntropy",
-    "file": "Lean/KnowingFibreLaw.lean"
+    "file": "Lean/KnowingFibreLaw.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "pathRecordJoint_jointEntropy",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "pathRecordJoint-jointEntropy",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"pathRecordJoint_jointEntropy\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "infrastructure",
@@ -1022,19 +1190,23 @@
    "statement": "the which-path record carries exactly the which-path probe's epistemic information: I(path; record) = S(path)",
    "lean": {
     "name": "pathRecordJoint_mutualInformation",
-    "file": "Lean/KnowingFibreLaw.lean"
+    "file": "Lean/KnowingFibreLaw.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "pathRecordJoint_mutualInformation",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "pathRecordJoint-mutualInformation",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"pathRecordJoint_mutualInformation\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "infrastructure",
@@ -1046,19 +1218,23 @@
    "statement": "the which-path readout at its cost k_B T I is an instance of the measure-feedback case of SecondLaw against its record, with equality",
    "lean": {
     "name": "whichPath_measureFeedback_secondLaw",
-    "file": "Lean/KnowingFibreLaw.lean"
+    "file": "Lean/KnowingFibreLaw.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "whichPath_measureFeedback_secondLaw",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "whichPath-measureFeedback-secondLaw",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"whichPath_measureFeedback_secondLaw\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "composed",
@@ -1070,19 +1246,23 @@
    "statement": "one bit costs k_B T ln 2: the Landauer bit energy of the knowing fibre with the k_B of the second law (Haskell: double-slit's k_B against umst-formal's)",
    "lean": {
     "name": "landauerBitEnergy_eq_kB",
-    "file": "Lean/KnowingFibreLaw.lean"
+    "file": "Lean/KnowingFibreLaw.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "landauerBitEnergy_eq_kB",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "landauerBitEnergy-eq-kB",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"landauerBitEnergy_eq_kB\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "infrastructure",
@@ -1094,19 +1274,23 @@
    "statement": "information is worth at most one bit: a feedback that satisfies the measure-feedback case on a record carrying a path probe's information extracts at most -ΔF + k_B T ln 2",
    "lean": {
     "name": "measureFeedback_extWork_le_landauerBitEnergy",
-    "file": "Lean/KnowingFibreLaw.lean"
+    "file": "Lean/KnowingFibreLaw.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "measureFeedback_extWork_le_landauerBitEnergy",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "measureFeedback-extWork-le-landauerBitEnergy",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"measureFeedback_extWork_le_landauerBitEnergy\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "composed",
@@ -1118,19 +1302,23 @@
    "statement": "a probe's readout (work its measurement cost, no free-energy change) that satisfies the measure-feedback case against a record carrying the probe's information costs at most k_B T ln 2",
    "lean": {
     "name": "readoutCost_le_landauerBitEnergy_of_secondLaw",
-    "file": "Lean/KnowingFibreLaw.lean"
+    "file": "Lean/KnowingFibreLaw.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "readoutCost_le_landauerBitEnergy_of_secondLaw",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "readoutCost-le-landauerBitEnergy-of-secondLaw",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"readoutCost_le_landauerBitEnergy_of_secondLaw\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "composed",
@@ -1142,19 +1330,23 @@
    "statement": "the erase case on the path record: the bath temperature times the path entropy is at most the erasure work",
    "lean": {
     "name": "erase_pathRecord_work",
-    "file": "Lean/KnowingFibreLaw.lean"
+    "file": "Lean/KnowingFibreLaw.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "erase_pathRecord_work",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "erase-pathRecord-work",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"erase_pathRecord_work\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "composed",
@@ -1166,19 +1358,23 @@
    "statement": "each bit costs k_B T ln 2: an erasure of the path record that satisfies the erase case costs, in joules, at least k_B T ln 2 per bit of path entropy",
    "lean": {
     "name": "erase_pathRecord_cost_ge_bits",
-    "file": "Lean/KnowingFibreLaw.lean"
+    "file": "Lean/KnowingFibreLaw.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "erase_pathRecord_cost_ge_bits",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "erase-pathRecord-cost-ge-bits",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"erase_pathRecord_cost_ge_bits\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "composed",
@@ -1190,19 +1386,23 @@
    "statement": "the entropy of one outcome against ln x ≤ x − 1: −x ln x ≥ x (1 − x) for x ≥ 0",
    "lean": {
     "name": "negMulLog_ge_mul_one_sub",
-    "file": "Lean/KnowingFibreLaw.lean"
+    "file": "Lean/KnowingFibreLaw.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "negMulLog_ge_mul_one_sub",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "negMulLog-ge-mul-one-sub",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"negMulLog_ge_mul_one_sub\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "infrastructure",
@@ -1214,19 +1414,23 @@
    "statement": "the Englert partner bounds the path entropy: 1 − D² ≤ 2 S (nats), with D = |p₀ − p₁| the which-path distinguishability",
    "lean": {
     "name": "one_sub_distinguishability_sq_le_two_mul_entropy",
-    "file": "Lean/KnowingFibreLaw.lean"
+    "file": "Lean/KnowingFibreLaw.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "one_sub_distinguishability_sq_le_two_mul_entropy",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "one-sub-distinguishability-sq-le-two-mul-entropy",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"one_sub_distinguishability_sq_le_two_mul_entropy\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "infrastructure",
@@ -1238,19 +1442,23 @@
    "statement": "an erasure of the path record that satisfies the erase case costs at least k_B T (1 − D²) / 2",
    "lean": {
     "name": "erase_pathRecord_cost_ge_complementarity",
-    "file": "Lean/KnowingFibreLaw.lean"
+    "file": "Lean/KnowingFibreLaw.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "erase_pathRecord_cost_ge_complementarity",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "erase-pathRecord-cost-ge-complementarity",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"erase_pathRecord_cost_ge_complementarity\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "composed",
@@ -1262,19 +1470,23 @@
    "statement": "fringes cost to forget: through Englert's V² + D² ≤ 1, an erasure of the path record of a state of fringe visibility V that satisfies the erase case costs at least k_B T V² / 2",
    "lean": {
     "name": "erase_pathRecord_cost_ge_visibility_sq",
-    "file": "Lean/KnowingFibreLaw.lean"
+    "file": "Lean/KnowingFibreLaw.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "erase_pathRecord_cost_ge_visibility_sq",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "erase-pathRecord-cost-ge-visibility-sq",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"erase_pathRecord_cost_ge_visibility_sq\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "composed",
@@ -1286,19 +1498,23 @@
    "statement": "the Szilard balance on the path qubit: a feedback on the which-path record at no free-energy change and the erasure of the record at the same bath, both satisfying SecondLaw, extract no net work",
    "lean": {
     "name": "measure_then_erase_no_net_work",
-    "file": "Lean/KnowingFibreLaw.lean"
+    "file": "Lean/KnowingFibreLaw.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "measure_then_erase_no_net_work",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "measure-then-erase-no-net-work",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"measure_then_erase_no_net_work\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "composed",
@@ -1310,19 +1526,23 @@
    "statement": "the reset process of LandauerBound whose heat is the erasure work in joules takes its bound (Landauer cost ≤ heat) from the erase case of SecondLaw",
    "lean": {
     "name": "resetProcess_of_secondLaw",
-    "file": "Lean/KnowingFibreLaw.lean"
+    "file": "Lean/KnowingFibreLaw.lean",
+    "twin_kind": "Spec"
    },
    "coq": {
     "name": "resetProcess_of_secondLaw",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Spec"
    },
    "agda": {
     "name": "resetProcess-of-secondLaw",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"resetProcess_of_secondLaw\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "composed",
@@ -1334,19 +1554,23 @@
    "statement": "Englert's complementarity for every qubit density matrix: V² + D² ≤ 1, with V = 2|ρ₀₁| and D = |ρ₀₀ − ρ₁₁|",
    "lean": {
     "name": "complementarity_fringe_path",
-    "file": "Lean/QuantumClassicalBridge.lean"
+    "file": "Lean/QuantumClassicalBridge.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "englert_complementarity",
-    "file": "Coq/ComplementaritySpec.v"
+    "file": "Coq/ComplementaritySpec.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "englert",
-    "file": "Agda/ComplementaritySpec.agda"
+    "file": "Agda/ComplementaritySpec.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "prop_complementarity",
-    "file": "Haskell/test/Main.hs"
+    "file": "Haskell/test/Main.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "infrastructure",
@@ -1358,19 +1582,23 @@
    "statement": "the Lüders which-path channel removes the coherence: the fringe visibility after it is zero",
    "lean": {
     "name": "fringeVisibility_whichPath_apply",
-    "file": "Lean/QuantumClassicalBridge.lean"
+    "file": "Lean/QuantumClassicalBridge.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "fringeVisibility_whichPath_apply",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "fringeVisibility-whichPath-apply",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "prop_whichPath_collapse",
-    "file": "Haskell/test/Main.hs"
+    "file": "Haskell/test/Main.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "infrastructure",
@@ -1382,19 +1610,23 @@
    "statement": "the measurement cost of a path probe is at most one Landauer bit energy k_B T ln 2",
    "lean": {
     "name": "measurementCost_le_landauerBitEnergy",
-    "file": "Lean/MeasurementCost.lean"
+    "file": "Lean/MeasurementCost.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "measurementCost_le_landauerBitEnergy",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "measurementCost-le-landauerBitEnergy",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"measurementCost_le_landauerBitEnergy\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "disconnected",
@@ -1406,23 +1638,32 @@
    "statement": "repeating the which-path readout n times costs n times the first readout: the first look decoheres the state and every later look, which reads only what the first recorded, is charged in full (against umst-formal conditionalInformation.readout_conditional_zero, by which such a re-read carries zero conditional information)",
    "lean": {
     "name": "historyCost_whichPath_repeat",
-    "file": "Lean/MeasurementCost.lean"
+    "file": "Lean/MeasurementCost.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "historyCost_whichPath_repeat",
-    "file": "Coq/KnowingFibreLaw.v"
+    "file": "Coq/KnowingFibreLaw.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "historyCost-whichPath-repeat",
-    "file": "Agda/KnowingFibreLaw.agda"
+    "file": "Agda/KnowingFibreLaw.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "\"historyCost_whichPath_repeat\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs"
+    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "disconnected",
     "reason": "a sum of the readout costs over the which-path rollout, proved from the definition of the cost and the channel keeping the Born weights, without a SecondLaw case; each summand is bounded under the measure-feedback case by knowing.law.readoutCost_le_landauerBitEnergy_of_secondLaw"
+   },
+   "consumer": {
+    "crate": "umst-adk",
+    "item": "learning_laws::LEARNING_LAWS",
+    "key": "knowing.historyCost_whichPath_repeat"
    }
   },
   {
@@ -1430,19 +1671,23 @@
    "statement": "a verification is an observation: resetting its record of b evidence bits under the erase case costs at least b k_B T ln 2 (Lean through umst-formal CostOfInformation.bitErasure_cost; Coq and Agda carry the record's b ln 2 nats as the entropy the erase case removes)",
    "lean": {
     "name": "UMST.DoubleSlit.Learning.evidenceBits_cost_ge",
-    "file": "Lean/Learning/EvidenceCost.lean"
+    "file": "Lean/Learning/EvidenceCost.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "evidenceBits_cost_ge",
-    "file": "Coq/Learning/EvidenceCost.v"
+    "file": "Coq/Learning/EvidenceCost.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "evidenceBits-cost-ge",
-    "file": "Agda/Learning/EvidenceCost.agda"
+    "file": "Agda/Learning/EvidenceCost.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "prop_evidenceBits_cost_ge",
-    "file": "Haskell/test/EvidenceCostProps.hs"
+    "file": "Haskell/test/EvidenceCostProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "composed",
@@ -1454,23 +1699,32 @@
    "statement": "a verification's evidence bits per joule of reset work are at most 1/(k_B T ln 2) (Agda with cleared denominators)",
    "lean": {
     "name": "UMST.DoubleSlit.Learning.evidenceBitsPerJoule_le",
-    "file": "Lean/Learning/EvidenceCost.lean"
+    "file": "Lean/Learning/EvidenceCost.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "evidenceBitsPerJoule_le",
-    "file": "Coq/Learning/EvidenceCost.v"
+    "file": "Coq/Learning/EvidenceCost.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "evidenceBitsPerJoule-le",
-    "file": "Agda/Learning/EvidenceCost.agda"
+    "file": "Agda/Learning/EvidenceCost.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "prop_evidenceBitsPerJoule_le",
-    "file": "Haskell/test/EvidenceCostProps.hs"
+    "file": "Haskell/test/EvidenceCostProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "composed",
     "reason": "the erase case of SecondLaw on the reset of a verification's record (umst-formal CostOfInformation.bitErasure_cost, KnowingFibreLaw.erase_pathRecord_cost_ge_bits and the Englert bound)"
+   },
+   "consumer": {
+    "crate": "umst-adk",
+    "item": "learning_laws::LEARNING_LAWS",
+    "key": "learning.evidenceBitsPerJoule_le"
    }
   },
   {
@@ -1478,19 +1732,23 @@
    "statement": "on the path qubit, resetting a verification's path record pays for its path-entropy bits at k_B T ln 2 each and at least the Englert bound k_B T V^2 / 2: the larger of the two (Lean and Coq as a maximum, Agda as both bounds; Lean and Coq also state the per-joule rate, pathEvidencePerJoule_le)",
    "lean": {
     "name": "UMST.DoubleSlit.Learning.pathEvidence_cost_ge_max",
-    "file": "Lean/Learning/EvidenceCost.lean"
+    "file": "Lean/Learning/EvidenceCost.lean",
+    "twin_kind": "Proved"
    },
    "coq": {
     "name": "pathEvidence_cost_ge_max",
-    "file": "Coq/Learning/EvidenceCost.v"
+    "file": "Coq/Learning/EvidenceCost.v",
+    "twin_kind": "Proved"
    },
    "agda": {
     "name": "pathEvidence-cost-ge-both",
-    "file": "Agda/Learning/EvidenceCost.agda"
+    "file": "Agda/Learning/EvidenceCost.agda",
+    "twin_kind": "Proved"
    },
    "haskell": {
     "name": "prop_pathEvidence_cost_ge_max",
-    "file": "Haskell/test/EvidenceCostProps.hs"
+    "file": "Haskell/test/EvidenceCostProps.hs",
+    "twin_kind": "Property"
    },
    "second_law": {
     "class": "composed",

@@ -1,0 +1,152 @@
+{
+ "schema": "umst_twin_debt_v1",
+ "rule": "The formal_parity.json rows whose Coq, Agda or Haskell twin does not carry the Lean statement (an axiom-backed proof, a QuickCheck property, or a definition standing for a proof), by the twin_kind each entry carries. The list may only shrink: formal-parity coverage refuses an entry the base list does not hold (TwinDebtGrew).",
+ "generated_from": "079e2637193049a37740e5b7760093633dd6e9ec",
+ "count": 48,
+ "entries": [
+  {
+   "id": "ground_states.capacity_eq_length"
+  },
+  {
+   "id": "ground_states.foldr_add_shift"
+  },
+  {
+   "id": "ground_states.madelungOrder_complete"
+  },
+  {
+   "id": "ground_states.madelungOrder_sorted"
+  },
+  {
+   "id": "ground_states.madelung_electrons"
+  },
+  {
+   "id": "ground_states.madelung_electrons_check"
+  },
+  {
+   "id": "ground_states.madelung_exceptions"
+  },
+  {
+   "id": "ground_states.madelung_withinCapacity"
+  },
+  {
+   "id": "ground_states.madelung_withinCapacity_check"
+  },
+  {
+   "id": "ground_states.mem_states"
+  },
+  {
+   "id": "ground_states.observed_atomic_numbers"
+  },
+  {
+   "id": "ground_states.observed_electrons"
+  },
+  {
+   "id": "ground_states.observed_withinCapacity"
+  },
+  {
+   "id": "ground_states.shellCapacity_eq"
+  },
+  {
+   "id": "ground_states.states_nodup"
+  },
+  {
+   "id": "knowing.channel.whichPath_collapse"
+  },
+  {
+   "id": "knowing.englert"
+  },
+  {
+   "id": "knowing.historyCost_whichPath_repeat"
+  },
+  {
+   "id": "knowing.instance.MeasureFeedbackHypothesis"
+  },
+  {
+   "id": "knowing.instance.PathEraseHypothesis"
+  },
+  {
+   "id": "knowing.instance.landauerCostDiagonal_eq_kB_eraseWork"
+  },
+  {
+   "id": "knowing.instance.measureFeedback_admissible_iff"
+  },
+  {
+   "id": "knowing.instance.measureFeedback_null_instance"
+  },
+  {
+   "id": "knowing.instance.measurementCost_eq_kBT_epistemicMI"
+  },
+  {
+   "id": "knowing.instance.pathBornErase_processFamily"
+  },
+  {
+   "id": "knowing.instance.pathBornErase_secondLaw"
+  },
+  {
+   "id": "knowing.instance.pathEraseHypothesis_default"
+  },
+  {
+   "id": "knowing.instance.shannonEntropy_pathBornDist"
+  },
+  {
+   "id": "knowing.law.erase_pathRecord_cost_ge_bits"
+  },
+  {
+   "id": "knowing.law.erase_pathRecord_cost_ge_complementarity"
+  },
+  {
+   "id": "knowing.law.erase_pathRecord_cost_ge_visibility_sq"
+  },
+  {
+   "id": "knowing.law.erase_pathRecord_work"
+  },
+  {
+   "id": "knowing.law.landauerBitEnergy_eq_kB"
+  },
+  {
+   "id": "knowing.law.measureFeedback_extWork_le_landauerBitEnergy"
+  },
+  {
+   "id": "knowing.law.measure_then_erase_no_net_work"
+  },
+  {
+   "id": "knowing.law.negMulLog_ge_mul_one_sub"
+  },
+  {
+   "id": "knowing.law.one_sub_distinguishability_sq_le_two_mul_entropy"
+  },
+  {
+   "id": "knowing.law.pathRecordJoint_jointEntropy"
+  },
+  {
+   "id": "knowing.law.pathRecordJoint_marginalX"
+  },
+  {
+   "id": "knowing.law.pathRecordJoint_marginalY"
+  },
+  {
+   "id": "knowing.law.pathRecordJoint_mutualInformation"
+  },
+  {
+   "id": "knowing.law.readoutCost_le_landauerBitEnergy_of_secondLaw"
+  },
+  {
+   "id": "knowing.law.resetProcess_of_secondLaw"
+  },
+  {
+   "id": "knowing.law.whichPath_measureFeedback_secondLaw"
+  },
+  {
+   "id": "knowing.measurementCost_le_landauerBitEnergy"
+  },
+  {
+   "id": "learning.evidenceBitsPerJoule_le"
+  },
+  {
+   "id": "learning.evidenceBits_cost_ge"
+  },
+  {
+   "id": "learning.pathEvidence_cost_ge_max"
+  }
+ ]
+}
