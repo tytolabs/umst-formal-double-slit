@@ -1,0 +1,3008 @@
+{
+  "count": 600,
+  "entries": [
+    {
+      "file": "Lean/Chem/GroundStates.lean",
+      "kind": "theorem",
+      "name": "capacity_eq_length"
+    },
+    {
+      "file": "Lean/Chem/GroundStates.lean",
+      "kind": "theorem",
+      "name": "foldr_add_shift"
+    },
+    {
+      "file": "Lean/Chem/GroundStates.lean",
+      "kind": "theorem",
+      "name": "madelungOrder_complete"
+    },
+    {
+      "file": "Lean/Chem/GroundStates.lean",
+      "kind": "theorem",
+      "name": "madelungOrder_sorted"
+    },
+    {
+      "file": "Lean/Chem/GroundStates.lean",
+      "kind": "theorem",
+      "name": "madelung_electrons"
+    },
+    {
+      "file": "Lean/Chem/GroundStates.lean",
+      "kind": "theorem",
+      "name": "madelung_electrons_check"
+    },
+    {
+      "file": "Lean/Chem/GroundStates.lean",
+      "kind": "theorem",
+      "name": "madelung_exceptions"
+    },
+    {
+      "file": "Lean/Chem/GroundStates.lean",
+      "kind": "theorem",
+      "name": "madelung_withinCapacity"
+    },
+    {
+      "file": "Lean/Chem/GroundStates.lean",
+      "kind": "theorem",
+      "name": "madelung_withinCapacity_check"
+    },
+    {
+      "file": "Lean/Chem/GroundStates.lean",
+      "kind": "theorem",
+      "name": "mem_states"
+    },
+    {
+      "file": "Lean/Chem/GroundStates.lean",
+      "kind": "theorem",
+      "name": "observed_atomic_numbers"
+    },
+    {
+      "file": "Lean/Chem/GroundStates.lean",
+      "kind": "theorem",
+      "name": "observed_electrons"
+    },
+    {
+      "file": "Lean/Chem/GroundStates.lean",
+      "kind": "theorem",
+      "name": "observed_withinCapacity"
+    },
+    {
+      "file": "Lean/Chem/GroundStates.lean",
+      "kind": "theorem",
+      "name": "shellCapacity_eq"
+    },
+    {
+      "file": "Lean/Chem/GroundStates.lean",
+      "kind": "theorem",
+      "name": "states_nodup"
+    },
+    {
+      "file": "Lean/CompressionCost.lean",
+      "kind": "theorem",
+      "name": "compressionBoundSI"
+    },
+    {
+      "file": "Lean/CompressionCost.lean",
+      "kind": "theorem",
+      "name": "compressionEntropyDrop"
+    },
+    {
+      "file": "Lean/CompressionCost.lean",
+      "kind": "theorem",
+      "name": "floorBitsCost_le_work"
+    },
+    {
+      "file": "Lean/CompressionCost.lean",
+      "kind": "theorem",
+      "name": "floorBits_le_entropy"
+    },
+    {
+      "file": "Lean/CompressionCost.lean",
+      "kind": "theorem",
+      "name": "floorBits_pow_two"
+    },
+    {
+      "file": "Lean/CompressionCost.lean",
+      "kind": "theorem",
+      "name": "shannonEntropy_uniform"
+    },
+    {
+      "file": "Lean/DataProcessingInequality.lean",
+      "kind": "def_prop",
+      "name": "IsUnital"
+    },
+    {
+      "file": "Lean/DataProcessingInequality.lean",
+      "kind": "theorem",
+      "name": "densityMatrix_diag_entry_eq_ofReal_re"
+    },
+    {
+      "file": "Lean/DataProcessingInequality.lean",
+      "kind": "theorem",
+      "name": "entropy_increase_from_measurement_nonneg"
+    },
+    {
+      "file": "Lean/DataProcessingInequality.lean",
+      "kind": "theorem",
+      "name": "identity_isUnital"
+    },
+    {
+      "file": "Lean/DataProcessingInequality.lean",
+      "kind": "lemma",
+      "name": "qubit_max_eq_sqrt"
+    },
+    {
+      "file": "Lean/DataProcessingInequality.lean",
+      "kind": "theorem",
+      "name": "unitaryChannel_apply_carrier"
+    },
+    {
+      "file": "Lean/DataProcessingInequality.lean",
+      "kind": "theorem",
+      "name": "unitaryChannel_apply_eq_unitaryConj"
+    },
+    {
+      "file": "Lean/DataProcessingInequality.lean",
+      "kind": "theorem",
+      "name": "unitaryChannel_isUnital"
+    },
+    {
+      "file": "Lean/DataProcessingInequality.lean",
+      "kind": "lemma",
+      "name": "vonNeumannDiagonal_eq_binEntropy_max_path"
+    },
+    {
+      "file": "Lean/DataProcessingInequality.lean",
+      "kind": "theorem",
+      "name": "vonNeumannDiagonal_ge_vonNeumannEntropy"
+    },
+    {
+      "file": "Lean/DataProcessingInequality.lean",
+      "kind": "lemma",
+      "name": "vonNeumannEntropy_eq_binEntropy_max_eigen"
+    },
+    {
+      "file": "Lean/DataProcessingInequality.lean",
+      "kind": "theorem",
+      "name": "vonNeumannEntropy_identity_apply"
+    },
+    {
+      "file": "Lean/DataProcessingInequality.lean",
+      "kind": "theorem",
+      "name": "vonNeumannEntropy_nondecreasing_unital_CPTP_n"
+    },
+    {
+      "file": "Lean/DataProcessingInequality.lean",
+      "kind": "theorem",
+      "name": "vonNeumannEntropy_nondecreasing_unital_identity"
+    },
+    {
+      "file": "Lean/DataProcessingInequality.lean",
+      "kind": "theorem",
+      "name": "vonNeumannEntropy_nondecreasing_unital_whichPath"
+    },
+    {
+      "file": "Lean/DataProcessingInequality.lean",
+      "kind": "theorem",
+      "name": "vonNeumannEntropy_whichPath_apply_eq_vonNeumannDiagonal"
+    },
+    {
+      "file": "Lean/DataProcessingInequality.lean",
+      "kind": "theorem",
+      "name": "whichPathChannel_isUnital"
+    },
+    {
+      "file": "Lean/DataProcessingInequality.lean",
+      "kind": "theorem",
+      "name": "whichPath_apply_carrier_eq_diagonal_pathWeight"
+    },
+    {
+      "file": "Lean/DataProcessingInequality.lean",
+      "kind": "theorem",
+      "name": "whichPath_increases_entropy"
+    },
+    {
+      "file": "Lean/DensityState.lean",
+      "kind": "theorem",
+      "name": "diag_nonneg_complex_n"
+    },
+    {
+      "file": "Lean/DensityState.lean",
+      "kind": "theorem",
+      "name": "diag_re_le_one_n"
+    },
+    {
+      "file": "Lean/DensityState.lean",
+      "kind": "theorem",
+      "name": "diag_re_nonneg_n"
+    },
+    {
+      "file": "Lean/DensityState.lean",
+      "kind": "theorem",
+      "name": "ext"
+    },
+    {
+      "file": "Lean/DensityState.lean",
+      "kind": "theorem",
+      "name": "isHermitian"
+    },
+    {
+      "file": "Lean/DensityState.lean",
+      "kind": "theorem",
+      "name": "mixedDensity_eq_convexCombo_two"
+    },
+    {
+      "file": "Lean/DensityState.lean",
+      "kind": "theorem",
+      "name": "posSemidef_finset_sum"
+    },
+    {
+      "file": "Lean/DensityState.lean",
+      "kind": "theorem",
+      "name": "posSemidef_sum"
+    },
+    {
+      "file": "Lean/DensityState.lean",
+      "kind": "theorem",
+      "name": "pureCarrier_posSemidef"
+    },
+    {
+      "file": "Lean/DensityState.lean",
+      "kind": "theorem",
+      "name": "pureCarrier_trace"
+    },
+    {
+      "file": "Lean/DensityState.lean",
+      "kind": "theorem",
+      "name": "pureDensity_carrier"
+    },
+    {
+      "file": "Lean/DensityState.lean",
+      "kind": "theorem",
+      "name": "smul_psd"
+    },
+    {
+      "file": "Lean/DensityState.lean",
+      "kind": "theorem",
+      "name": "trace_eq_one"
+    },
+    {
+      "file": "Lean/DensityState.lean",
+      "kind": "theorem",
+      "name": "trace_re_eq_one_n"
+    },
+    {
+      "file": "Lean/DensityState.lean",
+      "kind": "theorem",
+      "name": "trace_sum_s"
+    },
+    {
+      "file": "Lean/DoubleSlitCore.lean",
+      "kind": "def_prop",
+      "name": "Complementary"
+    },
+    {
+      "file": "Lean/DoubleSlitCore.lean",
+      "kind": "theorem",
+      "name": "ext"
+    },
+    {
+      "file": "Lean/DoubleSlitCore.lean",
+      "kind": "theorem",
+      "name": "infoEnergyLowerBound_nonneg"
+    },
+    {
+      "file": "Lean/DoubleSlitCore.lean",
+      "kind": "theorem",
+      "name": "infoMassEquivalent_nonneg"
+    },
+    {
+      "file": "Lean/DoubleSlitCore.lean",
+      "kind": "instance",
+      "name": "instance : ThermodynamicSystem ℝ ObservationState"
+    },
+    {
+      "file": "Lean/DoubleSlitCore.lean",
+      "kind": "lemma",
+      "name": "landauerBitEnergy_nonneg"
+    },
+    {
+      "file": "Lean/EpistemicDynamics.lean",
+      "kind": "theorem",
+      "name": "rollout_nullPolicy"
+    },
+    {
+      "file": "Lean/EpistemicDynamics.lean",
+      "kind": "theorem",
+      "name": "rollout_succ"
+    },
+    {
+      "file": "Lean/EpistemicDynamics.lean",
+      "kind": "theorem",
+      "name": "rollout_whichPathPolicy_distinguishability_invariant"
+    },
+    {
+      "file": "Lean/EpistemicDynamics.lean",
+      "kind": "theorem",
+      "name": "rollout_whichPathPolicy_visibility_zero_of_pos"
+    },
+    {
+      "file": "Lean/EpistemicDynamics.lean",
+      "kind": "theorem",
+      "name": "rollout_zero"
+    },
+    {
+      "file": "Lean/EpistemicGalois.lean",
+      "kind": "theorem",
+      "name": "acquirableInfo_mono"
+    },
+    {
+      "file": "Lean/EpistemicGalois.lean",
+      "kind": "theorem",
+      "name": "acquirableInfo_requiredEnergy"
+    },
+    {
+      "file": "Lean/EpistemicGalois.lean",
+      "kind": "theorem",
+      "name": "landauer_galois_connection"
+    },
+    {
+      "file": "Lean/EpistemicGalois.lean",
+      "kind": "theorem",
+      "name": "probe_budget_iff_info_bound"
+    },
+    {
+      "file": "Lean/EpistemicGalois.lean",
+      "kind": "theorem",
+      "name": "requiredEnergy_acquirableInfo"
+    },
+    {
+      "file": "Lean/EpistemicGalois.lean",
+      "kind": "theorem",
+      "name": "requiredEnergy_mono"
+    },
+    {
+      "file": "Lean/EpistemicMI.lean",
+      "kind": "theorem",
+      "name": "epistemicLandauerCost_le_landauerBitEnergy"
+    },
+    {
+      "file": "Lean/EpistemicMI.lean",
+      "kind": "theorem",
+      "name": "epistemicLandauerCost_nonneg"
+    },
+    {
+      "file": "Lean/EpistemicMI.lean",
+      "kind": "theorem",
+      "name": "epistemicLandauerCost_null"
+    },
+    {
+      "file": "Lean/EpistemicMI.lean",
+      "kind": "theorem",
+      "name": "epistemicLandauerCost_whichPath"
+    },
+    {
+      "file": "Lean/EpistemicMI.lean",
+      "kind": "theorem",
+      "name": "epistemicMIBits_le_one"
+    },
+    {
+      "file": "Lean/EpistemicMI.lean",
+      "kind": "theorem",
+      "name": "epistemicMIBits_nonneg"
+    },
+    {
+      "file": "Lean/EpistemicMI.lean",
+      "kind": "theorem",
+      "name": "epistemicMIBits_null"
+    },
+    {
+      "file": "Lean/EpistemicMI.lean",
+      "kind": "theorem",
+      "name": "epistemicMIBits_whichPath"
+    },
+    {
+      "file": "Lean/EpistemicMI.lean",
+      "kind": "theorem",
+      "name": "epistemicMI_le_log_two"
+    },
+    {
+      "file": "Lean/EpistemicMI.lean",
+      "kind": "theorem",
+      "name": "epistemicMI_nonneg"
+    },
+    {
+      "file": "Lean/EpistemicMI.lean",
+      "kind": "theorem",
+      "name": "epistemicMI_null"
+    },
+    {
+      "file": "Lean/EpistemicMI.lean",
+      "kind": "theorem",
+      "name": "epistemicMI_whichPath"
+    },
+    {
+      "file": "Lean/EpistemicMI.lean",
+      "kind": "theorem",
+      "name": "epistemicMI_whichPath_apply"
+    },
+    {
+      "file": "Lean/EpistemicNumericsContract.lean",
+      "kind": "def_prop",
+      "name": "NumericTraceConsistent"
+    },
+    {
+      "file": "Lean/EpistemicNumericsContract.lean",
+      "kind": "def_prop",
+      "name": "NumericTraceFullyConsistent"
+    },
+    {
+      "file": "Lean/EpistemicNumericsContract.lean",
+      "kind": "theorem",
+      "name": "ofRollout_aggregateCost"
+    },
+    {
+      "file": "Lean/EpistemicNumericsContract.lean",
+      "kind": "theorem",
+      "name": "ofRollout_aggregateMI"
+    },
+    {
+      "file": "Lean/EpistemicNumericsContract.lean",
+      "kind": "theorem",
+      "name": "ofRollout_consistent"
+    },
+    {
+      "file": "Lean/EpistemicNumericsContract.lean",
+      "kind": "theorem",
+      "name": "ofRollout_fullyConsistent"
+    },
+    {
+      "file": "Lean/EpistemicNumericsContract.lean",
+      "kind": "theorem",
+      "name": "traceRecordPolicyUtility_eq_policyUtility"
+    },
+    {
+      "file": "Lean/EpistemicNumericsContract.lean",
+      "kind": "theorem",
+      "name": "traceRecordPolicyUtility_le_aggregateMI"
+    },
+    {
+      "file": "Lean/EpistemicNumericsContract.lean",
+      "kind": "theorem",
+      "name": "traceRecord_aggregateCost_le"
+    },
+    {
+      "file": "Lean/EpistemicNumericsContract.lean",
+      "kind": "theorem",
+      "name": "traceRecord_aggregateCost_nonneg"
+    },
+    {
+      "file": "Lean/EpistemicNumericsContract.lean",
+      "kind": "theorem",
+      "name": "traceRecord_aggregateMI_le"
+    },
+    {
+      "file": "Lean/EpistemicNumericsContract.lean",
+      "kind": "theorem",
+      "name": "traceRecord_aggregateMI_nonneg"
+    },
+    {
+      "file": "Lean/EpistemicPerStepNumerics.lean",
+      "kind": "def_prop",
+      "name": "PerStepAggregateConsistent"
+    },
+    {
+      "file": "Lean/EpistemicPerStepNumerics.lean",
+      "kind": "def_prop",
+      "name": "PerStepNumericConsistent"
+    },
+    {
+      "file": "Lean/EpistemicPerStepNumerics.lean",
+      "kind": "theorem",
+      "name": "ofRollout_aggregateConsistent"
+    },
+    {
+      "file": "Lean/EpistemicPerStepNumerics.lean",
+      "kind": "theorem",
+      "name": "ofRollout_aggregateCost"
+    },
+    {
+      "file": "Lean/EpistemicPerStepNumerics.lean",
+      "kind": "theorem",
+      "name": "ofRollout_aggregateMI"
+    },
+    {
+      "file": "Lean/EpistemicPerStepNumerics.lean",
+      "kind": "theorem",
+      "name": "ofRollout_perStepConsistent"
+    },
+    {
+      "file": "Lean/EpistemicPerStepNumerics.lean",
+      "kind": "theorem",
+      "name": "ofRollout_stepCost"
+    },
+    {
+      "file": "Lean/EpistemicPerStepNumerics.lean",
+      "kind": "theorem",
+      "name": "ofRollout_stepMI"
+    },
+    {
+      "file": "Lean/EpistemicPerStepNumerics.lean",
+      "kind": "theorem",
+      "name": "ofRollout_toNumericTraceRecord"
+    },
+    {
+      "file": "Lean/EpistemicPerStepNumerics.lean",
+      "kind": "theorem",
+      "name": "perStepConsistent_implies_aggregateConsistent"
+    },
+    {
+      "file": "Lean/EpistemicPerStepNumerics.lean",
+      "kind": "theorem",
+      "name": "perStepRecordPolicyUtility_eq_policyUtility"
+    },
+    {
+      "file": "Lean/EpistemicPerStepNumerics.lean",
+      "kind": "theorem",
+      "name": "toNumericTraceRecord_consistent"
+    },
+    {
+      "file": "Lean/EpistemicPolicy.lean",
+      "kind": "def_prop",
+      "name": "IsConstrainedOptimalPolicyAt"
+    },
+    {
+      "file": "Lean/EpistemicPolicy.lean",
+      "kind": "def_prop",
+      "name": "IsOptimalPolicyIndexAt"
+    },
+    {
+      "file": "Lean/EpistemicPolicy.lean",
+      "kind": "def_prop",
+      "name": "PolicyAdmissible"
+    },
+    {
+      "file": "Lean/EpistemicPolicy.lean",
+      "kind": "theorem",
+      "name": "argmaxPolicyIndexAt_spec"
+    },
+    {
+      "file": "Lean/EpistemicPolicy.lean",
+      "kind": "theorem",
+      "name": "exists_constrainedOptimalPolicyAt"
+    },
+    {
+      "file": "Lean/EpistemicPolicy.lean",
+      "kind": "theorem",
+      "name": "exists_constrainedOptimal_basicPolicyFamily"
+    },
+    {
+      "file": "Lean/EpistemicPolicy.lean",
+      "kind": "theorem",
+      "name": "exists_optimalPolicyIndexAt"
+    },
+    {
+      "file": "Lean/EpistemicPolicy.lean",
+      "kind": "theorem",
+      "name": "policyAdmissible_nullPolicy"
+    },
+    {
+      "file": "Lean/EpistemicPolicy.lean",
+      "kind": "theorem",
+      "name": "policyAdmissible_whichPathPolicy"
+    },
+    {
+      "file": "Lean/EpistemicPolicy.lean",
+      "kind": "theorem",
+      "name": "policyUtility_le_cumulativeMI"
+    },
+    {
+      "file": "Lean/EpistemicRuntimeContract.lean",
+      "kind": "def_prop",
+      "name": "RuntimeTraceCoherent"
+    },
+    {
+      "file": "Lean/EpistemicRuntimeContract.lean",
+      "kind": "def_prop",
+      "name": "RuntimeTraceContractLandauer"
+    },
+    {
+      "file": "Lean/EpistemicRuntimeContract.lean",
+      "kind": "def_prop",
+      "name": "RuntimeTraceContractMI"
+    },
+    {
+      "file": "Lean/EpistemicRuntimeContract.lean",
+      "kind": "theorem",
+      "name": "constrainedOptimal_traceUtilityDominates"
+    },
+    {
+      "file": "Lean/EpistemicRuntimeContract.lean",
+      "kind": "theorem",
+      "name": "policyAdmissible_iff_traceStepsAdmissible"
+    },
+    {
+      "file": "Lean/EpistemicRuntimeContract.lean",
+      "kind": "theorem",
+      "name": "rollout_satisfies_traceCoherent"
+    },
+    {
+      "file": "Lean/EpistemicRuntimeContract.lean",
+      "kind": "theorem",
+      "name": "rollout_satisfies_traceContractLandauer"
+    },
+    {
+      "file": "Lean/EpistemicRuntimeContract.lean",
+      "kind": "theorem",
+      "name": "rollout_satisfies_traceContractMI"
+    },
+    {
+      "file": "Lean/EpistemicRuntimeContract.lean",
+      "kind": "theorem",
+      "name": "traceStateAt_succ"
+    },
+    {
+      "file": "Lean/EpistemicRuntimeContract.lean",
+      "kind": "theorem",
+      "name": "traceStateAt_zero"
+    },
+    {
+      "file": "Lean/EpistemicRuntimeContract.lean",
+      "kind": "theorem",
+      "name": "traceStep_MI_le_log_two"
+    },
+    {
+      "file": "Lean/EpistemicRuntimeContract.lean",
+      "kind": "theorem",
+      "name": "traceStep_landauer_le_bitEnergy"
+    },
+    {
+      "file": "Lean/EpistemicRuntimeSchemaContract.lean",
+      "kind": "def_prop",
+      "name": "EmittedTraceRolloutConsistent"
+    },
+    {
+      "file": "Lean/EpistemicRuntimeSchemaContract.lean",
+      "kind": "def_prop",
+      "name": "EmittedTraceWellFormed"
+    },
+    {
+      "file": "Lean/EpistemicRuntimeSchemaContract.lean",
+      "kind": "theorem",
+      "name": "emittedRolloutConsistent_policyUtility_eq"
+    },
+    {
+      "file": "Lean/EpistemicRuntimeSchemaContract.lean",
+      "kind": "theorem",
+      "name": "emittedRolloutConsistent_toAggregateConsistent"
+    },
+    {
+      "file": "Lean/EpistemicRuntimeSchemaContract.lean",
+      "kind": "theorem",
+      "name": "emittedRolloutConsistent_toNumericTraceConsistent"
+    },
+    {
+      "file": "Lean/EpistemicRuntimeSchemaContract.lean",
+      "kind": "theorem",
+      "name": "emittedRolloutConsistent_toPerStepConsistent"
+    },
+    {
+      "file": "Lean/EpistemicRuntimeSchemaContract.lean",
+      "kind": "theorem",
+      "name": "ofRollout_numericTraceConsistent"
+    },
+    {
+      "file": "Lean/EpistemicRuntimeSchemaContract.lean",
+      "kind": "theorem",
+      "name": "ofRollout_policyUtility_eq"
+    },
+    {
+      "file": "Lean/EpistemicRuntimeSchemaContract.lean",
+      "kind": "theorem",
+      "name": "ofRollout_rolloutConsistent"
+    },
+    {
+      "file": "Lean/EpistemicRuntimeSchemaContract.lean",
+      "kind": "theorem",
+      "name": "ofRollout_wellFormed"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "def_prop",
+      "name": "IsMaxMIProbeAt"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "def_prop",
+      "name": "IsMaxProbeIndexAt"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "theorem",
+      "name": "LandauerCostFromProbeStrength_le_landauerBitEnergy"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "theorem",
+      "name": "LandauerCostFromProbeStrength_mono"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "theorem",
+      "name": "LandauerCostFromProbeStrength_nonneg"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "theorem",
+      "name": "LandauerCostFromProbeStrength_nullProbe"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "def_prop",
+      "name": "ProbeDominates"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "def_prop",
+      "name": "ProbeDominatesAt"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "theorem",
+      "name": "ProbeStrength_le_one"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "theorem",
+      "name": "ProbeStrength_nonneg"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "theorem",
+      "name": "argmaxProbeIndexAt_spec"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "theorem",
+      "name": "argmax_nullWhichFamily_eq_which_of_pos"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "theorem",
+      "name": "collapse_on_whichPathProbe"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "theorem",
+      "name": "exists_maxProbeIndexAt"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "theorem",
+      "name": "interference_preserved_nullProbe"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "theorem",
+      "name": "measurementUpdateWhichPath_info_monotone"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "theorem",
+      "name": "measurementUpdateWhichPath_visibility_drop"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "theorem",
+      "name": "nullProbe_apply"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "theorem",
+      "name": "nullProbe_strength"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "theorem",
+      "name": "nullWhichFamily_one"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "theorem",
+      "name": "nullWhichFamily_zero"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "theorem",
+      "name": "whichPathMI_le_log_two"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "theorem",
+      "name": "whichPathMI_nonneg"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "theorem",
+      "name": "whichPathMI_whichPath_apply"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "theorem",
+      "name": "whichPathProbe_apply"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "theorem",
+      "name": "whichPathProbe_dominates_nullProbe"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "theorem",
+      "name": "whichPathProbe_isMax_on_null_pair"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "theorem",
+      "name": "whichPathProbe_isMax_on_singleton"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "theorem",
+      "name": "whichPathProbe_strength"
+    },
+    {
+      "file": "Lean/EpistemicSensing.lean",
+      "kind": "theorem",
+      "name": "whichPathProbe_strength_invariant"
+    },
+    {
+      "file": "Lean/EpistemicTelemetryApproximation.lean",
+      "kind": "def_prop",
+      "name": "NumericTraceApproxConsistent"
+    },
+    {
+      "file": "Lean/EpistemicTelemetryApproximation.lean",
+      "kind": "def_prop",
+      "name": "RuntimeTelemetrySchemaApproxConsistent"
+    },
+    {
+      "file": "Lean/EpistemicTelemetryApproximation.lean",
+      "kind": "theorem",
+      "name": "numericApprox_zero_implies_exact"
+    },
+    {
+      "file": "Lean/EpistemicTelemetryApproximation.lean",
+      "kind": "theorem",
+      "name": "telemetryApprox_ofRollout_zero"
+    },
+    {
+      "file": "Lean/EpistemicTelemetryApproximation.lean",
+      "kind": "theorem",
+      "name": "telemetryApprox_zero_implies_exact"
+    },
+    {
+      "file": "Lean/EpistemicTelemetryApproximation.lean",
+      "kind": "theorem",
+      "name": "telemetryApprox_zero_policyUtility_eq"
+    },
+    {
+      "file": "Lean/EpistemicTelemetryBridge.lean",
+      "kind": "def_prop",
+      "name": "RuntimeTelemetryAggregateConsistent"
+    },
+    {
+      "file": "Lean/EpistemicTelemetryBridge.lean",
+      "kind": "def_prop",
+      "name": "RuntimeTelemetrySchemaConsistent"
+    },
+    {
+      "file": "Lean/EpistemicTelemetryBridge.lean",
+      "kind": "def_prop",
+      "name": "RuntimeTelemetrySchemaWellFormed"
+    },
+    {
+      "file": "Lean/EpistemicTelemetryBridge.lean",
+      "kind": "theorem",
+      "name": "ofRollout_aggregateConsistent"
+    },
+    {
+      "file": "Lean/EpistemicTelemetryBridge.lean",
+      "kind": "theorem",
+      "name": "ofRollout_schemaConsistent"
+    },
+    {
+      "file": "Lean/EpistemicTelemetryBridge.lean",
+      "kind": "theorem",
+      "name": "ofRollout_schemaWellFormed"
+    },
+    {
+      "file": "Lean/EpistemicTelemetryBridge.lean",
+      "kind": "theorem",
+      "name": "telemetryAggregateConsistent_policyUtility_eq"
+    },
+    {
+      "file": "Lean/EpistemicTelemetryBridge.lean",
+      "kind": "theorem",
+      "name": "telemetryAggregateConsistent_toNumericTraceConsistent"
+    },
+    {
+      "file": "Lean/EpistemicTelemetryBridge.lean",
+      "kind": "theorem",
+      "name": "telemetrySchemaConsistent_policyUtility_eq"
+    },
+    {
+      "file": "Lean/EpistemicTelemetryBridge.lean",
+      "kind": "theorem",
+      "name": "telemetrySchemaConsistent_toAggregateConsistent"
+    },
+    {
+      "file": "Lean/EpistemicTelemetryBridge.lean",
+      "kind": "theorem",
+      "name": "telemetrySchemaConsistent_toEmittedRolloutConsistent"
+    },
+    {
+      "file": "Lean/EpistemicTelemetryBridge.lean",
+      "kind": "theorem",
+      "name": "telemetrySchemaConsistent_toNumericTraceConsistent"
+    },
+    {
+      "file": "Lean/EpistemicTelemetryBridge.lean",
+      "kind": "theorem",
+      "name": "telemetrySchemaConsistent_toPerStepConsistent"
+    },
+    {
+      "file": "Lean/EpistemicTelemetryBridge.lean",
+      "kind": "theorem",
+      "name": "telemetrySchemaConsistent_wellFormed"
+    },
+    {
+      "file": "Lean/EpistemicTelemetryQuantitativeUtility.lean",
+      "kind": "theorem",
+      "name": "numericApprox_utility_diff_le"
+    },
+    {
+      "file": "Lean/EpistemicTelemetryQuantitativeUtility.lean",
+      "kind": "theorem",
+      "name": "telemetryApprox_zero_utility_diff_zero"
+    },
+    {
+      "file": "Lean/EpistemicTelemetryQuantitativeUtility.lean",
+      "kind": "theorem",
+      "name": "utilityApproxBound_nonneg"
+    },
+    {
+      "file": "Lean/EpistemicTelemetryQuantitativeUtility.lean",
+      "kind": "theorem",
+      "name": "utilityApproxBound_zero"
+    },
+    {
+      "file": "Lean/EpistemicTelemetrySolverCalibration.lean",
+      "kind": "def_prop",
+      "name": "SolverCalibrationAggregateAssumption"
+    },
+    {
+      "file": "Lean/EpistemicTelemetrySolverCalibration.lean",
+      "kind": "def_prop",
+      "name": "SolverCalibrationSchemaAssumption"
+    },
+    {
+      "file": "Lean/EpistemicTelemetrySolverCalibration.lean",
+      "kind": "theorem",
+      "name": "epsCostAgg_nonneg"
+    },
+    {
+      "file": "Lean/EpistemicTelemetrySolverCalibration.lean",
+      "kind": "theorem",
+      "name": "epsCostStep_nonneg"
+    },
+    {
+      "file": "Lean/EpistemicTelemetrySolverCalibration.lean",
+      "kind": "theorem",
+      "name": "epsMIAgg_nonneg"
+    },
+    {
+      "file": "Lean/EpistemicTelemetrySolverCalibration.lean",
+      "kind": "theorem",
+      "name": "epsMIStep_nonneg"
+    },
+    {
+      "file": "Lean/EpistemicTelemetrySolverCalibration.lean",
+      "kind": "theorem",
+      "name": "solverCalibration_utilityBound_nonneg"
+    },
+    {
+      "file": "Lean/EpistemicTelemetrySolverCalibration.lean",
+      "kind": "theorem",
+      "name": "solverCalibration_utility_diff_le"
+    },
+    {
+      "file": "Lean/EpistemicTraceDerivedEpsilonCertificate.lean",
+      "kind": "theorem",
+      "name": "traceEpsilonCertificate_bound_nonneg"
+    },
+    {
+      "file": "Lean/EpistemicTraceDerivedEpsilonCertificate.lean",
+      "kind": "theorem",
+      "name": "traceEpsilonCertificate_utility_diff_le"
+    },
+    {
+      "file": "Lean/EpistemicTraceDerivedEpsilonCertificate.lean",
+      "kind": "theorem",
+      "name": "traceResidualCost_nonneg"
+    },
+    {
+      "file": "Lean/EpistemicTraceDerivedEpsilonCertificate.lean",
+      "kind": "theorem",
+      "name": "traceResidualMI_nonneg"
+    },
+    {
+      "file": "Lean/EpistemicTraceDerivedEpsilonCertificate.lean",
+      "kind": "theorem",
+      "name": "traceResidual_numericApproxConsistent"
+    },
+    {
+      "file": "Lean/EpistemicTraceDrivenCalibrationWitness.lean",
+      "kind": "theorem",
+      "name": "traceCalibrationWitnessAt_bound_nonneg"
+    },
+    {
+      "file": "Lean/EpistemicTraceDrivenCalibrationWitness.lean",
+      "kind": "theorem",
+      "name": "traceCalibrationWitnessAt_utility_diff_le"
+    },
+    {
+      "file": "Lean/EpistemicTrajectoryMI.lean",
+      "kind": "theorem",
+      "name": "cumulativeEpistemicLandauerCost_le"
+    },
+    {
+      "file": "Lean/EpistemicTrajectoryMI.lean",
+      "kind": "theorem",
+      "name": "cumulativeEpistemicLandauerCost_nonneg"
+    },
+    {
+      "file": "Lean/EpistemicTrajectoryMI.lean",
+      "kind": "theorem",
+      "name": "cumulativeEpistemicLandauerCost_nullPolicy"
+    },
+    {
+      "file": "Lean/EpistemicTrajectoryMI.lean",
+      "kind": "theorem",
+      "name": "cumulativeEpistemicMIBits_le"
+    },
+    {
+      "file": "Lean/EpistemicTrajectoryMI.lean",
+      "kind": "theorem",
+      "name": "cumulativeEpistemicMIBits_nonneg"
+    },
+    {
+      "file": "Lean/EpistemicTrajectoryMI.lean",
+      "kind": "theorem",
+      "name": "cumulativeEpistemicMI_le"
+    },
+    {
+      "file": "Lean/EpistemicTrajectoryMI.lean",
+      "kind": "theorem",
+      "name": "cumulativeEpistemicMI_nonneg"
+    },
+    {
+      "file": "Lean/EpistemicTrajectoryMI.lean",
+      "kind": "theorem",
+      "name": "cumulativeEpistemicMI_nullPolicy"
+    },
+    {
+      "file": "Lean/ErasureChannel.lean",
+      "kind": "theorem",
+      "name": "idealResetErasure_rhoPlus_dissipation_eq_landauerBitEnergy"
+    },
+    {
+      "file": "Lean/ErasureChannel.lean",
+      "kind": "theorem",
+      "name": "idealResetErasure_saturates"
+    },
+    {
+      "file": "Lean/ErasureChannel.lean",
+      "kind": "theorem",
+      "name": "idealResetErasure_saturationQuality"
+    },
+    {
+      "file": "Lean/ErasureChannel.lean",
+      "kind": "theorem",
+      "name": "resetChannel_diagonal_entropy_drop"
+    },
+    {
+      "file": "Lean/ErasureChannel.lean",
+      "kind": "theorem",
+      "name": "resetChannel_diagonal_entropy_drop_rhoPlus_eq_log_two"
+    },
+    {
+      "file": "Lean/ErasureChannel.lean",
+      "kind": "theorem",
+      "name": "resetChannel_entropy_zero"
+    },
+    {
+      "file": "Lean/ErasureChannel.lean",
+      "kind": "theorem",
+      "name": "resetChannel_landauerCost_zero"
+    },
+    {
+      "file": "Lean/ErasureChannel.lean",
+      "kind": "theorem",
+      "name": "resetChannel_map_entry"
+    },
+    {
+      "file": "Lean/ErasureChannel.lean",
+      "kind": "theorem",
+      "name": "resetChannel_output_eq_rhoZero"
+    },
+    {
+      "file": "Lean/ErasureChannel.lean",
+      "kind": "theorem",
+      "name": "resetChannel_output_eq_rhoZero_carrier"
+    },
+    {
+      "file": "Lean/ErasureChannel.lean",
+      "kind": "theorem",
+      "name": "resetChannel_output_vonNeumannEntropy_zero"
+    },
+    {
+      "file": "Lean/ErasureChannel.lean",
+      "kind": "theorem",
+      "name": "resetChannel_pathEntropyBits_drop_rhoPlus_eq_one"
+    },
+    {
+      "file": "Lean/ErasureChannel.lean",
+      "kind": "theorem",
+      "name": "resetChannel_pathEntropyBits_zero"
+    },
+    {
+      "file": "Lean/ErasureChannel.lean",
+      "kind": "theorem",
+      "name": "resetChannel_tp"
+    },
+    {
+      "file": "Lean/ErasureChannel.lean",
+      "kind": "theorem",
+      "name": "resetChannel_tp_aux"
+    },
+    {
+      "file": "Lean/ErasureChannel.lean",
+      "kind": "theorem",
+      "name": "resetK0_conjTranspose"
+    },
+    {
+      "file": "Lean/ErasureChannel.lean",
+      "kind": "theorem",
+      "name": "resetK0_conj_mul"
+    },
+    {
+      "file": "Lean/ErasureChannel.lean",
+      "kind": "theorem",
+      "name": "resetK1_conjTranspose"
+    },
+    {
+      "file": "Lean/ErasureChannel.lean",
+      "kind": "theorem",
+      "name": "resetK1_conj_mul"
+    },
+    {
+      "file": "Lean/ErasureChannel.lean",
+      "kind": "theorem",
+      "name": "resetOutputState_diag_0"
+    },
+    {
+      "file": "Lean/ErasureChannel.lean",
+      "kind": "theorem",
+      "name": "resetOutputState_diag_1"
+    },
+    {
+      "file": "Lean/ErasureChannel.lean",
+      "kind": "theorem",
+      "name": "resetOutputState_eq_rhoZero"
+    },
+    {
+      "file": "Lean/ErasureChannel.lean",
+      "kind": "theorem",
+      "name": "rhoZeroCarrier_posSemidef"
+    },
+    {
+      "file": "Lean/ErasureChannel.lean",
+      "kind": "theorem",
+      "name": "rhoZeroCarrier_trace_one"
+    },
+    {
+      "file": "Lean/ErasureChannel.lean",
+      "kind": "theorem",
+      "name": "rhoZero_carrier_det_eq_zero"
+    },
+    {
+      "file": "Lean/ErasureChannel.lean",
+      "kind": "theorem",
+      "name": "vonNeumannEntropy_rhoZero"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "lemma",
+      "name": "psiOne_normalized"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "lemma",
+      "name": "psiPlus_mul_star"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "lemma",
+      "name": "psiPlus_normalized"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "lemma",
+      "name": "psiZero_normalized"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "lemma",
+      "name": "psi_times_conj"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoOne_argmax_nullWhichFamily"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoOne_complementarity_squared_eq_one"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoOne_exists_constrainedOptimal_nullWhichFamily"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoOne_fringeVisibility"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoOne_landauerCostDiagonal"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoOne_measurementUpdate_states_eq"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoOne_observationCanonical_eq_after_whichPath"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoOne_pathEntropyBits"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoOne_pathWeight0"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoOne_pathWeight1"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoOne_vonNeumannDiagonal"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoOne_whichPathDistinguishability"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "lemma",
+      "name": "rhoPlus_carrier_apply"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "lemma",
+      "name": "rhoPlus_carrier_half"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoPlus_complementarity_squared_eq_one"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoPlus_fringeVisibility"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoPlus_landauerCostDiagonal_eq_landauerBitEnergy"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoPlus_measurementUpdate_new_V_eq_zero"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoPlus_observationCanonical_I"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoPlus_observationCanonical_V"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoPlus_pathEntropyBits_eq_one"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoPlus_pathWeight0"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoPlus_pathWeight1"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoPlus_vonNeumannDiagonal_eq_log_two"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoPlus_whichPathApply_fringeVisibility"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoPlus_whichPathApply_pathEntropyBits"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoPlus_whichPathApply_whichPathDistinguishability"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoPlus_whichPathDistinguishability"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoZero_argmax_nullWhichFamily"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoZero_complementarity_squared_eq_one"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoZero_exists_constrainedOptimal_nullWhichFamily"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoZero_fringeVisibility"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoZero_landauerCostDiagonal"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoZero_measurementUpdate_states_eq"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoZero_observationCanonical_eq_after_whichPath"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoZero_pathEntropyBits"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoZero_pathWeight0"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoZero_pathWeight1"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoZero_vonNeumannDiagonal"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "theorem",
+      "name": "rhoZero_whichPathDistinguishability"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "lemma",
+      "name": "sqrt2_ne_zero"
+    },
+    {
+      "file": "Lean/ExamplesQubit.lean",
+      "kind": "lemma",
+      "name": "sqrt2_pos"
+    },
+    {
+      "file": "Lean/ExamplesQubitEpistemic.lean",
+      "kind": "theorem",
+      "name": "rhoOne_epistemicLandauerCost_whichPath"
+    },
+    {
+      "file": "Lean/ExamplesQubitEpistemic.lean",
+      "kind": "theorem",
+      "name": "rhoOne_epistemicMI_whichPath"
+    },
+    {
+      "file": "Lean/ExamplesQubitEpistemic.lean",
+      "kind": "theorem",
+      "name": "rhoPlus_epistemicLandauerCost_whichPath"
+    },
+    {
+      "file": "Lean/ExamplesQubitEpistemic.lean",
+      "kind": "theorem",
+      "name": "rhoPlus_epistemicMI_whichPath"
+    },
+    {
+      "file": "Lean/ExamplesQubitEpistemic.lean",
+      "kind": "theorem",
+      "name": "rhoZero_epistemicLandauerCost_whichPath"
+    },
+    {
+      "file": "Lean/ExamplesQubitEpistemic.lean",
+      "kind": "theorem",
+      "name": "rhoZero_epistemicMI_whichPath"
+    },
+    {
+      "file": "Lean/GateCompat.lean",
+      "kind": "theorem",
+      "name": "admissible_densityMatrix_whichPath"
+    },
+    {
+      "file": "Lean/GateCompat.lean",
+      "kind": "theorem",
+      "name": "densityMatrixThermo_freeEnergy_bounded"
+    },
+    {
+      "file": "Lean/GateCompat.lean",
+      "kind": "theorem",
+      "name": "densityMatrixThermo_freeEnergy_nonpos"
+    },
+    {
+      "file": "Lean/GateCompat.lean",
+      "kind": "theorem",
+      "name": "knowingDeviceLedgerEntry_cost_bounded"
+    },
+    {
+      "file": "Lean/GateCompat.lean",
+      "kind": "theorem",
+      "name": "knowingDeviceLedgerEntry_cost_nonneg"
+    },
+    {
+      "file": "Lean/GateCompat.lean",
+      "kind": "theorem",
+      "name": "knowingDeviceLedgerEntry_whichPath"
+    },
+    {
+      "file": "Lean/GeneralDimension.lean",
+      "kind": "lemma",
+      "name": "negMulLog_nat_mul"
+    },
+    {
+      "file": "Lean/GeneralDimension.lean",
+      "kind": "lemma",
+      "name": "sum_negMulLog_scaled_diag"
+    },
+    {
+      "file": "Lean/GeneralDimension.lean",
+      "kind": "theorem",
+      "name": "vonNeumannDiagonal_n_le_log_n"
+    },
+    {
+      "file": "Lean/GeneralResidualCoherence.lean",
+      "kind": "theorem",
+      "name": "diagonalPurity_le_one"
+    },
+    {
+      "file": "Lean/GeneralResidualCoherence.lean",
+      "kind": "theorem",
+      "name": "diagonalPurity_nonneg"
+    },
+    {
+      "file": "Lean/GeneralResidualCoherence.lean",
+      "kind": "theorem",
+      "name": "diagonalPurity_qubit"
+    },
+    {
+      "file": "Lean/GeneralResidualCoherence.lean",
+      "kind": "theorem",
+      "name": "hermitian_sq_diag_eq_sum_normSq"
+    },
+    {
+      "file": "Lean/GeneralResidualCoherence.lean",
+      "kind": "theorem",
+      "name": "normSq_diag_eq_re_sq"
+    },
+    {
+      "file": "Lean/GeneralResidualCoherence.lean",
+      "kind": "theorem",
+      "name": "normSq_entry_le_diag_mul"
+    },
+    {
+      "file": "Lean/GeneralResidualCoherence.lean",
+      "kind": "theorem",
+      "name": "offDiagonalPurity_eq_sum_offdiag"
+    },
+    {
+      "file": "Lean/GeneralResidualCoherence.lean",
+      "kind": "theorem",
+      "name": "offDiagonalPurity_eq_zero_iff_diagonal"
+    },
+    {
+      "file": "Lean/GeneralResidualCoherence.lean",
+      "kind": "theorem",
+      "name": "offDiagonalPurity_le_complement"
+    },
+    {
+      "file": "Lean/GeneralResidualCoherence.lean",
+      "kind": "theorem",
+      "name": "offDiagonalPurity_nonneg"
+    },
+    {
+      "file": "Lean/GeneralResidualCoherence.lean",
+      "kind": "theorem",
+      "name": "offDiagonalPurity_qubit"
+    },
+    {
+      "file": "Lean/GeneralResidualCoherence.lean",
+      "kind": "theorem",
+      "name": "one_sub_diagonalPurity_qubit"
+    },
+    {
+      "file": "Lean/GeneralResidualCoherence.lean",
+      "kind": "theorem",
+      "name": "residualCoherenceCapacity_purity_eq_one_iff_pure"
+    },
+    {
+      "file": "Lean/GeneralResidualCoherence.lean",
+      "kind": "theorem",
+      "name": "residualCoherenceCapacity_purity_le_one"
+    },
+    {
+      "file": "Lean/GeneralResidualCoherence.lean",
+      "kind": "theorem",
+      "name": "residualCoherenceCapacity_purity_mem_Icc"
+    },
+    {
+      "file": "Lean/GeneralResidualCoherence.lean",
+      "kind": "theorem",
+      "name": "residualCoherenceCapacity_purity_nonneg"
+    },
+    {
+      "file": "Lean/GeneralResidualCoherence.lean",
+      "kind": "theorem",
+      "name": "residualCoherenceCapacity_purity_qubit"
+    },
+    {
+      "file": "Lean/GeneralResidualCoherence.lean",
+      "kind": "theorem",
+      "name": "trace_sq_eq_sum_normSq"
+    },
+    {
+      "file": "Lean/GeneralResidualCoherence.lean",
+      "kind": "theorem",
+      "name": "trace_sq_le_one"
+    },
+    {
+      "file": "Lean/GeneralVisibility.lean",
+      "kind": "theorem",
+      "name": "abs_entry_le_sqrt_diag_mul"
+    },
+    {
+      "file": "Lean/GeneralVisibility.lean",
+      "kind": "theorem",
+      "name": "coherenceL1_carrier_le"
+    },
+    {
+      "file": "Lean/GeneralVisibility.lean",
+      "kind": "theorem",
+      "name": "coherenceL1_le_sqrtDoubleSum"
+    },
+    {
+      "file": "Lean/GeneralVisibility.lean",
+      "kind": "theorem",
+      "name": "det_submatrix_two"
+    },
+    {
+      "file": "Lean/GeneralVisibility.lean",
+      "kind": "theorem",
+      "name": "fringeVisibility_n_le_one"
+    },
+    {
+      "file": "Lean/GeneralVisibility.lean",
+      "kind": "theorem",
+      "name": "fringeVisibility_n_nonneg"
+    },
+    {
+      "file": "Lean/GeneralVisibility.lean",
+      "kind": "theorem",
+      "name": "fringeVisibility_n_whichPath_apply"
+    },
+    {
+      "file": "Lean/GeneralVisibility.lean",
+      "kind": "theorem",
+      "name": "posSemidef_det_nonneg_fin_two"
+    },
+    {
+      "file": "Lean/GeneralVisibility.lean",
+      "kind": "theorem",
+      "name": "sqrt_doubleSum_eq_sq_sub_one"
+    },
+    {
+      "file": "Lean/GeneralVisibility.lean",
+      "kind": "theorem",
+      "name": "sqrt_doubleSum_le_pred"
+    },
+    {
+      "file": "Lean/GeneralVisibility.lean",
+      "kind": "theorem",
+      "name": "sum_sqrt_sq_le_card"
+    },
+    {
+      "file": "Lean/InfoEntropy.lean",
+      "kind": "theorem",
+      "name": "pathWeight_le_one"
+    },
+    {
+      "file": "Lean/InfoEntropy.lean",
+      "kind": "theorem",
+      "name": "quantumMutualInfo_diagonal_le_log_two"
+    },
+    {
+      "file": "Lean/InfoEntropy.lean",
+      "kind": "theorem",
+      "name": "quantumMutualInfo_diagonal_n_nonneg"
+    },
+    {
+      "file": "Lean/InfoEntropy.lean",
+      "kind": "theorem",
+      "name": "quantumMutualInfo_diagonal_n_qubit_eq"
+    },
+    {
+      "file": "Lean/InfoEntropy.lean",
+      "kind": "theorem",
+      "name": "quantumMutualInfo_diagonal_nonneg"
+    },
+    {
+      "file": "Lean/InfoEntropy.lean",
+      "kind": "theorem",
+      "name": "quantumMutualInfo_diagonal_whichPath"
+    },
+    {
+      "file": "Lean/InfoEntropy.lean",
+      "kind": "theorem",
+      "name": "shannonBinary_eq_binEntropy"
+    },
+    {
+      "file": "Lean/InfoEntropy.lean",
+      "kind": "theorem",
+      "name": "shannonBinary_le_log_two"
+    },
+    {
+      "file": "Lean/InfoEntropy.lean",
+      "kind": "theorem",
+      "name": "shannonBinary_symm"
+    },
+    {
+      "file": "Lean/InfoEntropy.lean",
+      "kind": "theorem",
+      "name": "vonNeumannDiagonal_eq_shannon_path1"
+    },
+    {
+      "file": "Lean/InfoEntropy.lean",
+      "kind": "theorem",
+      "name": "vonNeumannDiagonal_le_log_two"
+    },
+    {
+      "file": "Lean/InfoEntropy.lean",
+      "kind": "theorem",
+      "name": "vonNeumannDiagonal_n_eq_vonNeumannDiagonal"
+    },
+    {
+      "file": "Lean/InfoEntropy.lean",
+      "kind": "theorem",
+      "name": "vonNeumannDiagonal_n_nonneg"
+    },
+    {
+      "file": "Lean/InfoEntropy.lean",
+      "kind": "theorem",
+      "name": "vonNeumannDiagonal_nonneg"
+    },
+    {
+      "file": "Lean/InfoEntropy.lean",
+      "kind": "theorem",
+      "name": "vonNeumannDiagonal_whichPath_apply"
+    },
+    {
+      "file": "Lean/InformationCostIdentity.lean",
+      "kind": "theorem",
+      "name": "epistemic_landauer_as_bit_times_scale"
+    },
+    {
+      "file": "Lean/InformationCostIdentity.lean",
+      "kind": "theorem",
+      "name": "epistemic_landauer_monotone_in_probe_bits"
+    },
+    {
+      "file": "Lean/InformationCostIdentity.lean",
+      "kind": "theorem",
+      "name": "infoEnergyLowerBound_monotone_bits"
+    },
+    {
+      "file": "Lean/InformationCostIdentity.lean",
+      "kind": "theorem",
+      "name": "landauer_ratio_le_one_minus_residual"
+    },
+    {
+      "file": "Lean/InformationCostIdentity.lean",
+      "kind": "theorem",
+      "name": "one_minus_ratio_le_residualCoherence"
+    },
+    {
+      "file": "Lean/InformationCostIdentity.lean",
+      "kind": "theorem",
+      "name": "residualCoherence_antitone_pathEntropyBits"
+    },
+    {
+      "file": "Lean/InformationCostIdentity.lean",
+      "kind": "theorem",
+      "name": "residualCoherence_eq_one_minus_epistemic_bits"
+    },
+    {
+      "file": "Lean/InformationCostIdentity.lean",
+      "kind": "theorem",
+      "name": "residual_antitone_in_path_bits"
+    },
+    {
+      "file": "Lean/KleinInequality.lean",
+      "kind": "theorem",
+      "name": "diag_unitary_conj_re_eq"
+    },
+    {
+      "file": "Lean/KleinInequality.lean",
+      "kind": "theorem",
+      "name": "gibbs_inequality"
+    },
+    {
+      "file": "Lean/KleinInequality.lean",
+      "kind": "theorem",
+      "name": "spectralRelativeEntropy_nonneg"
+    },
+    {
+      "file": "Lean/KleinInequality.lean",
+      "kind": "lemma",
+      "name": "unitary_col_diagonal_star_mul"
+    },
+    {
+      "file": "Lean/KleinInequality.lean",
+      "kind": "theorem",
+      "name": "unitary_col_normSq_sum"
+    },
+    {
+      "file": "Lean/KleinInequality.lean",
+      "kind": "lemma",
+      "name": "unitary_row_diagonal_mul_star"
+    },
+    {
+      "file": "Lean/KleinInequality.lean",
+      "kind": "theorem",
+      "name": "unitary_row_normSq_sum"
+    },
+    {
+      "file": "Lean/KleinInequality.lean",
+      "kind": "theorem",
+      "name": "vonNeumannEntropy_le_sum_negMulLog_diag_unitary_conj"
+    },
+    {
+      "file": "Lean/KnowingFibreInstance.lean",
+      "kind": "theorem",
+      "name": "landauerCostDiagonal_eq_kB_eraseWork"
+    },
+    {
+      "file": "Lean/KnowingFibreInstance.lean",
+      "kind": "theorem",
+      "name": "measureFeedback_admissible_iff"
+    },
+    {
+      "file": "Lean/KnowingFibreInstance.lean",
+      "kind": "theorem",
+      "name": "measureFeedback_null_instance"
+    },
+    {
+      "file": "Lean/KnowingFibreInstance.lean",
+      "kind": "theorem",
+      "name": "measurementCost_eq_kBT_epistemicMI"
+    },
+    {
+      "file": "Lean/KnowingFibreInstance.lean",
+      "kind": "theorem",
+      "name": "pathBornErase_processFamily"
+    },
+    {
+      "file": "Lean/KnowingFibreInstance.lean",
+      "kind": "theorem",
+      "name": "pathBornErase_secondLaw"
+    },
+    {
+      "file": "Lean/KnowingFibreInstance.lean",
+      "kind": "theorem",
+      "name": "pathEraseHypothesis_default"
+    },
+    {
+      "file": "Lean/KnowingFibreInstance.lean",
+      "kind": "theorem",
+      "name": "shannonEntropy_pathBornDist"
+    },
+    {
+      "file": "Lean/KnowingFibreLaw.lean",
+      "kind": "theorem",
+      "name": "erase_pathRecord_cost_ge_bits"
+    },
+    {
+      "file": "Lean/KnowingFibreLaw.lean",
+      "kind": "theorem",
+      "name": "erase_pathRecord_cost_ge_complementarity"
+    },
+    {
+      "file": "Lean/KnowingFibreLaw.lean",
+      "kind": "theorem",
+      "name": "erase_pathRecord_cost_ge_visibility_sq"
+    },
+    {
+      "file": "Lean/KnowingFibreLaw.lean",
+      "kind": "theorem",
+      "name": "erase_pathRecord_work"
+    },
+    {
+      "file": "Lean/KnowingFibreLaw.lean",
+      "kind": "theorem",
+      "name": "landauerBitEnergy_eq_kB"
+    },
+    {
+      "file": "Lean/KnowingFibreLaw.lean",
+      "kind": "theorem",
+      "name": "measureFeedback_extWork_le_landauerBitEnergy"
+    },
+    {
+      "file": "Lean/KnowingFibreLaw.lean",
+      "kind": "theorem",
+      "name": "measure_then_erase_no_net_work"
+    },
+    {
+      "file": "Lean/KnowingFibreLaw.lean",
+      "kind": "theorem",
+      "name": "negMulLog_ge_mul_one_sub"
+    },
+    {
+      "file": "Lean/KnowingFibreLaw.lean",
+      "kind": "theorem",
+      "name": "one_sub_distinguishability_sq_le_two_mul_entropy"
+    },
+    {
+      "file": "Lean/KnowingFibreLaw.lean",
+      "kind": "theorem",
+      "name": "pathRecordJoint_jointEntropy"
+    },
+    {
+      "file": "Lean/KnowingFibreLaw.lean",
+      "kind": "theorem",
+      "name": "pathRecordJoint_marginalX"
+    },
+    {
+      "file": "Lean/KnowingFibreLaw.lean",
+      "kind": "theorem",
+      "name": "pathRecordJoint_marginalY"
+    },
+    {
+      "file": "Lean/KnowingFibreLaw.lean",
+      "kind": "theorem",
+      "name": "pathRecordJoint_mutualInformation"
+    },
+    {
+      "file": "Lean/KnowingFibreLaw.lean",
+      "kind": "theorem",
+      "name": "readoutCost_le_landauerBitEnergy_of_secondLaw"
+    },
+    {
+      "file": "Lean/KnowingFibreLaw.lean",
+      "kind": "theorem",
+      "name": "whichPath_measureFeedback_secondLaw"
+    },
+    {
+      "file": "Lean/KroneckerEigen.lean",
+      "kind": "theorem",
+      "name": "carrier_kronecker_spectral"
+    },
+    {
+      "file": "Lean/KroneckerEigen.lean",
+      "kind": "theorem",
+      "name": "charpoly_kronecker_carrier"
+    },
+    {
+      "file": "Lean/KroneckerEigen.lean",
+      "kind": "theorem",
+      "name": "charpoly_tensorDensity_carrier"
+    },
+    {
+      "file": "Lean/KroneckerEigen.lean",
+      "kind": "theorem",
+      "name": "mul_kronecker_mul'"
+    },
+    {
+      "file": "Lean/KroneckerEigen.lean",
+      "kind": "theorem",
+      "name": "star_kronecker"
+    },
+    {
+      "file": "Lean/KroneckerEigen.lean",
+      "kind": "theorem",
+      "name": "sum_negMulLog_tensor_eigenvalues"
+    },
+    {
+      "file": "Lean/KroneckerEigen.lean",
+      "kind": "theorem",
+      "name": "tensorRefDensity_diagonal_carrier"
+    },
+    {
+      "file": "Lean/KroneckerEigen.lean",
+      "kind": "theorem",
+      "name": "unitary_kronecker_prod"
+    },
+    {
+      "file": "Lean/KroneckerEigen.lean",
+      "kind": "theorem",
+      "name": "vonNeumannEntropy_eq_of_carrier_charpoly_eq"
+    },
+    {
+      "file": "Lean/KroneckerEigen.lean",
+      "kind": "theorem",
+      "name": "vonNeumannEntropy_tensorDensity_eq"
+    },
+    {
+      "file": "Lean/LandauerBound.lean",
+      "kind": "theorem",
+      "name": "erasure_dissipation_nonneg"
+    },
+    {
+      "file": "Lean/LandauerBound.lean",
+      "kind": "theorem",
+      "name": "landauerCostDiagonal_le_landauerBitEnergy"
+    },
+    {
+      "file": "Lean/LandauerBound.lean",
+      "kind": "theorem",
+      "name": "landauerCostDiagonal_n_le_logb_landauerBitEnergy"
+    },
+    {
+      "file": "Lean/LandauerBound.lean",
+      "kind": "theorem",
+      "name": "landauerCostDiagonal_n_nonneg"
+    },
+    {
+      "file": "Lean/LandauerBound.lean",
+      "kind": "theorem",
+      "name": "landauerCostDiagonal_n_qubit_eq"
+    },
+    {
+      "file": "Lean/LandauerBound.lean",
+      "kind": "theorem",
+      "name": "landauerCostDiagonal_nonneg"
+    },
+    {
+      "file": "Lean/LandauerBound.lean",
+      "kind": "theorem",
+      "name": "landauerCostDiagonal_whichPathInvariant"
+    },
+    {
+      "file": "Lean/LandauerBound.lean",
+      "kind": "theorem",
+      "name": "landauerCost_eq_bitEnergy_times_extracted"
+    },
+    {
+      "file": "Lean/LandauerBound.lean",
+      "kind": "lemma",
+      "name": "log_two_pos"
+    },
+    {
+      "file": "Lean/LandauerBound.lean",
+      "kind": "theorem",
+      "name": "maximal_extraction_collapses_coherence"
+    },
+    {
+      "file": "Lean/LandauerBound.lean",
+      "kind": "theorem",
+      "name": "null_extraction_preserves_coherence"
+    },
+    {
+      "file": "Lean/LandauerBound.lean",
+      "kind": "theorem",
+      "name": "pathEntropyBits_le_one"
+    },
+    {
+      "file": "Lean/LandauerBound.lean",
+      "kind": "theorem",
+      "name": "pathEntropyBits_n_le_logb_two"
+    },
+    {
+      "file": "Lean/LandauerBound.lean",
+      "kind": "theorem",
+      "name": "pathEntropyBits_n_nonneg"
+    },
+    {
+      "file": "Lean/LandauerBound.lean",
+      "kind": "theorem",
+      "name": "pathEntropyBits_n_qubit_eq"
+    },
+    {
+      "file": "Lean/LandauerBound.lean",
+      "kind": "theorem",
+      "name": "pathEntropyBits_nonneg"
+    },
+    {
+      "file": "Lean/LandauerBound.lean",
+      "kind": "theorem",
+      "name": "principle_of_maximal_information_collapse"
+    },
+    {
+      "file": "Lean/LandauerBound.lean",
+      "kind": "theorem",
+      "name": "principle_of_maximal_information_collapse_n"
+    },
+    {
+      "file": "Lean/LandauerBound.lean",
+      "kind": "theorem",
+      "name": "residualCoherenceCapacity_n_qubit_eq"
+    },
+    {
+      "file": "Lean/Learning/EvidenceCost.lean",
+      "kind": "theorem",
+      "name": "evidenceBitsPerJoule_le"
+    },
+    {
+      "file": "Lean/Learning/EvidenceCost.lean",
+      "kind": "theorem",
+      "name": "evidenceBits_cost_ge"
+    },
+    {
+      "file": "Lean/Learning/EvidenceCost.lean",
+      "kind": "theorem",
+      "name": "landauerBitEnergy_pos'"
+    },
+    {
+      "file": "Lean/Learning/EvidenceCost.lean",
+      "kind": "theorem",
+      "name": "pathEvidencePerJoule_le"
+    },
+    {
+      "file": "Lean/Learning/EvidenceCost.lean",
+      "kind": "theorem",
+      "name": "pathEvidence_cost_ge_max"
+    },
+    {
+      "file": "Lean/LindbladDynamics.lean",
+      "kind": "theorem",
+      "name": "dephasingSolution_tendsto_diagonal"
+    },
+    {
+      "file": "Lean/LindbladDynamics.lean",
+      "kind": "theorem",
+      "name": "dephasingSolution_trace_preserved"
+    },
+    {
+      "file": "Lean/LindbladDynamics.lean",
+      "kind": "theorem",
+      "name": "dephasingSolution_zero"
+    },
+    {
+      "file": "Lean/LindbladDynamics.lean",
+      "kind": "theorem",
+      "name": "dephasing_dissipator_diagonal"
+    },
+    {
+      "file": "Lean/LindbladDynamics.lean",
+      "kind": "theorem",
+      "name": "dephasing_dissipator_offdiag"
+    },
+    {
+      "file": "Lean/LindbladDynamics.lean",
+      "kind": "theorem",
+      "name": "dissipator_trace_zero"
+    },
+    {
+      "file": "Lean/LindbladDynamics.lean",
+      "kind": "theorem",
+      "name": "singleDissipator_trace_zero"
+    },
+    {
+      "file": "Lean/LindbladDynamics.lean",
+      "kind": "theorem",
+      "name": "strong_dephasing_kills_offdiag"
+    },
+    {
+      "file": "Lean/LindbladDynamics.lean",
+      "kind": "theorem",
+      "name": "whichPath_eq_rho_plus_dissipator"
+    },
+    {
+      "file": "Lean/LindbladStreamD.lean",
+      "kind": "theorem",
+      "name": "streamD_limit_to_Lueders_states"
+    },
+    {
+      "file": "Lean/LogSum.lean",
+      "kind": "lemma",
+      "name": "log_sum_ineq"
+    },
+    {
+      "file": "Lean/MeasurementChannel.lean",
+      "kind": "theorem",
+      "name": "apply_compose"
+    },
+    {
+      "file": "Lean/MeasurementChannel.lean",
+      "kind": "theorem",
+      "name": "compose_map"
+    },
+    {
+      "file": "Lean/MeasurementChannel.lean",
+      "kind": "theorem",
+      "name": "identity_map"
+    },
+    {
+      "file": "Lean/MeasurementChannel.lean",
+      "kind": "theorem",
+      "name": "map_expand"
+    },
+    {
+      "file": "Lean/MeasurementChannel.lean",
+      "kind": "theorem",
+      "name": "map_posSemidef"
+    },
+    {
+      "file": "Lean/MeasurementChannel.lean",
+      "kind": "theorem",
+      "name": "pathProjector_conjTranspose"
+    },
+    {
+      "file": "Lean/MeasurementChannel.lean",
+      "kind": "theorem",
+      "name": "pathProjector_conj_mul_entry"
+    },
+    {
+      "file": "Lean/MeasurementChannel.lean",
+      "kind": "theorem",
+      "name": "pathProjector_mul_orthogonal"
+    },
+    {
+      "file": "Lean/MeasurementChannel.lean",
+      "kind": "theorem",
+      "name": "pathProjector_mul_self"
+    },
+    {
+      "file": "Lean/MeasurementChannel.lean",
+      "kind": "theorem",
+      "name": "pathProjector_tp_aux"
+    },
+    {
+      "file": "Lean/MeasurementChannel.lean",
+      "kind": "theorem",
+      "name": "posSemidef_map_term"
+    },
+    {
+      "file": "Lean/MeasurementChannel.lean",
+      "kind": "theorem",
+      "name": "trace_map_eq"
+    },
+    {
+      "file": "Lean/MeasurementChannel.lean",
+      "kind": "theorem",
+      "name": "trace_map_one"
+    },
+    {
+      "file": "Lean/MeasurementChannel.lean",
+      "kind": "theorem",
+      "name": "trace_mul_sum"
+    },
+    {
+      "file": "Lean/MeasurementChannel.lean",
+      "kind": "theorem",
+      "name": "whichPath_map_apply_entry"
+    },
+    {
+      "file": "Lean/MeasurementChannel.lean",
+      "kind": "theorem",
+      "name": "whichPath_map_eq_diagonal"
+    },
+    {
+      "file": "Lean/MeasurementCost.lean",
+      "kind": "theorem",
+      "name": "historyCost_le"
+    },
+    {
+      "file": "Lean/MeasurementCost.lean",
+      "kind": "theorem",
+      "name": "historyCost_nonneg"
+    },
+    {
+      "file": "Lean/MeasurementCost.lean",
+      "kind": "theorem",
+      "name": "historyCost_null"
+    },
+    {
+      "file": "Lean/MeasurementCost.lean",
+      "kind": "theorem",
+      "name": "historyCost_whichPath_repeat"
+    },
+    {
+      "file": "Lean/MeasurementCost.lean",
+      "kind": "theorem",
+      "name": "measurementCost_le_landauerBitEnergy"
+    },
+    {
+      "file": "Lean/MeasurementCost.lean",
+      "kind": "theorem",
+      "name": "measurementCost_nonneg"
+    },
+    {
+      "file": "Lean/MeasurementCost.lean",
+      "kind": "theorem",
+      "name": "measurementCost_null"
+    },
+    {
+      "file": "Lean/MeasurementCost.lean",
+      "kind": "theorem",
+      "name": "measurementCost_whichPath"
+    },
+    {
+      "file": "Lean/MeasurementCost.lean",
+      "kind": "theorem",
+      "name": "measurementCost_whichPathRollout"
+    },
+    {
+      "file": "Lean/MeasurementCost.lean",
+      "kind": "theorem",
+      "name": "measurementCost_whichPath_channel_invariant"
+    },
+    {
+      "file": "Lean/PMICEntropyInterior.lean",
+      "kind": "lemma",
+      "name": "binEntropyOverQuad_half"
+    },
+    {
+      "file": "Lean/PMICEntropyInterior.lean",
+      "kind": "lemma",
+      "name": "continuousOn_entropyBoundK_Ici_one"
+    },
+    {
+      "file": "Lean/PMICEntropyInterior.lean",
+      "kind": "lemma",
+      "name": "deriv_binEntropyOverQuad_neg"
+    },
+    {
+      "file": "Lean/PMICEntropyInterior.lean",
+      "kind": "lemma",
+      "name": "deriv_entropyBoundK_pos"
+    },
+    {
+      "file": "Lean/PMICEntropyInterior.lean",
+      "kind": "lemma",
+      "name": "differentiableOn_entropyBoundK_Ioo_one"
+    },
+    {
+      "file": "Lean/PMICEntropyInterior.lean",
+      "kind": "lemma",
+      "name": "entropyBoundK_one"
+    },
+    {
+      "file": "Lean/PMICEntropyInterior.lean",
+      "kind": "lemma",
+      "name": "entropyBoundK_pos"
+    },
+    {
+      "file": "Lean/PMICEntropyInterior.lean",
+      "kind": "lemma",
+      "name": "four_mul_x_one_sub_x_mul_log_two_interior"
+    },
+    {
+      "file": "Lean/PMICEntropyInterior.lean",
+      "kind": "lemma",
+      "name": "hasDerivAt_binEntropyOverQuad"
+    },
+    {
+      "file": "Lean/PMICEntropyInterior.lean",
+      "kind": "lemma",
+      "name": "hasDerivAt_entropyBoundK"
+    },
+    {
+      "file": "Lean/PMICEntropyInterior.lean",
+      "kind": "lemma",
+      "name": "log_one_add_sub_half_pos"
+    },
+    {
+      "file": "Lean/PMICEntropyInterior.lean",
+      "kind": "lemma",
+      "name": "quad_log_lt_of_lt_half"
+    },
+    {
+      "file": "Lean/PMICEntropyInterior.lean",
+      "kind": "lemma",
+      "name": "two_mul_log_one_add_gt"
+    },
+    {
+      "file": "Lean/PMICVisibility.lean",
+      "kind": "lemma",
+      "name": "four_mul_x_one_sub_x_mul_log_two_le_binEntropy"
+    },
+    {
+      "file": "Lean/PMICVisibility.lean",
+      "kind": "lemma",
+      "name": "log_two_pos'"
+    },
+    {
+      "file": "Lean/PMICVisibility.lean",
+      "kind": "lemma",
+      "name": "quadratic_le_entropy_bits"
+    },
+    {
+      "file": "Lean/PMICVisibility.lean",
+      "kind": "theorem",
+      "name": "visibility_sq_le_coherence_capacity"
+    },
+    {
+      "file": "Lean/ProbeOptimization.lean",
+      "kind": "def_prop",
+      "name": "IsConstrainedOptimalAt"
+    },
+    {
+      "file": "Lean/ProbeOptimization.lean",
+      "kind": "def_prop",
+      "name": "IsOptimalProbeIndexAt"
+    },
+    {
+      "file": "Lean/ProbeOptimization.lean",
+      "kind": "def_prop",
+      "name": "ProbeSelectionAdmissible"
+    },
+    {
+      "file": "Lean/ProbeOptimization.lean",
+      "kind": "theorem",
+      "name": "ProbeSelectionAdmissible_nullProbe"
+    },
+    {
+      "file": "Lean/ProbeOptimization.lean",
+      "kind": "theorem",
+      "name": "ProbeSelectionAdmissible_whichPathProbe"
+    },
+    {
+      "file": "Lean/ProbeOptimization.lean",
+      "kind": "theorem",
+      "name": "ProbeUtility_eq_strength_at_lambda_zero"
+    },
+    {
+      "file": "Lean/ProbeOptimization.lean",
+      "kind": "theorem",
+      "name": "ProbeUtility_le_strength"
+    },
+    {
+      "file": "Lean/ProbeOptimization.lean",
+      "kind": "theorem",
+      "name": "argmaxUtilityProbeIndexAt_spec"
+    },
+    {
+      "file": "Lean/ProbeOptimization.lean",
+      "kind": "theorem",
+      "name": "exists_constrainedOptimalAt"
+    },
+    {
+      "file": "Lean/ProbeOptimization.lean",
+      "kind": "theorem",
+      "name": "exists_optimalProbeIndexAt"
+    },
+    {
+      "file": "Lean/ProbeOptimization.lean",
+      "kind": "theorem",
+      "name": "landauerBitEnergy_pos"
+    },
+    {
+      "file": "Lean/PrototypeSolverCalibration.lean",
+      "kind": "theorem",
+      "name": "prototypeCalibration_epsCostAgg"
+    },
+    {
+      "file": "Lean/PrototypeSolverCalibration.lean",
+      "kind": "theorem",
+      "name": "prototypeCalibration_epsCostStep"
+    },
+    {
+      "file": "Lean/PrototypeSolverCalibration.lean",
+      "kind": "theorem",
+      "name": "prototypeCalibration_epsMIAgg"
+    },
+    {
+      "file": "Lean/PrototypeSolverCalibration.lean",
+      "kind": "theorem",
+      "name": "prototypeCalibration_epsMIStep"
+    },
+    {
+      "file": "Lean/PrototypeSolverCalibration.lean",
+      "kind": "theorem",
+      "name": "prototypeCalibration_utilityBound_nonneg"
+    },
+    {
+      "file": "Lean/PrototypeSolverCalibration.lean",
+      "kind": "theorem",
+      "name": "prototypeCalibration_utility_diff_le"
+    },
+    {
+      "file": "Lean/PrototypeSolverCalibration.lean",
+      "kind": "theorem",
+      "name": "prototypeWitness_bound_nonneg"
+    },
+    {
+      "file": "Lean/PrototypeSolverCalibration.lean",
+      "kind": "theorem",
+      "name": "prototypeWitness_utility_diff_le"
+    },
+    {
+      "file": "Lean/QuantumClassicalBridge.lean",
+      "kind": "theorem",
+      "name": "complementarity_fringe_path"
+    },
+    {
+      "file": "Lean/QuantumClassicalBridge.lean",
+      "kind": "theorem",
+      "name": "diag_im_zero"
+    },
+    {
+      "file": "Lean/QuantumClassicalBridge.lean",
+      "kind": "theorem",
+      "name": "diag_nonneg_complex"
+    },
+    {
+      "file": "Lean/QuantumClassicalBridge.lean",
+      "kind": "theorem",
+      "name": "diag_star_eq"
+    },
+    {
+      "file": "Lean/QuantumClassicalBridge.lean",
+      "kind": "theorem",
+      "name": "fringeVisibility_eq_zero_iff"
+    },
+    {
+      "file": "Lean/QuantumClassicalBridge.lean",
+      "kind": "theorem",
+      "name": "fringeVisibility_le_one"
+    },
+    {
+      "file": "Lean/QuantumClassicalBridge.lean",
+      "kind": "theorem",
+      "name": "fringeVisibility_nonneg"
+    },
+    {
+      "file": "Lean/QuantumClassicalBridge.lean",
+      "kind": "theorem",
+      "name": "fringeVisibility_pos_iff"
+    },
+    {
+      "file": "Lean/QuantumClassicalBridge.lean",
+      "kind": "theorem",
+      "name": "fringeVisibility_whichPath_apply"
+    },
+    {
+      "file": "Lean/QuantumClassicalBridge.lean",
+      "kind": "theorem",
+      "name": "isHermitian_carrier"
+    },
+    {
+      "file": "Lean/QuantumClassicalBridge.lean",
+      "kind": "theorem",
+      "name": "normSq_coherence_le_product"
+    },
+    {
+      "file": "Lean/QuantumClassicalBridge.lean",
+      "kind": "theorem",
+      "name": "observationStateCanonical_complementary"
+    },
+    {
+      "file": "Lean/QuantumClassicalBridge.lean",
+      "kind": "theorem",
+      "name": "observationStateOf_complementary"
+    },
+    {
+      "file": "Lean/QuantumClassicalBridge.lean",
+      "kind": "theorem",
+      "name": "observationStateOf_fringe_complementary"
+    },
+    {
+      "file": "Lean/QuantumClassicalBridge.lean",
+      "kind": "theorem",
+      "name": "pathWeight0_add_pathWeight1"
+    },
+    {
+      "file": "Lean/QuantumClassicalBridge.lean",
+      "kind": "theorem",
+      "name": "pathWeight_nonneg"
+    },
+    {
+      "file": "Lean/QuantumClassicalBridge.lean",
+      "kind": "theorem",
+      "name": "pathWeight_nonneg'"
+    },
+    {
+      "file": "Lean/QuantumClassicalBridge.lean",
+      "kind": "theorem",
+      "name": "pathWeight_prod_le_quarter"
+    },
+    {
+      "file": "Lean/QuantumClassicalBridge.lean",
+      "kind": "theorem",
+      "name": "pathWeight_sum"
+    },
+    {
+      "file": "Lean/QuantumClassicalBridge.lean",
+      "kind": "theorem",
+      "name": "pathWeight_whichPath_apply"
+    },
+    {
+      "file": "Lean/QuantumClassicalBridge.lean",
+      "kind": "theorem",
+      "name": "whichPathDistinguishability_le_one"
+    },
+    {
+      "file": "Lean/QuantumClassicalBridge.lean",
+      "kind": "theorem",
+      "name": "whichPathDistinguishability_mem_Icc"
+    },
+    {
+      "file": "Lean/QuantumClassicalBridge.lean",
+      "kind": "theorem",
+      "name": "whichPathDistinguishability_nonneg"
+    },
+    {
+      "file": "Lean/QuantumClassicalBridge.lean",
+      "kind": "theorem",
+      "name": "whichPathDistinguishability_whichPath_apply"
+    },
+    {
+      "file": "Lean/QuantumMutualInfo.lean",
+      "kind": "theorem",
+      "name": "quantumMutualInfo_eq_entropy_minus_conditional"
+    },
+    {
+      "file": "Lean/QuantumMutualInfo.lean",
+      "kind": "theorem",
+      "name": "quantumMutualInfo_eq_entropy_minus_conditional_B_given_A"
+    },
+    {
+      "file": "Lean/QuantumMutualInfo.lean",
+      "kind": "theorem",
+      "name": "quantumMutualInfo_le"
+    },
+    {
+      "file": "Lean/QuantumMutualInfo.lean",
+      "kind": "theorem",
+      "name": "quantumMutualInfo_nonneg"
+    },
+    {
+      "file": "Lean/QuantumMutualInfo.lean",
+      "kind": "theorem",
+      "name": "quantumMutualInfo_product_eq_zero"
+    },
+    {
+      "file": "Lean/QuantumMutualInfo.lean",
+      "kind": "theorem",
+      "name": "sum_negMulLog_le_sum_negMulLog_marginals"
+    },
+    {
+      "file": "Lean/QuantumMutualInfo.lean",
+      "kind": "theorem",
+      "name": "vonNeumannEntropy_le_add_partialTrace"
+    },
+    {
+      "file": "Lean/SchrodingerDynamics.lean",
+      "kind": "theorem",
+      "name": "conjTranspose_mul_conjTranspose_self"
+    },
+    {
+      "file": "Lean/SchrodingerDynamics.lean",
+      "kind": "theorem",
+      "name": "conjTranspose_mul_self_of_self_mul_conjTranspose"
+    },
+    {
+      "file": "Lean/SchrodingerDynamics.lean",
+      "kind": "theorem",
+      "name": "unitaryChannel_compose_adjoint_map"
+    },
+    {
+      "file": "Lean/SchrodingerDynamics.lean",
+      "kind": "theorem",
+      "name": "unitaryChannel_map"
+    },
+    {
+      "file": "Lean/SchrodingerDynamics.lean",
+      "kind": "theorem",
+      "name": "unitaryChannel_preserves_psd"
+    },
+    {
+      "file": "Lean/SchrodingerDynamics.lean",
+      "kind": "theorem",
+      "name": "unitaryChannel_preserves_trace"
+    },
+    {
+      "file": "Lean/SimLeanBridge.lean",
+      "kind": "theorem",
+      "name": "D_sq_le_one"
+    },
+    {
+      "file": "Lean/SimLeanBridge.lean",
+      "kind": "theorem",
+      "name": "V_sq_le_one"
+    },
+    {
+      "file": "Lean/SimLeanBridge.lean",
+      "kind": "theorem",
+      "name": "toDensityMatrix_carrier"
+    },
+    {
+      "file": "Lean/TensorPartialTrace.lean",
+      "kind": "theorem",
+      "name": "conjTranspose_kronecker"
+    },
+    {
+      "file": "Lean/TensorPartialTrace.lean",
+      "kind": "theorem",
+      "name": "conjTranspose_mul_mul_apply_self"
+    },
+    {
+      "file": "Lean/TensorPartialTrace.lean",
+      "kind": "theorem",
+      "name": "partialTraceLeftFin_reindex_kronecker"
+    },
+    {
+      "file": "Lean/TensorPartialTrace.lean",
+      "kind": "theorem",
+      "name": "partialTraceLeftFin_tensorDensity_carrier"
+    },
+    {
+      "file": "Lean/TensorPartialTrace.lean",
+      "kind": "theorem",
+      "name": "partialTraceLeftProd_kronecker"
+    },
+    {
+      "file": "Lean/TensorPartialTrace.lean",
+      "kind": "theorem",
+      "name": "partialTraceLeftProd_tensor_carriers"
+    },
+    {
+      "file": "Lean/TensorPartialTrace.lean",
+      "kind": "theorem",
+      "name": "partialTraceLeftProd_toDensityMatrix_carrier"
+    },
+    {
+      "file": "Lean/TensorPartialTrace.lean",
+      "kind": "theorem",
+      "name": "partialTraceLeftProd_toDensityMatrix_tensor"
+    },
+    {
+      "file": "Lean/TensorPartialTrace.lean",
+      "kind": "theorem",
+      "name": "partialTraceRightFin_reindex_kronecker"
+    },
+    {
+      "file": "Lean/TensorPartialTrace.lean",
+      "kind": "theorem",
+      "name": "partialTraceRightFin_tensorDensity_carrier"
+    },
+    {
+      "file": "Lean/TensorPartialTrace.lean",
+      "kind": "theorem",
+      "name": "partialTraceRightProd_kronecker"
+    },
+    {
+      "file": "Lean/TensorPartialTrace.lean",
+      "kind": "theorem",
+      "name": "partialTraceRightProd_tensor_carriers"
+    },
+    {
+      "file": "Lean/TensorPartialTrace.lean",
+      "kind": "theorem",
+      "name": "partialTraceRightProd_toDensityMatrix_carrier"
+    },
+    {
+      "file": "Lean/TensorPartialTrace.lean",
+      "kind": "theorem",
+      "name": "partialTraceRightProd_toDensityMatrix_tensor"
+    },
+    {
+      "file": "Lean/TensorPartialTrace.lean",
+      "kind": "theorem",
+      "name": "posSemidef_kronecker"
+    },
+    {
+      "file": "Lean/TensorPartialTrace.lean",
+      "kind": "theorem",
+      "name": "posSemidef_partialTraceLeftProd"
+    },
+    {
+      "file": "Lean/TensorPartialTrace.lean",
+      "kind": "theorem",
+      "name": "posSemidef_partialTraceRightProd"
+    },
+    {
+      "file": "Lean/TensorPartialTrace.lean",
+      "kind": "lemma",
+      "name": "reindex_symm_reindex"
+    },
+    {
+      "file": "Lean/TensorPartialTrace.lean",
+      "kind": "theorem",
+      "name": "sum_diag_kronecker_conj_left"
+    },
+    {
+      "file": "Lean/TensorPartialTrace.lean",
+      "kind": "theorem",
+      "name": "sum_diag_kronecker_conj_right"
+    },
+    {
+      "file": "Lean/TensorPartialTrace.lean",
+      "kind": "theorem",
+      "name": "trace_partialTraceLeftFin"
+    },
+    {
+      "file": "Lean/TensorPartialTrace.lean",
+      "kind": "theorem",
+      "name": "trace_partialTraceLeftProd"
+    },
+    {
+      "file": "Lean/TensorPartialTrace.lean",
+      "kind": "theorem",
+      "name": "trace_partialTraceRightFin"
+    },
+    {
+      "file": "Lean/TensorPartialTrace.lean",
+      "kind": "theorem",
+      "name": "trace_partialTraceRightProd"
+    },
+    {
+      "file": "Lean/TensorPartialTrace.lean",
+      "kind": "lemma",
+      "name": "trace_reindex_self"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "charmatrix_diagonal'"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "charmatrix_unitary_conj"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "charmatrix_unitary_conj'"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "charpoly_diagonal'"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "charpoly_eq_prod_eigenvalues"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "charpoly_unitary_conj"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "charpoly_unitary_conj'"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "density_eigenvalue_mul_one_sub_eq_zero_of_trace_sq_eq_one"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "density_eigenvalues_le_one"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "density_eigenvalues_nonneg"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "density_eigenvalues_sum_eq_one"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "density_eigenvalues_sum_eq_one_real"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "det_eq_of_charpoly_eq"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "eigenvalue_multiset_eq_of_charpoly_eq"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "pureCarrier_trace_mul_self"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "roots_prod_X_sub_C_fin"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "trace_eq_sum_eigenvalues_hermitian"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "trace_mul_self_eq_sum_eigenvalues_sq"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "trace_mul_self_re_eq_sum_sq"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "trace_unitary_conj"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "vonNeumannEntropy_congr_eigenvalues"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "vonNeumannEntropy_eq_of_det_carrier_eq_two"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "vonNeumannEntropy_eq_of_eigenvalues_reindex"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "vonNeumannEntropy_eq_sum_negMulLog_of_diagonal_carrier"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "vonNeumannEntropy_eq_sum_negMulLog_of_real_map_eq"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "vonNeumannEntropy_eq_zero_of_trace_sq_eq_one"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "vonNeumannEntropy_le_log_n"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "vonNeumannEntropy_nonneg"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "vonNeumannEntropy_pure_eq_zero"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "vonNeumannEntropy_qubit_det_eq_zero"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "vonNeumannEntropy_unitarily_invariant"
+    },
+    {
+      "file": "Lean/VonNeumannEntropy.lean",
+      "kind": "theorem",
+      "name": "vonNeumannEntropy_unitarily_invariant_two"
+    },
+    {
+      "file": "Lean/WhichPathMeasurementUpdate.lean",
+      "kind": "theorem",
+      "name": "collapse_all_fringes_iff_zeros_offdiag"
+    },
+    {
+      "file": "Lean/WhichPathMeasurementUpdate.lean",
+      "kind": "theorem",
+      "name": "interference_preserved_identity"
+    },
+    {
+      "file": "Lean/WhichPathMeasurementUpdate.lean",
+      "kind": "theorem",
+      "name": "measurementUpdateWhichPath_I_eq"
+    },
+    {
+      "file": "Lean/WhichPathMeasurementUpdate.lean",
+      "kind": "theorem",
+      "name": "measurementUpdateWhichPath_landauer_eq"
+    },
+    {
+      "file": "Lean/WhichPathMeasurementUpdate.lean",
+      "kind": "theorem",
+      "name": "measurementUpdateWhichPath_landauer_le_landauerBitEnergy"
+    },
+    {
+      "file": "Lean/WhichPathMeasurementUpdate.lean",
+      "kind": "theorem",
+      "name": "measurementUpdateWhichPath_new_V"
+    }
+  ],
+  "generated_from": "4ad0c00cc97dc4c66b74a8b249fc0cc6988ce192",
+  "rule": "Every Lean declaration of a default lake target that can state a proposition (theorem, lemma, axiom, instance, def or abbrev of a Prop, example) has a formal_parity.json row whose Coq, Agda and Haskell twins prove it, or is listed here. The list was generated once from the Lean sources and may only shrink: `formal-parity coverage` refuses an entry the base list does not hold (DebtGrew), and `formal-parity coverage --write-debt` only removes paid entries.",
+  "schema": "umst_lean_only_debt_v1"
+}
