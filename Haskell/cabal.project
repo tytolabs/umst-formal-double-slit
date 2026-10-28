@@ -3,6 +3,10 @@
 packages: .
 allow-newer: all
 
+-- The compiler liquidhaskell-0.9.10.1.2 is built for (each LiquidHaskell release targets one GHC), shared with
+-- umst-formal, so both formal repositories run one LiquidHaskell pipeline (formal-parity liquid-check).
+with-compiler: ghc-9.10.1
+
 -- umst-formal at the Lake pin of Lean/lakefile.lean (scripts/check_formal_pins.py keeps the two equal): the
 -- knowing-fibre-law suite evaluates its executable second law (UMST.Process).
 source-repository-package

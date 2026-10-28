@@ -1754,6 +1754,174 @@
     "class": "composed",
     "reason": "the erase case of SecondLaw on the reset of a verification's record (umst-formal CostOfInformation.bitErasure_cost, KnowingFibreLaw.erase_pathRecord_cost_ge_bits and the Englert bound)"
    }
+  },
+  {
+   "id": "epistemic_galois.required_energy_mono",
+   "statement": "the energy an information requirement needs at a non-negative temperature is monotone in the requirement",
+   "lean": {
+    "name": "UMST.DoubleSlit.requiredEnergy_mono",
+    "file": "Lean/EpistemicGalois.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "requiredEnergy_mono",
+    "file": "Coq/EpistemicGalois.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "requiredEnergy-mono",
+    "file": "Agda/EpistemicGalois.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "requiredEnergy_mono",
+    "file": "Haskell/src/EpistemicGaloisExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "epistemic_galois.acquirable_info_mono",
+   "statement": "the information an energy budget buys at a positive temperature is monotone in the budget",
+   "lean": {
+    "name": "UMST.DoubleSlit.acquirableInfo_mono",
+    "file": "Lean/EpistemicGalois.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "acquirableInfo_mono",
+    "file": "Coq/EpistemicGalois.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "acquirableInfo-mono",
+    "file": "Agda/EpistemicGalois.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "acquirableInfo_mono",
+    "file": "Haskell/src/EpistemicGaloisExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_galois.landauer_galois_connection",
+   "statement": "at a positive temperature the energy I bits need is within a budget E exactly when I is within the bits E buys (the Landauer Galois connection)",
+   "lean": {
+    "name": "UMST.DoubleSlit.landauer_galois_connection",
+    "file": "Lean/EpistemicGalois.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "landauer_galois_connection",
+    "file": "Coq/EpistemicGalois.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "landauer-galois-connection",
+    "file": "Agda/EpistemicGalois.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "landauer_galois_connection",
+    "file": "Haskell/src/EpistemicGaloisExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::info_fits"
+   }
+  },
+  {
+   "id": "epistemic_galois.required_energy_acquirable_info",
+   "statement": "the energy the bits a budget buys need is the budget",
+   "lean": {
+    "name": "UMST.DoubleSlit.requiredEnergy_acquirableInfo",
+    "file": "Lean/EpistemicGalois.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "requiredEnergy_acquirableInfo",
+    "file": "Coq/EpistemicGalois.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "requiredEnergy-acquirableInfo",
+    "file": "Agda/EpistemicGalois.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "requiredEnergy_acquirableInfo",
+    "file": "Haskell/src/EpistemicGaloisExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "epistemic_galois.acquirable_info_required_energy",
+   "statement": "the bits the energy of I bits buys are I",
+   "lean": {
+    "name": "UMST.DoubleSlit.acquirableInfo_requiredEnergy",
+    "file": "Lean/EpistemicGalois.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "acquirableInfo_requiredEnergy",
+    "file": "Coq/EpistemicGalois.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "acquirableInfo-requiredEnergy",
+    "file": "Agda/EpistemicGalois.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "acquirableInfo_requiredEnergy",
+    "file": "Haskell/src/EpistemicGaloisExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_galois.probe_budget_iff_info_bound",
+   "statement": "a path probe fits an energy budget exactly when its information fits the bits the budget buys",
+   "lean": {
+    "name": "UMST.DoubleSlit.probe_budget_iff_info_bound",
+    "file": "Lean/EpistemicGalois.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "probe_budget_iff_info_bound",
+    "file": "Coq/EpistemicGalois.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "probe-budget-iff-info-bound",
+    "file": "Agda/EpistemicGalois.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "probe_budget_iff_info_bound",
+    "file": "Haskell/src/EpistemicGaloisExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::knowing_budget"
+   }
   }
  ]
 }

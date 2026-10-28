@@ -1,4 +1,4 @@
-cabal-version:      3.16
+cabal-version:      3.0
 
 -- The cabal-version field refers to the version of the .cabal specification,
 -- and can be different from the cabal-install (the tool) version and the
@@ -50,6 +50,15 @@ extra-doc-files:    CHANGELOG.md
 -- Extra source files to be distributed with the package, such as examples, or a tutorial module.
 -- extra-source-files:
 
+-- Flag: build the private library liquid-twins, which compiles the Haskell twins that are LiquidHaskell refinement
+-- proofs under the LiquidHaskell plugin; `formal-parity liquid-check --root umst-formal-double-slit` builds it (cabal
+-- build -f liquid lib:liquid-twins) and records the files it checked SAFE in ../liquid_checked.json. Default False, so
+-- the plain build needs no liquidhaskell.
+flag liquid
+    description: Check the refinement-proof twins with LiquidHaskell (requires liquidhaskell and z3)
+    default:     False
+    manual:      True
+
 common warnings
     ghc-options: -Wall
 
@@ -66,6 +75,7 @@ library
         DoubleSlit,
         MeasurementCost,
         EpistemicGalois,
+        EpistemicGaloisExact,
         LandauerExtension,
         MonoidalState,
         TelemetryParser
@@ -76,7 +86,7 @@ library
     -- LANGUAGE extensions used by modules in this package.
     -- other-extensions:
 
-    build-depends:    base ^>=4.22.0.0,
+    build-depends:    base >= 4.20 && < 5,
                       aeson,
                       bytestring,
                       text
@@ -101,7 +111,7 @@ executable umst-formal-double-slit
     -- other-extensions:
 
     -- Other library packages from which modules are imported.
-    build-depends:    base ^>=4.22.0.0
+    build-depends:    base >= 4.20 && < 5
 
     -- Directories containing source files.
     hs-source-dirs:   app
@@ -133,7 +143,7 @@ test-suite umst-formal-double-slit-test
 
     -- Test dependencies.
     build-depends:
-        base ^>=4.22.0.0,
+        base >= 4.20 && < 5,
         umst-formal-double-slit,
         QuickCheck >= 2.14,
         aeson,
@@ -146,7 +156,7 @@ test-suite landauer-einstein-sanity
     type:             exitcode-stdio-1.0
     main-is:          LandauerEinsteinSanity.hs
     hs-source-dirs:   test
-    build-depends:    base ^>=4.22.0.0
+    build-depends:    base >= 4.20 && < 5
 
 -- The knowing fibre against umst-formal's executable second law (UMST.Process), the one module this suite takes
 -- from umst-formal (pinned in cabal.project at the Lake pin of Lean/lakefile.lean).
@@ -157,7 +167,7 @@ test-suite knowing-fibre-law
     main-is:          KnowingFibreLawProps.hs
     hs-source-dirs:   test
     build-depends:
-        base ^>=4.22.0.0,
+        base >= 4.20 && < 5,
         QuickCheck >= 2.14,
         umst-formal-double-slit,
         umst-formal
@@ -172,7 +182,22 @@ test-suite evidence-cost
     main-is:          EvidenceCostProps.hs
     hs-source-dirs:   test
     build-depends:
-        base ^>=4.22.0.0,
+        base >= 4.20 && < 5,
         QuickCheck >= 2.14,
         umst-formal
     mixins:           umst-formal (UMST.Process as UMSTFormal.Process)
+
+-- The Haskell twins that are LiquidHaskell refinement proofs, compiled under the plugin: a module here builds only
+-- when LiquidHaskell checks every refinement signature in it SAFE. The main library compiles the same sources, where
+-- the {-@ … @-} annotations are comments.
+library liquid-twins
+    exposed-modules:
+        EpistemicGaloisExact
+    hs-source-dirs:   src
+    build-depends:
+        base          >= 4.20 && < 5,
+        liquidhaskell >= 0.9.10 && < 0.9.11
+    ghc-options:      -Wall -fplugin=LiquidHaskell
+    default-language: Haskell2010
+    if !flag(liquid)
+        buildable: False

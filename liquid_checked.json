@@ -1,0 +1,20 @@
+{
+  "checked_at_wall": "2026-10-28T21:39:06Z",
+  "count": 1,
+  "entries": [
+    {
+      "file": "Haskell/src/EpistemicGaloisExact.hs",
+      "module": "EpistemicGaloisExact",
+      "result": "SAFE",
+      "sha256": "bda633da2908ce1c2aae464f745caeebf8549ecd9605e56a31abeeeca82cb232"
+    }
+  ],
+  "rule": "Each entry is a Haskell file of the cabal library liquid-twins that LiquidHaskell checked SAFE, with the SHA-256 of the text it checked. formal-parity coverage counts a Haskell twin with a refinement signature as LiquidChecked only when its file's present text has the digest recorded here; formal-parity liquid-check --write is the one writer, and the preflight's liquid step reruns the check and refuses a ledger that differs (LiquidLedgerStale).",
+  "schema": "umst_liquid_checked_v1",
+  "toolchain": {
+    "ghc": "9.10.1",
+    "liquid-fixpoint": "0.9.6.3.2",
+    "liquidhaskell": "0.9.10.1.2",
+    "z3": "Z3 version 5.3.2 - 64 bit"
+  }
+}

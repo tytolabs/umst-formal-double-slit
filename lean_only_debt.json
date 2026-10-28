@@ -1,5 +1,5 @@
 {
-  "count": 600,
+  "count": 594,
   "entries": [
     {
       "file": "Lean/Chem/GroundStates.lean",
@@ -330,36 +330,6 @@
       "file": "Lean/EpistemicDynamics.lean",
       "kind": "theorem",
       "name": "rollout_zero"
-    },
-    {
-      "file": "Lean/EpistemicGalois.lean",
-      "kind": "theorem",
-      "name": "acquirableInfo_mono"
-    },
-    {
-      "file": "Lean/EpistemicGalois.lean",
-      "kind": "theorem",
-      "name": "acquirableInfo_requiredEnergy"
-    },
-    {
-      "file": "Lean/EpistemicGalois.lean",
-      "kind": "theorem",
-      "name": "landauer_galois_connection"
-    },
-    {
-      "file": "Lean/EpistemicGalois.lean",
-      "kind": "theorem",
-      "name": "probe_budget_iff_info_bound"
-    },
-    {
-      "file": "Lean/EpistemicGalois.lean",
-      "kind": "theorem",
-      "name": "requiredEnergy_acquirableInfo"
-    },
-    {
-      "file": "Lean/EpistemicGalois.lean",
-      "kind": "theorem",
-      "name": "requiredEnergy_mono"
     },
     {
       "file": "Lean/EpistemicMI.lean",
@@ -3002,7 +2972,7 @@
       "name": "measurementUpdateWhichPath_new_V"
     }
   ],
-  "generated_from": "4ad0c00cc97dc4c66b74a8b249fc0cc6988ce192",
+  "generated_from": "8ec9cf9f8a476bd3e09eab2cbdd8d4196e5c8e7e",
   "rule": "Every Lean declaration of a default lake target that can state a proposition (theorem, lemma, axiom, instance, def or abbrev of a Prop, example) has a formal_parity.json row whose Coq, Agda and Haskell twins prove it, or is listed here. The list was generated once from the Lean sources and may only shrink: `formal-parity coverage` refuses an entry the base list does not hold (DebtGrew), and `formal-parity coverage --write-debt` only removes paid entries.",
   "schema": "umst_lean_only_debt_v1"
 }

@@ -1,5 +1,7 @@
 # Haskell / Cabal
 Haskell/dist-newstyle/
+# LiquidHaskell artefacts beside each checked source (formal-parity liquid-check)
+.liquid/
 
 # Python
 **/__pycache__/
