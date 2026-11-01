@@ -2,4 +2,5 @@ name: umst-formal-double-slit
 include: .
 depend:
   standard-library
+  umst-formal
 flags: --safe

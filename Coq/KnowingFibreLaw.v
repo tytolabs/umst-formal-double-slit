@@ -7,59 +7,77 @@
 (*  Twin of Lean/KnowingFibreInstance.lean and Lean/KnowingFibreLaw.lean: *)
 (*  the knowing fibre's processes as instances of the erase and        *)
 (*  measure-feedback cases of umst-formal's one predicate SecondLaw    *)
-(*  (umst-formal Coq/Process.v). The two cases are stated below on     *)
-(*  the records of Process.v (HeatBath, ErasureProcess,                 *)
-(*  FeedbackProcess), clause for clause; this tree cannot load         *)
-(*  Process.v itself while both trees map Constants/SI.v to the one    *)
-(*  logical name UMSTFormal.Constants.SI (cell FORMAL-KNOWING-TWIN-    *)
-(*  LAW-IMPORT).                                                        *)
+(*  (umst-formal Coq/Process.v), imported, never restated: the two      *)
+(*  cases below are SecondLaw itself on the process family's records   *)
+(*  (cell FORMAL-KNOWING-TWIN-LAW-IMPORT; this tree maps umst-formal's  *)
+(*  Coq tree beside its own and no longer compiles a copy of            *)
+(*  Constants/SI.v).                                                    *)
 (* ================================================================== *)
 
 From Stdlib Require Import Reals Lra RIneq QArith Qreals.
 From UMSTFormal Require Import DensityStateSpec ComplementaritySpec VonNeumannEntropySpec.
-Require Import UMSTFormal.Constants.SI.
+Require UMSTFormal.Process.
 
 Open Scope R_scope.
 
 (* ------------------------------------------------------------------ *)
-(*  The two cases of SecondLaw (umst-formal Coq/Process.v)             *)
+(*  The two cases of SecondLaw (umst-formal Coq/Process.v), imported   *)
 (* ------------------------------------------------------------------ *)
 
-(** A heat bath at a positive temperature (kelvin). *)
-Record HeatBath : Type := mkHeatBath {
-  bathTemp : R;
-  bathTemp_pos : 0 < bathTemp
-}.
+(** The process family's records and constant, by their names in Process.v (the module is required, not
+    imported, so its probability record's field [p0] stays apart from the density matrix's). *)
+Notation HeatBath := UMSTFormal.Process.HeatBath.
+Notation bathTemp := UMSTFormal.Process.bathTemp.
+Notation bathTemp_pos := UMSTFormal.Process.bathTemp_pos.
+Notation ErasureProcess := UMSTFormal.Process.ErasureProcess.
+Notation mkErasure := UMSTFormal.Process.mkErasure.
+Notation erasureBath := UMSTFormal.Process.erasureBath.
+Notation work := UMSTFormal.Process.work.
+Notation FeedbackProcess := UMSTFormal.Process.FeedbackProcess.
+Notation mkFeedback := UMSTFormal.Process.mkFeedback.
+Notation feedbackBath := UMSTFormal.Process.feedbackBath.
+Notation extWork := UMSTFormal.Process.extWork.
+Notation deltaFreeEnergy := UMSTFormal.Process.deltaFreeEnergy.
+Notation kB := UMSTFormal.Process.kB.
+Notation kB_pos := UMSTFormal.Process.kB_pos.
 
-(** An erasure: its bath and the work it dissipates (units of k_B times kelvin). *)
-Record ErasureProcess : Type := mkErasure {
-  erasureBath : HeatBath;
-  work : R
-}.
+(** The erase case of SecondLaw on a binary prior of first weight [p]: the erasure of the distribution with that
+    weight, for every proof that [p] is a weight. *)
+Definition eraseCase (e : ErasureProcess) (p : R) : Prop :=
+  forall (h0 : 0 <= p) (h1 : p <= 1),
+    UMSTFormal.Process.SecondLaw (UMSTFormal.Process.erase e)
+      (UMSTFormal.Process.erasure (UMSTFormal.Process.mkProbDist2 p h0 h1)).
 
-(** Measurement and feedback: external work, free-energy change, bath. *)
-Record FeedbackProcess : Type := mkFeedback {
-  feedbackBath : HeatBath;
-  extWork : R;
-  deltaFreeEnergy : R
-}.
+(** The measure-feedback case of SecondLaw against the mutual information [mi] (nats). *)
+Definition measureFeedbackCase (f : FeedbackProcess) (mi : R) : Prop :=
+  UMSTFormal.Process.SecondLaw (UMSTFormal.Process.measureFeedback f) (UMSTFormal.Process.feedback mi).
 
-(** The exact SI Boltzmann constant of Constants/SI.v. *)
-Definition kB : R := Q2R boltzmann.
-
-Lemma kB_pos : 0 < kB.
+(** The process family's binary entropy is this tree's binary Shannon entropy. *)
+Lemma shannon2_mkProbDist2 (p : R) (h0 : 0 <= p) (h1 : p <= 1) :
+  UMSTFormal.Process.shannon2 (UMSTFormal.Process.mkProbDist2 p h0 h1) = shannon_binary p.
 Proof.
-  unfold kB, Q2R, boltzmann; simpl.
-  apply Rmult_lt_0_compat; [apply IZR_lt; reflexivity | apply Rinv_0_lt_compat; apply IZR_lt; reflexivity].
+  unfold UMSTFormal.Process.shannon2, UMSTFormal.Process.xlnx, shannon_binary, negMulLog; simpl.
+  destruct (Rle_dec p 0); destruct (Rle_dec (1 - p) 0); ring.
 Qed.
 
-(** The erase case on a binary prior of first weight [p]: S(prior) - S(Dirac) <= W / T. *)
-Definition eraseCase (e : ErasureProcess) (p : R) : Prop :=
-  shannon_binary p - shannon_binary 1 <= work e / bathTemp (erasureBath e).
+(** The erase case read on a weight: S(prior) - S(Dirac) <= W / T. *)
+Lemma eraseCase_iff_weight (e : ErasureProcess) (p : R) (h0 : 0 <= p) (h1 : p <= 1) :
+  eraseCase e p <-> shannon_binary p - shannon_binary 1 <= work e / bathTemp (erasureBath e).
+Proof.
+  assert (hs1 : shannon_binary 1 = 0).
+  { unfold shannon_binary. replace (1 - 1) with 0 by ring. rewrite negMulLog_one, negMulLog_zero. ring. }
+  unfold eraseCase. split.
+  - intro h. specialize (h h0 h1). cbn [UMSTFormal.Process.SecondLaw] in h.
+    unfold UMSTFormal.Process.eraseSecondLaw in h.
+    rewrite shannon2_mkProbDist2, UMSTFormal.Process.shannon2_dirac0 in h. rewrite hs1. exact h.
+  - intros h g0 g1. cbn [UMSTFormal.Process.SecondLaw]. unfold UMSTFormal.Process.eraseSecondLaw.
+    rewrite shannon2_mkProbDist2, UMSTFormal.Process.shannon2_dirac0. rewrite hs1 in h. exact h.
+Qed.
 
-(** The measure-feedback case against the mutual information [mi] (nats): W_ext <= -dF + k_B T I. *)
-Definition measureFeedbackCase (f : FeedbackProcess) (mi : R) : Prop :=
-  extWork f <= - deltaFreeEnergy f + kB * bathTemp (feedbackBath f) * mi.
+(** The measure-feedback case read: W_ext <= -dF + k_B T I. *)
+Lemma measureFeedbackCase_iff (f : FeedbackProcess) (mi : R) :
+  measureFeedbackCase f mi <-> extWork f <= - deltaFreeEnergy f + kB * bathTemp (feedbackBath f) * mi.
+Proof. unfold measureFeedbackCase. cbn [UMSTFormal.Process.SecondLaw]. reflexivity. Qed.
 
 Lemma shannon_binary_one : shannon_binary 1 = 0.
 Proof.
@@ -104,6 +122,15 @@ Qed.
 (** The Born prior of the path qubit, by its first weight. *)
 Definition pathBornDist (rho : DensityMatrix2) : R := p0 rho.
 
+Lemma pathBorn_le_one (rho : DensityMatrix2) : p0 rho <= 1.
+Proof. pose proof (trace_one rho). pose proof (p1_nonneg rho). lra. Qed.
+
+(** The erase case on the path prior of [rho] (its weight lies in [0, 1]). *)
+Lemma eraseCase_iff_pathBorn (e : ErasureProcess) (rho : DensityMatrix2) :
+  eraseCase e (pathBornDist rho) <->
+    shannon_binary (pathBornDist rho) - shannon_binary 1 <= work e / bathTemp (erasureBath e).
+Proof. exact (eraseCase_iff_weight e (pathBornDist rho) (p0_nonneg rho) (pathBorn_le_one rho)). Qed.
+
 Theorem shannonEntropy_pathBornDist (rho : DensityMatrix2) :
   shannon_binary (pathBornDist rho) - shannon_binary 1 = vonNeumannDiagonal rho.
 Proof. unfold pathBornDist, vonNeumannDiagonal. rewrite shannon_binary_one. ring. Qed.
@@ -115,7 +142,7 @@ Definition pathBornEraseProcess (rho : DensityMatrix2) (b : HeatBath) : ErasureP
 Theorem pathBornErase_secondLaw (rho : DensityMatrix2) (b : HeatBath) :
   eraseCase (pathBornEraseProcess rho b) (pathBornDist rho).
 Proof.
-  unfold eraseCase. rewrite shannonEntropy_pathBornDist. simpl.
+  rewrite (eraseCase_iff_pathBorn _ rho). rewrite shannonEntropy_pathBornDist. simpl.
   pose proof (bathTemp_pos b). right. field. lra.
 Qed.
 
@@ -161,14 +188,14 @@ Theorem measureFeedback_admissible_iff (p : PathProbe) (rho : DensityMatrix2) (b
   (measureFeedbackCase (epistemicMeasureFeedback p rho b) mi <->
      measurementCost p rho (bathTemp b) <= kB * bathTemp b * EpistemicMI p rho).
 Proof.
-  intro hmi. subst mi. unfold measureFeedbackCase, epistemicMeasureFeedback; simpl.
+  intro hmi. subst mi. rewrite measureFeedbackCase_iff. unfold epistemicMeasureFeedback; simpl.
   split; intro h; lra.
 Qed.
 
 Theorem measureFeedback_null_instance (rho : DensityMatrix2) (b : HeatBath) :
   measureFeedbackCase (epistemicMeasureFeedback nullProbe rho b) 0.
 Proof.
-  unfold measureFeedbackCase, epistemicMeasureFeedback, measurementCost; simpl.
+  rewrite measureFeedbackCase_iff. unfold epistemicMeasureFeedback, measurementCost; simpl.
   replace (0 / ln 2) with 0 by (pose proof ln2_pos; field; lra). lra.
 Qed.
 
@@ -226,7 +253,7 @@ Theorem measureFeedback_extWork_le_landauerBitEnergy (f : FeedbackProcess) (p : 
   (mi : R) : mi = EpistemicMI p rho -> measureFeedbackCase f mi ->
   extWork f <= - deltaFreeEnergy f + landauerBitEnergy (bathTemp (feedbackBath f)).
 Proof.
-  intros hmi h. unfold measureFeedbackCase in h. subst mi. unfold landauerBitEnergy.
+  intros hmi h. rewrite measureFeedbackCase_iff in h. subst mi. unfold landauerBitEnergy.
   pose proof (bathTemp_pos (feedbackBath f)) as hT. pose proof kB_pos as hk.
   pose proof (EpistemicMI_le_ln2 p rho) as hI.
   assert (kB * bathTemp (feedbackBath f) * EpistemicMI p rho <= kB * bathTemp (feedbackBath f) * ln 2).
@@ -248,7 +275,7 @@ Qed.
 Theorem erase_pathRecord_work (e : ErasureProcess) (rho : DensityMatrix2) :
   eraseCase e (pathBornDist rho) -> vonNeumannDiagonal rho * bathTemp (erasureBath e) <= work e.
 Proof.
-  unfold eraseCase. rewrite shannonEntropy_pathBornDist. intro h.
+  rewrite (eraseCase_iff_pathBorn _ rho). rewrite shannonEntropy_pathBornDist. intro h.
   pose proof (bathTemp_pos (erasureBath e)) as hT.
   apply (Rmult_le_compat_r (bathTemp (erasureBath e))) in h; [| lra].
   replace (work e / bathTemp (erasureBath e) * bathTemp (erasureBath e)) with (work e) in h by (field; lra).
@@ -320,7 +347,7 @@ Theorem measure_then_erase_no_net_work (rho : DensityMatrix2) (f : FeedbackProce
   measureFeedbackCase f (mutualInformation (pathRecordJoint rho)) -> eraseCase e (pathBornDist rho) ->
   extWork f <= kB * work e.
 Proof.
-  intros hbath hF hmeas herase. unfold measureFeedbackCase in hmeas.
+  intros hbath hF hmeas herase. rewrite measureFeedbackCase_iff in hmeas.
   rewrite pathRecordJoint_mutualInformation, hF, hbath in hmeas. simpl in hmeas.
   apply erase_pathRecord_work in herase. pose proof kB_pos as hk.
   assert (kB * (vonNeumannDiagonal rho * bathTemp (erasureBath e)) <= kB * work e)

@@ -4,10 +4,10 @@
 -- UMST-Formal-Double-Slit: KnowingFibreLaw.agda
 --
 -- Twin of Lean/KnowingFibreInstance.lean and Lean/KnowingFibreLaw.lean: the knowing fibre's processes as instances
--- of the erase and measure-feedback cases of umst-formal's one predicate SecondLaw (umst-formal Agda/Process.agda).
--- The two cases are stated below clause for clause on the records of Process.agda (ErasureProcess by its dissipated
--- entropy, FeedbackProcess by its work, free-energy change and k_B T); this tree cannot import Process.agda while
--- both trees name a module Constants.SI (cell FORMAL-KNOWING-TWIN-LAW-IMPORT).
+-- of the erase and measure-feedback cases of umst-formal's one predicate SecondLaw (umst-formal Agda/Process.agda),
+-- imported, never restated: the two cases below are SecondLaw itself on the records of Process.agda (ErasureProcess
+-- by its dissipated entropy, FeedbackProcess by its work, free-energy change and k_B T). This library depends on
+-- umst-formal's and no longer carries a copy of Constants.SI (cell FORMAL-KNOWING-TWIN-LAW-IMPORT).
 --
 -- Over ℚ: the standard library has no real logarithm, so the logarithm is a parameter (PathLog) carrying the
 -- properties of the real logarithm the statements use: ln 1 = 0, ln x ≤ x − 1 for x > 0, and the binary entropy at
@@ -67,29 +67,27 @@ private
 -- The two cases of SecondLaw (umst-formal Agda/Process.agda)
 ------------------------------------------------------------------------
 
-record ErasureProcess : Set where
-  constructor mkErasure
-  field
-    dissipatedEntropy : ℚ
-
--- A measurement with feedback: external work, free-energy change, and k_B T of its bath.
-record FeedbackProcess : Set where
-  constructor mkFeedback
-  field
-    extWork         : ℚ
-    deltaFreeEnergy : ℚ
-    kBT             : ℚ
+-- Re-exported, so the modules that open this one (Learning/EvidenceCost.agda) read the process family's records.
+open import Process using (ErasureProcess; FeedbackProcess; SecondLaw; erase; measureFeedback; erasure; feedback) public
 
 open ErasureProcess
 open FeedbackProcess
 
--- SecondLaw (erase e) (erasure ΔS): the entropy removed is at most the entropy dissipated.
-eraseCase : ErasureProcess → ℚ → Set
-eraseCase e ΔS = ΔS ≤ dissipatedEntropy e
+-- An erasure by the entropy its work dissipates (the record of Process.agda).
+mkErasure : ℚ → ErasureProcess
+mkErasure s = record { dissipatedEntropy = s }
 
--- SecondLaw (measureFeedback f) (feedback I): W_ext ≤ −ΔF + k_B T I.
+-- A measurement with feedback by its work, free-energy change and k_B T (the record of Process.agda).
+mkFeedback : ℚ → ℚ → ℚ → FeedbackProcess
+mkFeedback w dF kT = record { extWork = w ; deltaFreeEnergy = dF ; kBT = kT }
+
+-- The erase case of SecondLaw: SecondLaw (erase e) (erasure ΔS), the entropy removed at most the entropy dissipated.
+eraseCase : ErasureProcess → ℚ → Set
+eraseCase e ΔS = SecondLaw (erase e) (erasure ΔS)
+
+-- The measure-feedback case of SecondLaw: SecondLaw (measureFeedback f) (feedback I), W_ext ≤ −ΔF + k_B T I.
 measureFeedbackCase : FeedbackProcess → ℚ → Set
-measureFeedbackCase f I = extWork f ≤ (- deltaFreeEnergy f) + kBT f * I
+measureFeedbackCase f I = SecondLaw (measureFeedback f) (feedback I)
 
 ------------------------------------------------------------------------
 -- The logarithm and the entropies of the path qubit

@@ -1,7 +1,7 @@
 -Q . UMSTFormal
+-Q ../../umst-formal/Coq UMSTFormal
 -arg "-w"
 -arg "-abstract-large-number"
-Constants/SI.v
 Chem/GroundStates.v
 DensityStateSpec.v
 ComplementaritySpec.v

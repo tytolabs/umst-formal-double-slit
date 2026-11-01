@@ -51,14 +51,27 @@ haskell-test:
 # Optional: integrated Coq/Agda (requires `coqc` / `agda` on PATH).
 .PHONY: coq-check agda-check formal-check
 
+# umst-formal beside this repository: the knowing fibre imports SecondLaw from its Process module (Coq/_CoqProject maps
+# ../../umst-formal/Coq; Agda/umst-formal-double-slit.agda-lib depends on the umst-formal library).
+UMST_FORMAL := ../umst-formal
+AGDA_LIBRARIES := $(CURDIR)/Agda/_build/libraries
+
+# Coq: umst-formal's Process and the modules it needs are built in umst-formal's tree first; the build outputs of
+# the superseded copy of Constants/SI.v, which no project compiles any more, are cleared so only umst-formal's
+# Constants.SI answers to that name.
 coq-check:
+	cd $(UMST_FORMAL)/Coq && rocq makefile -f _CoqProject -o Makefile.coq && $(MAKE) -f Makefile.coq Process.vo
+	cd Coq && rm -f Constants/SI.vo Constants/SI.vok Constants/SI.vos Constants/SI.glob
 	cd Coq && rocq makefile -f _CoqProject -o Makefile.coq
 	$(MAKE) -C Coq -f Makefile.coq clean
 	$(MAKE) -C Coq -f Makefile.coq all
 
-# Agda: every tracked module, as in .github/workflows/formal.yml (a hand-picked list leaves files unchecked).
+# Agda: every tracked module, as in .github/workflows/formal.yml (a hand-picked list leaves files unchecked), against
+# the libraries file of this host with umst-formal's library added.
 agda-check:
-	@set -e; cd Agda; for f in $$(git ls-files '*.agda' '**/*.agda' | sort -u); do agda --warning=error "$$f"; done
+	@set -e; mkdir -p Agda/_build; \
+	{ cat "$$(agda --print-agda-app-dir)/libraries" 2>/dev/null || true; echo "$(abspath $(UMST_FORMAL))/Agda/umst-formal.agda-lib"; } > $(AGDA_LIBRARIES); \
+	cd Agda; for f in $$(git ls-files '*.agda' '**/*.agda' | sort -u); do agda --library-file=$(AGDA_LIBRARIES) --warning=error "$$f"; done
 
 # Single entry point for formal verification tracks (Coq + Agda).
 formal-check: coq-check agda-check
