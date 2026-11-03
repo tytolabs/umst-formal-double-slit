@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # SPDX-FileCopyrightText: 2026 Santosh Prabhu Shenbagamoorthy and Santhosh Shyamsundar
 # SPDX-License-Identifier: MIT
+# Superseded by FORMAL-CENSUS-IN-RUST
 """
 Scan Lean sources (excluding `.lake`) and count declaration-like line starters.
 
