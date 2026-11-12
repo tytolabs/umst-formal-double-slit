@@ -46,7 +46,10 @@ jobs:
       - name: Wording matches the formal state (no axiom; physicalSecondLaw is the erase instance)
         run: python3 scripts/check_stale_wording.py
 
-      - name: README census and four-language matrix match the sources
+      - name: README census matches the sources (formal_census.py, the frozen oracle of umst-formal's Rust formal-census)
+        run: python3 scripts/formal_census.py --check README.md
+
+      - name: README four-language parity block matches formal_parity.json
         run: python3 scripts/gen_readme_blocks.py --check
 
       - name: No theatre in the Lean tree (literal, reflexive, alias, duplicate or bundle statements)
