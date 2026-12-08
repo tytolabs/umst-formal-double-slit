@@ -866,9 +866,14 @@ Also cite the sibling Acting fiber ([DOI 10.5281/zenodo.18940933]()) when you re
 
 ---
 
-## License
+## Per-layer licences
 
-Released under the [MIT License](LICENSE). © 2026 .
+Copyright 2026 Santosh Prabhu Shenbagamoorthy and Santhosh Shyamsundar. Per-layer licences:
+
+| Path glob | Licence |
+|---|---|
+| `**/*.md` | `CC-BY-SA-4.0` |
+| `**` | `Apache-2.0` |
 
 <!-- AUTO-LATTICE:BEGIN -->
 ## Lattice position
