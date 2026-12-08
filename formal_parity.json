@@ -1568,9 +1568,9 @@
     "twin_kind": "Proved"
    },
    "haskell": {
-    "name": "prop_complementarity",
-    "file": "Haskell/test/Main.hs",
-    "twin_kind": "Property"
+    "name": "englert_complementarity",
+    "file": "Haskell/src/ComplementarityExact.hs",
+    "twin_kind": "LiquidChecked"
    },
    "second_law": {
     "class": "infrastructure",
@@ -1596,9 +1596,9 @@
     "twin_kind": "Proved"
    },
    "haskell": {
-    "name": "prop_whichPath_collapse",
-    "file": "Haskell/test/Main.hs",
-    "twin_kind": "Property"
+    "name": "whichPath_collapse_zeroes_coherence",
+    "file": "Haskell/src/ComplementarityExact.hs",
+    "twin_kind": "LiquidChecked"
    },
    "second_law": {
     "class": "infrastructure",
@@ -1685,9 +1685,9 @@
     "twin_kind": "Proved"
    },
    "haskell": {
-    "name": "prop_evidenceBits_cost_ge",
-    "file": "Haskell/test/EvidenceCostProps.hs",
-    "twin_kind": "Property"
+    "name": "evidenceBits_cost_ge",
+    "file": "Haskell/src/EvidenceCostExact.hs",
+    "twin_kind": "LiquidChecked"
    },
    "second_law": {
     "class": "composed",
@@ -1713,9 +1713,9 @@
     "twin_kind": "Proved"
    },
    "haskell": {
-    "name": "prop_evidenceBitsPerJoule_le",
-    "file": "Haskell/test/EvidenceCostProps.hs",
-    "twin_kind": "Property"
+    "name": "evidenceBitsPerJoule_le",
+    "file": "Haskell/src/EvidenceCostExact.hs",
+    "twin_kind": "LiquidChecked"
    },
    "second_law": {
     "class": "composed",
@@ -1746,9 +1746,9 @@
     "twin_kind": "Proved"
    },
    "haskell": {
-    "name": "prop_pathEvidence_cost_ge_max",
-    "file": "Haskell/test/EvidenceCostProps.hs",
-    "twin_kind": "Property"
+    "name": "pathEvidence_cost_ge_max",
+    "file": "Haskell/src/EvidenceCostExact.hs",
+    "twin_kind": "LiquidChecked"
    },
    "second_law": {
     "class": "composed",

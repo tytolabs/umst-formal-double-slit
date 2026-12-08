@@ -76,6 +76,8 @@ library
         MeasurementCost,
         EpistemicGalois,
         EpistemicGaloisExact,
+        EvidenceCostExact,
+        ComplementarityExact,
         LandauerExtension,
         MonoidalState,
         TelemetryParser
@@ -192,7 +194,9 @@ test-suite evidence-cost
 -- the {-@ … @-} annotations are comments.
 library liquid-twins
     exposed-modules:
-        EpistemicGaloisExact
+        EpistemicGaloisExact,
+        EvidenceCostExact,
+        ComplementarityExact
     hs-source-dirs:   src
     build-depends:
         base          >= 4.20 && < 5,
