@@ -1,12 +1,24 @@
 {
-  "checked_at_wall": "2026-12-10T03:41:57Z",
-  "count": 4,
+  "checked_at_wall": "2026-12-10T04:20:58Z",
+  "count": 6,
   "entries": [
     {
       "file": "Haskell/src/ComplementarityExact.hs",
       "module": "ComplementarityExact",
       "result": "SAFE",
       "sha256": "970bcff23269b1275a6dd572e10614b373d8f9a4832a81574993530944e919db"
+    },
+    {
+      "file": "Haskell/src/CompressionCost.hs",
+      "module": "CompressionCost",
+      "result": "SAFE",
+      "sha256": "d9d78a22a152797f2899a8c78f30830cc73c245f273f149636649bb1d364aa70"
+    },
+    {
+      "file": "Haskell/src/DataProcessingInequality.hs",
+      "module": "DataProcessingInequality",
+      "result": "SAFE",
+      "sha256": "3c2c6f8cff0d16d32210cfe522a22cfaeb1447ad510d6145da88d7c24ac7c1e3"
     },
     {
       "file": "Haskell/src/EpistemicGaloisExact.hs",

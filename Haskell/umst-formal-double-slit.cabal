@@ -79,6 +79,8 @@ library
         EvidenceCostExact,
         ComplementarityExact,
         EpistemicRuntimeSchemaContract,
+        CompressionCost,
+        DataProcessingInequality,
         LandauerExtension,
         MonoidalState,
         TelemetryParser
@@ -198,7 +200,9 @@ library liquid-twins
         EpistemicGaloisExact,
         EvidenceCostExact,
         ComplementarityExact,
-        EpistemicRuntimeSchemaContract
+        EpistemicRuntimeSchemaContract,
+        CompressionCost,
+        DataProcessingInequality
     hs-source-dirs:   src
     build-depends:
         base          >= 4.20 && < 5,

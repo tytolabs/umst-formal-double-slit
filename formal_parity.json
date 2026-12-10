@@ -2202,6 +2202,706 @@
     "crate": "umst-hal",
     "item": "knowing::measure_feedback::admit_feedback"
    }
+  },
+  {
+   "id": "compression_cost.shannon_entropy_uniform",
+   "statement": "uniform distribution on N > 0 states has Shannon entropy ln N",
+   "lean": {
+    "name": "UMST.DoubleSlit.CompressionCost.shannonEntropy_uniform",
+    "file": "Lean/CompressionCost.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "shannonEntropy_uniform",
+    "file": "Coq/CompressionCost.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "shannonEntropy-uniform",
+    "file": "Agda/CompressionCost.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "shannonEntropyUniform",
+    "file": "Haskell/src/CompressionCost.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "compression_cost.compression_entropy_drop",
+   "statement": "compressing N equally likely states to a Dirac state lowers Shannon entropy by ln N",
+   "lean": {
+    "name": "UMST.DoubleSlit.CompressionCost.compressionEntropyDrop",
+    "file": "Lean/CompressionCost.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "compressionEntropyDrop",
+    "file": "Coq/CompressionCost.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "compressionEntropyDrop",
+    "file": "Agda/CompressionCost.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "compressionEntropyDrop",
+    "file": "Haskell/src/CompressionCost.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "compression_cost.compression_bound_si",
+   "statement": "under the SI second law compressing N equally likely states to one at temperature T costs at least kB * T * ln N joules",
+   "lean": {
+    "name": "UMST.DoubleSlit.CompressionCost.compressionBoundSI",
+    "file": "Lean/CompressionCost.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "compressionBoundSI",
+    "file": "Coq/CompressionCost.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "compressionBoundSI",
+    "file": "Agda/CompressionCost.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "compressionBoundSI",
+    "file": "Haskell/src/CompressionCost.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "compression_cost.floor_bits_le_entropy",
+   "statement": "whole bits destroyed floor(log2 N) * ln 2 never exceed ln N",
+   "lean": {
+    "name": "UMST.DoubleSlit.CompressionCost.floorBits_le_entropy",
+    "file": "Lean/CompressionCost.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "floorBits_le_entropy",
+    "file": "Coq/CompressionCost.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "floorBits-le-entropy",
+    "file": "Agda/CompressionCost.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "floorBitsLeEntropy",
+    "file": "Haskell/src/CompressionCost.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "compression_cost.floor_bits_cost_le_work",
+   "statement": "Landauer cost floor(log2 N) * kB * T * ln 2 of whole bits destroyed bounds compression work W",
+   "lean": {
+    "name": "UMST.DoubleSlit.CompressionCost.floorBitsCost_le_work",
+    "file": "Lean/CompressionCost.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "floorBitsCost_le_work",
+    "file": "Coq/CompressionCost.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "floorBitsCost-le-work",
+    "file": "Agda/CompressionCost.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "floorBitsCostLeWork",
+    "file": "Haskell/src/CompressionCost.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "compression_cost.floor_bits_pow_two",
+   "statement": "for N = 2^b the floor bit bound is exact: floor(log2 (2^b)) * ln 2 = ln (2^b)",
+   "lean": {
+    "name": "UMST.DoubleSlit.CompressionCost.floorBits_pow_two",
+    "file": "Lean/CompressionCost.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "floorBits_pow_two",
+    "file": "Coq/CompressionCost.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "floorBits-pow-two",
+    "file": "Agda/CompressionCost.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "floorBitsPowTwo",
+    "file": "Haskell/src/CompressionCost.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "dpi.is_unital",
+   "statement": "a Kraus channel is unital when its map fixes the identity matrix",
+   "lean": {
+    "name": "UMST.Quantum.KrausChannel.IsUnital",
+    "file": "Lean/DataProcessingInequality.lean",
+    "twin_kind": "Spec"
+   },
+   "coq": {
+    "name": "IsUnital",
+    "file": "Coq/DataProcessingInequality.v",
+    "twin_kind": "Spec"
+   },
+   "agda": {
+    "name": "IsUnital",
+    "file": "Agda/DataProcessingInequality.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "isUnital",
+    "file": "Haskell/src/DataProcessingInequality.hs",
+    "twin_kind": "Spec"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "dpi.qubit_max_eq_sqrt",
+   "statement": "for p + q = 1, max(p, q) = (1 + sqrt(1 - 4 * p * q)) / 2",
+   "lean": {
+    "name": "UMST.Quantum.qubit_max_eq_sqrt",
+    "file": "Lean/DataProcessingInequality.lean",
+    "twin_kind": "Spec"
+   },
+   "coq": {
+    "name": "qubit_max_eq_sqrt",
+    "file": "Coq/DataProcessingInequality.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "qubit-max-eq-sqrt",
+    "file": "Agda/DataProcessingInequality.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "qubitMaxEqSqrt",
+    "file": "Haskell/src/DataProcessingInequality.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "dpi.von_neumann_diagonal_eq_bin_entropy_max_path",
+   "statement": "qubit diagonal entropy equals binary entropy of max(p0, p1)",
+   "lean": {
+    "name": "UMST.Quantum.vonNeumannDiagonal_eq_binEntropy_max_path",
+    "file": "Lean/DataProcessingInequality.lean",
+    "twin_kind": "Spec"
+   },
+   "coq": {
+    "name": "vonNeumannDiagonal_eq_binEntropy_max_path",
+    "file": "Coq/DataProcessingInequality.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "vonNeumannDiagonal-eq-binEntropy-max-path",
+    "file": "Agda/DataProcessingInequality.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "vonNeumannDiagonalEqBinEntropyMaxPath",
+    "file": "Haskell/src/DataProcessingInequality.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "dpi.von_neumann_entropy_eq_bin_entropy_max_eigen",
+   "statement": "qubit spectral von Neumann entropy equals binary entropy of max(l0, l1)",
+   "lean": {
+    "name": "UMST.Quantum.vonNeumannEntropy_eq_binEntropy_max_eigen",
+    "file": "Lean/DataProcessingInequality.lean",
+    "twin_kind": "Spec"
+   },
+   "coq": {
+    "name": "vonNeumannEntropy_eq_binEntropy_max_eigen",
+    "file": "Coq/DataProcessingInequality.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "vonNeumannEntropy-eq-binEntropy-max-eigen",
+    "file": "Agda/DataProcessingInequality.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "vonNeumannEntropyEqBinEntropyMaxEigen",
+    "file": "Haskell/src/DataProcessingInequality.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "dpi.von_neumann_diagonal_ge_von_neumann_entropy",
+   "statement": "Schur concavity for qubits: diagonal Born entropy is at least spectral von Neumann entropy",
+   "lean": {
+    "name": "UMST.Quantum.vonNeumannDiagonal_ge_vonNeumannEntropy",
+    "file": "Lean/DataProcessingInequality.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "vonNeumannDiagonal_ge_vonNeumannEntropy",
+    "file": "Coq/DataProcessingInequality.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "vonNeumannDiagonal-ge-vonNeumannEntropy",
+    "file": "Agda/DataProcessingInequality.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "vonNeumannDiagonalGeVonNeumannEntropy",
+    "file": "Haskell/src/DataProcessingInequality.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "dpi.identity_is_unital",
+   "statement": "the identity Kraus channel is unital",
+   "lean": {
+    "name": "UMST.Quantum.KrausChannel.identity_isUnital",
+    "file": "Lean/DataProcessingInequality.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "identity_isUnital",
+    "file": "Coq/DataProcessingInequality.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "identity-isUnital",
+    "file": "Agda/DataProcessingInequality.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "identityIsUnital",
+    "file": "Haskell/src/DataProcessingInequality.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "dpi.von_neumann_entropy_identity_apply",
+   "statement": "applying the identity channel preserves von Neumann entropy",
+   "lean": {
+    "name": "UMST.Quantum.vonNeumannEntropy_identity_apply",
+    "file": "Lean/DataProcessingInequality.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "vonNeumannEntropy_identity_apply",
+    "file": "Coq/DataProcessingInequality.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "vonNeumannEntropy-identity-apply",
+    "file": "Agda/DataProcessingInequality.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "vonNeumannEntropyIdentityApply",
+    "file": "Haskell/src/DataProcessingInequality.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "dpi.von_neumann_entropy_nondecreasing_unital_identity",
+   "statement": "unital DPI holds for the identity channel",
+   "lean": {
+    "name": "UMST.Quantum.vonNeumannEntropy_nondecreasing_unital_identity",
+    "file": "Lean/DataProcessingInequality.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "vonNeumannEntropy_nondecreasing_unital_identity",
+    "file": "Coq/DataProcessingInequality.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "vonNeumannEntropy-nondecreasing-unital-identity",
+    "file": "Agda/DataProcessingInequality.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "vonNeumannEntropyNondecreasingUnitalIdentity",
+    "file": "Haskell/src/DataProcessingInequality.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "dpi.which_path_channel_is_unital",
+   "statement": "the computational-basis Luders which-path channel is unital",
+   "lean": {
+    "name": "UMST.Quantum.whichPathChannel_isUnital",
+    "file": "Lean/DataProcessingInequality.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "whichPathChannel_isUnital",
+    "file": "Coq/DataProcessingInequality.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "whichPathChannel-isUnital",
+    "file": "Agda/DataProcessingInequality.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "whichPathChannelIsUnital",
+    "file": "Haskell/src/DataProcessingInequality.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "dpi.density_matrix_diag_entry_eq_of_real_re",
+   "statement": "diagonal entries of a Hermitian density matrix have zero imaginary part",
+   "lean": {
+    "name": "UMST.Quantum.densityMatrix_diag_entry_eq_ofReal_re",
+    "file": "Lean/DataProcessingInequality.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "densityMatrix_diag_entry_eq_ofReal_re",
+    "file": "Coq/DataProcessingInequality.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "densityMatrix-diag-entry-eq-ofReal-re",
+    "file": "Agda/DataProcessingInequality.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "densityMatrixDiagEntryEqOfRealRe",
+    "file": "Haskell/src/DataProcessingInequality.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "dpi.which_path_apply_carrier_eq_diagonal_path_weight",
+   "statement": "after Luders which-path dephasing the carrier is the diagonal matrix of Born weights",
+   "lean": {
+    "name": "UMST.Quantum.whichPath_apply_carrier_eq_diagonal_pathWeight",
+    "file": "Lean/DataProcessingInequality.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "whichPath_apply_carrier_eq_diagonal_pathWeight",
+    "file": "Coq/DataProcessingInequality.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "whichPath-apply-carrier-eq-diagonal-pathWeight",
+    "file": "Agda/DataProcessingInequality.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "whichPathApplyCarrierEqDiagonalPathWeight",
+    "file": "Haskell/src/DataProcessingInequality.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "dpi.von_neumann_entropy_which_path_apply_eq_von_neumann_diagonal",
+   "statement": "spectral entropy of the dephased qubit state equals its diagonal Shannon entropy",
+   "lean": {
+    "name": "UMST.Quantum.vonNeumannEntropy_whichPath_apply_eq_vonNeumannDiagonal",
+    "file": "Lean/DataProcessingInequality.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "vonNeumannEntropy_whichPath_apply_eq_vonNeumannDiagonal",
+    "file": "Coq/DataProcessingInequality.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "vonNeumannEntropy-whichPath-apply-eq-vonNeumannDiagonal",
+    "file": "Agda/DataProcessingInequality.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "vonNeumannEntropyWhichPathApplyEqVonNeumannDiagonal",
+    "file": "Haskell/src/DataProcessingInequality.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "dpi.von_neumann_entropy_nondecreasing_unital_which_path",
+   "statement": "unital qubit which-path dephasing does not decrease von Neumann entropy",
+   "lean": {
+    "name": "UMST.Quantum.vonNeumannEntropy_nondecreasing_unital_whichPath",
+    "file": "Lean/DataProcessingInequality.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "vonNeumannEntropy_nondecreasing_unital_whichPath",
+    "file": "Coq/DataProcessingInequality.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "vonNeumannEntropy-nondecreasing-unital-whichPath",
+    "file": "Agda/DataProcessingInequality.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "vonNeumannEntropyNondecreasingUnitalWhichPath",
+    "file": "Haskell/src/DataProcessingInequality.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "dpi.which_path_increases_entropy",
+   "statement": "which-path measurement yields diagonal entropy at least initial spectral entropy",
+   "lean": {
+    "name": "UMST.Quantum.whichPath_increases_entropy",
+    "file": "Lean/DataProcessingInequality.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "whichPath_increases_entropy",
+    "file": "Coq/DataProcessingInequality.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "whichPath-increases-entropy",
+    "file": "Agda/DataProcessingInequality.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "whichPathIncreasesEntropy",
+    "file": "Haskell/src/DataProcessingInequality.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "dpi.entropy_increase_from_measurement_nonneg",
+   "statement": "entropy increase vonNeumannDiagonal(rho) - vonNeumannEntropy(rho) from measurement is nonnegative",
+   "lean": {
+    "name": "UMST.Quantum.entropy_increase_from_measurement_nonneg",
+    "file": "Lean/DataProcessingInequality.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "entropy_increase_from_measurement_nonneg",
+    "file": "Coq/DataProcessingInequality.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "entropy-increase-from-measurement-nonneg",
+    "file": "Agda/DataProcessingInequality.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "entropyIncreaseFromMeasurementNonneg",
+    "file": "Haskell/src/DataProcessingInequality.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "dpi.unitary_channel_is_unital",
+   "statement": "single-Kraus unitary conjugation channel on Fin n is unital",
+   "lean": {
+    "name": "UMST.Quantum.KrausChannel.unitaryChannel_isUnital",
+    "file": "Lean/DataProcessingInequality.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "unitaryChannel_isUnital",
+    "file": "Coq/DataProcessingInequality.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "unitaryChannel-isUnital",
+    "file": "Agda/DataProcessingInequality.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "unitaryChannelIsUnital",
+    "file": "Haskell/src/DataProcessingInequality.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "dpi.unitary_channel_apply_carrier",
+   "statement": "carrier of a unitary Kraus channel applied to rho equals U * rho * U^H",
+   "lean": {
+    "name": "UMST.Quantum.unitaryChannel_apply_carrier",
+    "file": "Lean/DataProcessingInequality.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "unitaryChannel_apply_carrier",
+    "file": "Coq/DataProcessingInequality.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "unitaryChannel-apply-carrier",
+    "file": "Agda/DataProcessingInequality.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "unitaryChannelApplyCarrier",
+    "file": "Haskell/src/DataProcessingInequality.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "dpi.unitary_channel_apply_eq_unitary_conj",
+   "statement": "unitary Kraus channel application agrees with unitaryConjDensityMatrix",
+   "lean": {
+    "name": "UMST.Quantum.unitaryChannel_apply_eq_unitaryConj",
+    "file": "Lean/DataProcessingInequality.lean",
+    "twin_kind": "Spec"
+   },
+   "coq": {
+    "name": "unitaryChannel_apply_eq_unitaryConj",
+    "file": "Coq/DataProcessingInequality.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "unitaryChannel-apply-eq-unitaryConj",
+    "file": "Agda/DataProcessingInequality.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "unitaryChannelApplyEqUnitaryConj",
+    "file": "Haskell/src/DataProcessingInequality.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "dpi.von_neumann_entropy_nondecreasing_unital_cptp_n",
+   "statement": "single-Kraus unitary CPTP channel on Fin n preserves and does not decrease von Neumann entropy",
+   "lean": {
+    "name": "UMST.Quantum.vonNeumannEntropy_nondecreasing_unital_CPTP_n",
+    "file": "Lean/DataProcessingInequality.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "vonNeumannEntropy_nondecreasing_unital_CPTP_n",
+    "file": "Coq/DataProcessingInequality.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "vonNeumannEntropy-nondecreasing-unital-CPTP-n",
+    "file": "Agda/DataProcessingInequality.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "vonNeumannEntropyNondecreasingUnitalCptpN",
+    "file": "Haskell/src/DataProcessingInequality.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
   }
  ]
 }

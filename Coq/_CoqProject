@@ -10,3 +10,5 @@ KnowingFibreLaw.v
 EpistemicGalois.v
 Learning/EvidenceCost.v
 EpistemicRuntimeSchemaContract.v
+CompressionCost.v
+DataProcessingInequality.v
