@@ -92,6 +92,8 @@ library
         MeasurementCostExact,
         ErasureChannel,
         LandauerBound,
+        MeasurementChannelExact,
+        InfoEntropy,
         LandauerExtension,
         MonoidalState,
         TelemetryParser
@@ -224,7 +226,9 @@ library liquid-twins
         InformationCostIdentity,
         MeasurementCostExact,
         ErasureChannel,
-        LandauerBound
+        LandauerBound,
+        MeasurementChannelExact,
+        InfoEntropy
     hs-source-dirs:   src
     build-depends:
         base          >= 4.20 && < 5,

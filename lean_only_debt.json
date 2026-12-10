@@ -1,5 +1,5 @@
 {
-  "count": 400,
+  "count": 369,
   "entries": [
     {
       "file": "Lean/Chem/GroundStates.lean",
@@ -967,81 +967,6 @@
       "name": "sum_sqrt_sq_le_card"
     },
     {
-      "file": "Lean/InfoEntropy.lean",
-      "kind": "theorem",
-      "name": "pathWeight_le_one"
-    },
-    {
-      "file": "Lean/InfoEntropy.lean",
-      "kind": "theorem",
-      "name": "quantumMutualInfo_diagonal_le_log_two"
-    },
-    {
-      "file": "Lean/InfoEntropy.lean",
-      "kind": "theorem",
-      "name": "quantumMutualInfo_diagonal_n_nonneg"
-    },
-    {
-      "file": "Lean/InfoEntropy.lean",
-      "kind": "theorem",
-      "name": "quantumMutualInfo_diagonal_n_qubit_eq"
-    },
-    {
-      "file": "Lean/InfoEntropy.lean",
-      "kind": "theorem",
-      "name": "quantumMutualInfo_diagonal_nonneg"
-    },
-    {
-      "file": "Lean/InfoEntropy.lean",
-      "kind": "theorem",
-      "name": "quantumMutualInfo_diagonal_whichPath"
-    },
-    {
-      "file": "Lean/InfoEntropy.lean",
-      "kind": "theorem",
-      "name": "shannonBinary_eq_binEntropy"
-    },
-    {
-      "file": "Lean/InfoEntropy.lean",
-      "kind": "theorem",
-      "name": "shannonBinary_le_log_two"
-    },
-    {
-      "file": "Lean/InfoEntropy.lean",
-      "kind": "theorem",
-      "name": "shannonBinary_symm"
-    },
-    {
-      "file": "Lean/InfoEntropy.lean",
-      "kind": "theorem",
-      "name": "vonNeumannDiagonal_eq_shannon_path1"
-    },
-    {
-      "file": "Lean/InfoEntropy.lean",
-      "kind": "theorem",
-      "name": "vonNeumannDiagonal_le_log_two"
-    },
-    {
-      "file": "Lean/InfoEntropy.lean",
-      "kind": "theorem",
-      "name": "vonNeumannDiagonal_n_eq_vonNeumannDiagonal"
-    },
-    {
-      "file": "Lean/InfoEntropy.lean",
-      "kind": "theorem",
-      "name": "vonNeumannDiagonal_n_nonneg"
-    },
-    {
-      "file": "Lean/InfoEntropy.lean",
-      "kind": "theorem",
-      "name": "vonNeumannDiagonal_nonneg"
-    },
-    {
-      "file": "Lean/InfoEntropy.lean",
-      "kind": "theorem",
-      "name": "vonNeumannDiagonal_whichPath_apply"
-    },
-    {
       "file": "Lean/KleinInequality.lean",
       "kind": "theorem",
       "name": "diag_unitary_conj_re_eq"
@@ -1235,86 +1160,6 @@
       "file": "Lean/LogSum.lean",
       "kind": "lemma",
       "name": "log_sum_ineq"
-    },
-    {
-      "file": "Lean/MeasurementChannel.lean",
-      "kind": "theorem",
-      "name": "apply_compose"
-    },
-    {
-      "file": "Lean/MeasurementChannel.lean",
-      "kind": "theorem",
-      "name": "compose_map"
-    },
-    {
-      "file": "Lean/MeasurementChannel.lean",
-      "kind": "theorem",
-      "name": "identity_map"
-    },
-    {
-      "file": "Lean/MeasurementChannel.lean",
-      "kind": "theorem",
-      "name": "map_expand"
-    },
-    {
-      "file": "Lean/MeasurementChannel.lean",
-      "kind": "theorem",
-      "name": "map_posSemidef"
-    },
-    {
-      "file": "Lean/MeasurementChannel.lean",
-      "kind": "theorem",
-      "name": "pathProjector_conjTranspose"
-    },
-    {
-      "file": "Lean/MeasurementChannel.lean",
-      "kind": "theorem",
-      "name": "pathProjector_conj_mul_entry"
-    },
-    {
-      "file": "Lean/MeasurementChannel.lean",
-      "kind": "theorem",
-      "name": "pathProjector_mul_orthogonal"
-    },
-    {
-      "file": "Lean/MeasurementChannel.lean",
-      "kind": "theorem",
-      "name": "pathProjector_mul_self"
-    },
-    {
-      "file": "Lean/MeasurementChannel.lean",
-      "kind": "theorem",
-      "name": "pathProjector_tp_aux"
-    },
-    {
-      "file": "Lean/MeasurementChannel.lean",
-      "kind": "theorem",
-      "name": "posSemidef_map_term"
-    },
-    {
-      "file": "Lean/MeasurementChannel.lean",
-      "kind": "theorem",
-      "name": "trace_map_eq"
-    },
-    {
-      "file": "Lean/MeasurementChannel.lean",
-      "kind": "theorem",
-      "name": "trace_map_one"
-    },
-    {
-      "file": "Lean/MeasurementChannel.lean",
-      "kind": "theorem",
-      "name": "trace_mul_sum"
-    },
-    {
-      "file": "Lean/MeasurementChannel.lean",
-      "kind": "theorem",
-      "name": "whichPath_map_apply_entry"
-    },
-    {
-      "file": "Lean/MeasurementChannel.lean",
-      "kind": "theorem",
-      "name": "whichPath_map_eq_diagonal"
     },
     {
       "file": "Lean/PMICEntropyInterior.lean",

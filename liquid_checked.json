@@ -1,6 +1,6 @@
 {
-  "checked_at_wall": "2026-12-10T09:32:31Z",
-  "count": 17,
+  "checked_at_wall": "2026-12-10T10:09:16Z",
+  "count": 19,
   "entries": [
     {
       "file": "Haskell/src/ComplementarityExact.hs",
@@ -81,6 +81,12 @@
       "sha256": "1c5ccf6a12a93993be843045a7fe724c46138c7df245013c7c39224bcd52c7e5"
     },
     {
+      "file": "Haskell/src/InfoEntropy.hs",
+      "module": "InfoEntropy",
+      "result": "SAFE",
+      "sha256": "1d564c36d1bc6b5e86fbeb1220b1b46079921591dfec34e84ac7f49a4309f00d"
+    },
+    {
       "file": "Haskell/src/InformationCostIdentity.hs",
       "module": "InformationCostIdentity",
       "result": "SAFE",
@@ -97,6 +103,12 @@
       "module": "LandauerBound",
       "result": "SAFE",
       "sha256": "67c9f5ecbbb05cb847d3ccb968225b89ec8a24d9c5821bf83f1257c32cfeb9a3"
+    },
+    {
+      "file": "Haskell/src/MeasurementChannelExact.hs",
+      "module": "MeasurementChannelExact",
+      "result": "SAFE",
+      "sha256": "6c267d81fd11a399efce7448315cecb744fa867dd9ba8923348d218887a84502"
     },
     {
       "file": "Haskell/src/MeasurementCostExact.hs",

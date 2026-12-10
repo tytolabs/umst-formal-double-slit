@@ -6810,6 +6810,874 @@
     "crate": "umst-hal",
     "item": "knowing::galois::required_energy_at"
    }
+  },
+  {
+   "id": "meas_chan.map_expand",
+   "statement": "KrausChannel.map expands to finite sum of K_i rho K_i^H",
+   "lean": {
+    "name": "UMST.Quantum.KrausChannel.map_expand",
+    "file": "Lean/MeasurementChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "map_expand",
+    "file": "Coq/MeasurementChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "map-expand",
+    "file": "Agda/MeasurementChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "mapExpand",
+    "file": "Haskell/src/MeasurementChannelExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "meas_chan.pos_semidef_map_term",
+   "statement": "each Kraus conjugation term K_i rho K_i^H preserves PosSemidef",
+   "lean": {
+    "name": "UMST.Quantum.KrausChannel.posSemidef_map_term",
+    "file": "Lean/MeasurementChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "posSemidef_map_term",
+    "file": "Coq/MeasurementChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "posSemidef-map-term",
+    "file": "Agda/MeasurementChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "posSemidefMapTerm",
+    "file": "Haskell/src/MeasurementChannelExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "meas_chan.map_pos_semidef",
+   "statement": "KrausChannel.map preserves positive semidefiniteness",
+   "lean": {
+    "name": "UMST.Quantum.KrausChannel.map_posSemidef",
+    "file": "Lean/MeasurementChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "map_posSemidef",
+    "file": "Coq/MeasurementChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "map-posSemidef",
+    "file": "Agda/MeasurementChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "mapPosSemidef",
+    "file": "Haskell/src/MeasurementChannelExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "meas_chan.trace_mul_sum",
+   "statement": "trace of rho times a finite sum equals sum of traces",
+   "lean": {
+    "name": "UMST.Quantum.KrausChannel.trace_mul_sum",
+    "file": "Lean/MeasurementChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "trace_mul_sum",
+    "file": "Coq/MeasurementChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "trace-mul-sum",
+    "file": "Agda/MeasurementChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "traceMulSum",
+    "file": "Haskell/src/MeasurementChannelExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "meas_chan.trace_map_eq",
+   "statement": "trace of KrausChannel.map rho equals trace of rho times sum K_i^H K_i",
+   "lean": {
+    "name": "UMST.Quantum.KrausChannel.trace_map_eq",
+    "file": "Lean/MeasurementChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "trace_map_eq",
+    "file": "Coq/MeasurementChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "trace-map-eq",
+    "file": "Agda/MeasurementChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "traceMapEq",
+    "file": "Haskell/src/MeasurementChannelExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "meas_chan.trace_map_one",
+   "statement": "trace-preserving Kraus channel preserves trace = 1",
+   "lean": {
+    "name": "UMST.Quantum.KrausChannel.trace_map_one",
+    "file": "Lean/MeasurementChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "trace_map_one",
+    "file": "Coq/MeasurementChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "trace-map-one",
+    "file": "Agda/MeasurementChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "traceMapOne",
+    "file": "Haskell/src/MeasurementChannelExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "meas_chan.identity_map",
+   "statement": "identity Kraus channel acts as the identity on every matrix",
+   "lean": {
+    "name": "UMST.Quantum.KrausChannel.identity_map",
+    "file": "Lean/MeasurementChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "identity_map",
+    "file": "Coq/MeasurementChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "identity-map",
+    "file": "Agda/MeasurementChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "identityMap",
+    "file": "Haskell/src/MeasurementChannelExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "meas_chan.compose_map",
+   "statement": "map of composed Kraus channels equals composition of maps",
+   "lean": {
+    "name": "UMST.Quantum.KrausChannel.compose_map",
+    "file": "Lean/MeasurementChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "compose_map",
+    "file": "Coq/MeasurementChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "compose-map",
+    "file": "Agda/MeasurementChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "composeMap",
+    "file": "Haskell/src/MeasurementChannelExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "meas_chan.apply_compose",
+   "statement": "applying a composed Kraus channel equals applying factors in order",
+   "lean": {
+    "name": "UMST.Quantum.KrausChannel.apply_compose",
+    "file": "Lean/MeasurementChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "apply_compose",
+    "file": "Coq/MeasurementChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "apply-compose",
+    "file": "Agda/MeasurementChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "applyCompose",
+    "file": "Haskell/src/MeasurementChannelExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "meas_chan.path_projector_conj_transpose",
+   "statement": "computational-basis path projector P_i is self-adjoint",
+   "lean": {
+    "name": "UMST.Quantum.KrausChannel.pathProjector_conjTranspose",
+    "file": "Lean/MeasurementChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "pathProjector_conjTranspose",
+    "file": "Coq/MeasurementChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "pathProjector-conjTranspose",
+    "file": "Agda/MeasurementChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "pathProjectorConjTranspose",
+    "file": "Haskell/src/MeasurementChannelExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "meas_chan.path_projector_mul_self",
+   "statement": "computational-basis path projector P_i is idempotent",
+   "lean": {
+    "name": "UMST.Quantum.KrausChannel.pathProjector_mul_self",
+    "file": "Lean/MeasurementChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "pathProjector_mul_self",
+    "file": "Coq/MeasurementChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "pathProjector-mul-self",
+    "file": "Agda/MeasurementChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "pathProjectorMulSelf",
+    "file": "Haskell/src/MeasurementChannelExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "meas_chan.path_projector_mul_orthogonal",
+   "statement": "distinct path projectors P_i and P_j are orthogonal",
+   "lean": {
+    "name": "UMST.Quantum.KrausChannel.pathProjector_mul_orthogonal",
+    "file": "Lean/MeasurementChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "pathProjector_mul_orthogonal",
+    "file": "Coq/MeasurementChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "pathProjector-mul-orthogonal",
+    "file": "Agda/MeasurementChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "pathProjectorMulOrthogonal",
+    "file": "Haskell/src/MeasurementChannelExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "meas_chan.path_projector_tp_aux",
+   "statement": "path projectors satisfy trace-preservation sum P_i^H P_i = I",
+   "lean": {
+    "name": "UMST.Quantum.KrausChannel.pathProjector_tp_aux",
+    "file": "Lean/MeasurementChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "pathProjector_tp_aux",
+    "file": "Coq/MeasurementChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "pathProjector-tp-aux",
+    "file": "Agda/MeasurementChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "pathProjectorTpAux",
+    "file": "Haskell/src/MeasurementChannelExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "meas_chan.path_projector_conj_mul_entry",
+   "statement": "P_i rho P_i selects the (i,i) diagonal entry and zeroes all others",
+   "lean": {
+    "name": "UMST.Quantum.KrausChannel.pathProjector_conj_mul_entry",
+    "file": "Lean/MeasurementChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "pathProjector_conj_mul_entry",
+    "file": "Coq/MeasurementChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "pathProjector-conj-mul-entry",
+    "file": "Agda/MeasurementChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "pathProjectorConjMulEntry",
+    "file": "Haskell/src/MeasurementChannelExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "meas_chan.which_path_map_eq_diagonal",
+   "statement": "whichPathChannel dephases rho to its diagonal",
+   "lean": {
+    "name": "UMST.Quantum.KrausChannel.whichPath_map_eq_diagonal",
+    "file": "Lean/MeasurementChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "whichPath_map_eq_diagonal",
+    "file": "Coq/MeasurementChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "whichPath-map-eq-diagonal",
+    "file": "Agda/MeasurementChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "whichPathMapEqDiagonal",
+    "file": "Haskell/src/MeasurementChannelExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "meas_chan.which_path_map_apply_entry",
+   "statement": "entrywise formula for whichPathChannel.map rho",
+   "lean": {
+    "name": "UMST.Quantum.KrausChannel.whichPath_map_apply_entry",
+    "file": "Lean/MeasurementChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "whichPath_map_apply_entry",
+    "file": "Coq/MeasurementChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "whichPath-map-apply-entry",
+    "file": "Agda/MeasurementChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "whichPathMapApplyEntry",
+    "file": "Haskell/src/MeasurementChannelExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "info_entropy.shannon_binary_eq_bin_entropy",
+   "statement": "shannonBinary agrees with Mathlib binEntropy",
+   "lean": {
+    "name": "UMST.Quantum.shannonBinary_eq_binEntropy",
+    "file": "Lean/InfoEntropy.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "shannonBinary_eq_binEntropy",
+    "file": "Coq/InfoEntropy.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "shannonBinary-eq-binEntropy",
+    "file": "Agda/InfoEntropy.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "shannonBinaryEqBinEntropy",
+    "file": "Haskell/src/InfoEntropy.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "info_entropy.shannon_binary_le_log_two",
+   "statement": "binary Shannon entropy is bounded above by ln 2",
+   "lean": {
+    "name": "UMST.Quantum.shannonBinary_le_log_two",
+    "file": "Lean/InfoEntropy.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "shannonBinary_le_log_two",
+    "file": "Coq/InfoEntropy.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "shannonBinary-le-log-two",
+    "file": "Agda/InfoEntropy.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "shannonBinaryLeLogTwo",
+    "file": "Haskell/src/InfoEntropy.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "info_entropy.shannon_binary_symm",
+   "statement": "binary Shannon entropy is symmetric: H(p) = H(1 - p)",
+   "lean": {
+    "name": "UMST.Quantum.shannonBinary_symm",
+    "file": "Lean/InfoEntropy.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "shannonBinary_symm",
+    "file": "Coq/InfoEntropy.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "shannonBinary-symm",
+    "file": "Agda/InfoEntropy.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "shannonBinarySymm",
+    "file": "Haskell/src/InfoEntropy.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "info_entropy.path_weight_le_one",
+   "statement": "each qubit path weight is at most 1",
+   "lean": {
+    "name": "UMST.Quantum.pathWeight_le_one",
+    "file": "Lean/InfoEntropy.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "pathWeight_le_one",
+    "file": "Coq/InfoEntropy.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "pathWeight-le-one",
+    "file": "Agda/InfoEntropy.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "pathWeightLeOne",
+    "file": "Haskell/src/InfoEntropy.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "info_entropy.vn_diag_eq_shannon_path1",
+   "statement": "vonNeumannDiagonal equals shannonBinary of pathWeight 1",
+   "lean": {
+    "name": "UMST.Quantum.vonNeumannDiagonal_eq_shannon_path1",
+    "file": "Lean/InfoEntropy.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "vonNeumannDiagonal_eq_shannon_path1",
+    "file": "Coq/InfoEntropy.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "vonNeumannDiagonal-eq-shannon-path1",
+    "file": "Agda/InfoEntropy.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "vonNeumannDiagonalEqShannonPath1",
+    "file": "Haskell/src/InfoEntropy.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "info_entropy.vn_diag_nonneg",
+   "statement": "qubit diagonal von Neumann entropy is nonnegative",
+   "lean": {
+    "name": "UMST.Quantum.vonNeumannDiagonal_nonneg",
+    "file": "Lean/InfoEntropy.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "vonNeumannDiagonal_nonneg",
+    "file": "Coq/InfoEntropy.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "vonNeumannDiagonal-nonneg",
+    "file": "Agda/InfoEntropy.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "vonNeumannDiagonalNonneg",
+    "file": "Haskell/src/InfoEntropy.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "info_entropy.vn_diag_n_nonneg",
+   "statement": "n-level diagonal von Neumann entropy is nonnegative",
+   "lean": {
+    "name": "UMST.Quantum.vonNeumannDiagonal_n_nonneg",
+    "file": "Lean/InfoEntropy.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "vonNeumannDiagonal_n_nonneg",
+    "file": "Coq/InfoEntropy.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "vonNeumannDiagonal-n-nonneg",
+    "file": "Agda/InfoEntropy.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "vonNeumannDiagonalNNonneg",
+    "file": "Haskell/src/InfoEntropy.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "info_entropy.vn_diag_n_eq_vn_diag",
+   "statement": "Fin 2 vonNeumannDiagonal_n agrees with qubit vonNeumannDiagonal",
+   "lean": {
+    "name": "UMST.Quantum.vonNeumannDiagonal_n_eq_vonNeumannDiagonal",
+    "file": "Lean/InfoEntropy.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "vonNeumannDiagonal_n_eq_vonNeumannDiagonal",
+    "file": "Coq/InfoEntropy.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "vonNeumannDiagonal-n-eq-vonNeumannDiagonal",
+    "file": "Agda/InfoEntropy.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "vonNeumannDiagonalNEqVonNeumannDiagonal",
+    "file": "Haskell/src/InfoEntropy.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "info_entropy.vn_diag_le_log_two",
+   "statement": "qubit diagonal von Neumann entropy is bounded by ln 2",
+   "lean": {
+    "name": "UMST.Quantum.vonNeumannDiagonal_le_log_two",
+    "file": "Lean/InfoEntropy.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "vonNeumannDiagonal_le_log_two",
+    "file": "Coq/InfoEntropy.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "vonNeumannDiagonal-le-log-two",
+    "file": "Agda/InfoEntropy.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "vonNeumannDiagonalLeLogTwo",
+    "file": "Haskell/src/InfoEntropy.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "info_entropy.vn_diag_which_path_apply",
+   "statement": "vonNeumannDiagonal is invariant under whichPathChannel",
+   "lean": {
+    "name": "UMST.Quantum.vonNeumannDiagonal_whichPath_apply",
+    "file": "Lean/InfoEntropy.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "vonNeumannDiagonal_whichPath_apply",
+    "file": "Coq/InfoEntropy.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "vonNeumannDiagonal-whichPath-apply",
+    "file": "Agda/InfoEntropy.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "vonNeumannDiagonalWhichPathApply",
+    "file": "Haskell/src/InfoEntropy.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "info_entropy.qmi_diag_nonneg",
+   "statement": "diagonal quantum mutual information is nonnegative",
+   "lean": {
+    "name": "UMST.Quantum.quantumMutualInfo_diagonal_nonneg",
+    "file": "Lean/InfoEntropy.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "quantumMutualInfo_diagonal_nonneg",
+    "file": "Coq/InfoEntropy.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "quantumMutualInfo-diagonal-nonneg",
+    "file": "Agda/InfoEntropy.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "quantumMutualInfoDiagonalNonneg",
+    "file": "Haskell/src/InfoEntropy.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "info_entropy.qmi_diag_le_log_two",
+   "statement": "diagonal quantum mutual information is bounded by ln 2",
+   "lean": {
+    "name": "UMST.Quantum.quantumMutualInfo_diagonal_le_log_two",
+    "file": "Lean/InfoEntropy.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "quantumMutualInfo_diagonal_le_log_two",
+    "file": "Coq/InfoEntropy.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "quantumMutualInfo-diagonal-le-log-two",
+    "file": "Agda/InfoEntropy.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "quantumMutualInfoDiagonalLeLogTwo",
+    "file": "Haskell/src/InfoEntropy.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "info_entropy.qmi_diag_which_path",
+   "statement": "diagonal quantum mutual information is invariant under whichPathChannel",
+   "lean": {
+    "name": "UMST.Quantum.quantumMutualInfo_diagonal_whichPath",
+    "file": "Lean/InfoEntropy.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "quantumMutualInfo_diagonal_whichPath",
+    "file": "Coq/InfoEntropy.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "quantumMutualInfo-diagonal-whichPath",
+    "file": "Agda/InfoEntropy.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "quantumMutualInfoDiagonalWhichPath",
+    "file": "Haskell/src/InfoEntropy.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "info_entropy.qmi_diag_n_nonneg",
+   "statement": "n-level diagonal quantum mutual information is nonnegative",
+   "lean": {
+    "name": "UMST.Quantum.quantumMutualInfo_diagonal_n_nonneg",
+    "file": "Lean/InfoEntropy.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "quantumMutualInfo_diagonal_n_nonneg",
+    "file": "Coq/InfoEntropy.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "quantumMutualInfo-diagonal-n-nonneg",
+    "file": "Agda/InfoEntropy.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "quantumMutualInfoDiagonalNNonneg",
+    "file": "Haskell/src/InfoEntropy.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "info_entropy.qmi_diag_n_qubit_eq",
+   "statement": "Fin 2 quantumMutualInfo_diagonal_n agrees with qubit quantumMutualInfo_diagonal",
+   "lean": {
+    "name": "UMST.Quantum.quantumMutualInfo_diagonal_n_qubit_eq",
+    "file": "Lean/InfoEntropy.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "quantumMutualInfo_diagonal_n_qubit_eq",
+    "file": "Coq/InfoEntropy.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "quantumMutualInfo-diagonal-n-qubit-eq",
+    "file": "Agda/InfoEntropy.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "quantumMutualInfoDiagonalNQubitEq",
+    "file": "Haskell/src/InfoEntropy.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
   }
  ]
 }

@@ -22,3 +22,5 @@ InformationCostIdentity.v
 MeasurementCost.v
 ErasureChannel.v
 LandauerBound.v
+MeasurementChannel.v
+InfoEntropy.v
