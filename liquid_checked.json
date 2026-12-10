@@ -1,6 +1,6 @@
 {
-  "checked_at_wall": "2026-12-10T08:33:16Z",
-  "count": 15,
+  "checked_at_wall": "2026-12-10T09:32:31Z",
+  "count": 17,
   "entries": [
     {
       "file": "Haskell/src/ComplementarityExact.hs",
@@ -69,6 +69,12 @@
       "sha256": "520acbd1a44d8c4d0b570485510e60a0ce0b983d2e8fbca6d370db6bbab595be"
     },
     {
+      "file": "Haskell/src/ErasureChannel.hs",
+      "module": "ErasureChannel",
+      "result": "SAFE",
+      "sha256": "09050411d86392789e671e23089333590a5aaa1644a1348dd0916733cf725fe8"
+    },
+    {
       "file": "Haskell/src/EvidenceCostExact.hs",
       "module": "EvidenceCostExact",
       "result": "SAFE",
@@ -85,6 +91,12 @@
       "module": "KnowingFibreLawExact",
       "result": "SAFE",
       "sha256": "dfd3cf3c171723efc94a11a0f915fab33f70f1e2f19a5d2f3a308f8b2e63c5c7"
+    },
+    {
+      "file": "Haskell/src/LandauerBound.hs",
+      "module": "LandauerBound",
+      "result": "SAFE",
+      "sha256": "67c9f5ecbbb05cb847d3ccb968225b89ec8a24d9c5821bf83f1257c32cfeb9a3"
     },
     {
       "file": "Haskell/src/MeasurementCostExact.hs",

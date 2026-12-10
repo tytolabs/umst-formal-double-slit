@@ -90,6 +90,8 @@ library
         KnowingFibreLawExact,
         InformationCostIdentity,
         MeasurementCostExact,
+        ErasureChannel,
+        LandauerBound,
         LandauerExtension,
         MonoidalState,
         TelemetryParser
@@ -220,7 +222,9 @@ library liquid-twins
         EpistemicMI,
         KnowingFibreLawExact,
         InformationCostIdentity,
-        MeasurementCostExact
+        MeasurementCostExact,
+        ErasureChannel,
+        LandauerBound
     hs-source-dirs:   src
     build-depends:
         base          >= 4.20 && < 5,

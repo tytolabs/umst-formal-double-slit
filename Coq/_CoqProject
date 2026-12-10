@@ -20,3 +20,5 @@ EpistemicRuntimeContract.v
 EpistemicMI.v
 InformationCostIdentity.v
 MeasurementCost.v
+ErasureChannel.v
+LandauerBound.v

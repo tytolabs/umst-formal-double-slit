@@ -5550,6 +5550,1266 @@
     "crate": "umst-hal",
     "item": "knowing::galois::required_energy_at"
    }
+  },
+  {
+   "id": "erasure.reset_k0_conj_transpose",
+   "statement": "conjugate transpose of reset Kraus operator K0 = |0><0|",
+   "lean": {
+    "name": "UMST.Quantum.resetK0_conjTranspose",
+    "file": "Lean/ErasureChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "resetK0_conjTranspose",
+    "file": "Coq/ErasureChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "resetK0-conjTranspose",
+    "file": "Agda/ErasureChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "resetK0ConjTranspose",
+    "file": "Haskell/src/ErasureChannel.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "erasure.reset_k1_conj_transpose",
+   "statement": "conjugate transpose of reset Kraus operator K1 = |0><1|",
+   "lean": {
+    "name": "UMST.Quantum.resetK1_conjTranspose",
+    "file": "Lean/ErasureChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "resetK1_conjTranspose",
+    "file": "Coq/ErasureChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "resetK1-conjTranspose",
+    "file": "Agda/ErasureChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "resetK1ConjTranspose",
+    "file": "Haskell/src/ErasureChannel.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "erasure.reset_k0_conj_mul",
+   "statement": "K0^H * K0 = |0><0|",
+   "lean": {
+    "name": "UMST.Quantum.resetK0_conj_mul",
+    "file": "Lean/ErasureChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "resetK0_conj_mul",
+    "file": "Coq/ErasureChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "resetK0-conj-mul",
+    "file": "Agda/ErasureChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "resetK0ConjMul",
+    "file": "Haskell/src/ErasureChannel.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "erasure.reset_k1_conj_mul",
+   "statement": "K1^H * K1 = |1><1|",
+   "lean": {
+    "name": "UMST.Quantum.resetK1_conj_mul",
+    "file": "Lean/ErasureChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "resetK1_conj_mul",
+    "file": "Coq/ErasureChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "resetK1-conj-mul",
+    "file": "Agda/ErasureChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "resetK1ConjMul",
+    "file": "Haskell/src/ErasureChannel.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "erasure.reset_channel_tp_aux",
+   "statement": "trace preservation K0^H K0 + K1^H K1 = I",
+   "lean": {
+    "name": "UMST.Quantum.resetChannel_tp_aux",
+    "file": "Lean/ErasureChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "resetChannel_tp_aux",
+    "file": "Coq/ErasureChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "resetChannel-tp-aux",
+    "file": "Agda/ErasureChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "resetChannelTpAux",
+    "file": "Haskell/src/ErasureChannel.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "erasure.reset_channel_tp",
+   "statement": "resetChannel satisfies trace preservation",
+   "lean": {
+    "name": "UMST.Quantum.resetChannel_tp",
+    "file": "Lean/ErasureChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "resetChannel_tp",
+    "file": "Coq/ErasureChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "resetChannel-tp",
+    "file": "Agda/ErasureChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "resetChannelTp",
+    "file": "Haskell/src/ErasureChannel.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "erasure.reset_channel_map_entry",
+   "statement": "resetChannel maps (0,0) to trace and all other entries to 0",
+   "lean": {
+    "name": "UMST.Quantum.resetChannel_map_entry",
+    "file": "Lean/ErasureChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "resetChannel_map_entry",
+    "file": "Coq/ErasureChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "resetChannel-map-entry",
+    "file": "Agda/ErasureChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "resetChannelMapEntry",
+    "file": "Haskell/src/ErasureChannel.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "erasure.reset_channel_output_eq_rho_zero_carrier",
+   "statement": "resetChannel maps any density matrix carrier to |0><0|",
+   "lean": {
+    "name": "UMST.Quantum.resetChannel_output_eq_rhoZero_carrier",
+    "file": "Lean/ErasureChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "resetChannel_output_eq_rhoZero_carrier",
+    "file": "Coq/ErasureChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "resetChannel-output-eq-rhoZero-carrier",
+    "file": "Agda/ErasureChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "resetChannelOutputEqRhoZeroCarrier",
+    "file": "Haskell/src/ErasureChannel.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "erasure.rho_zero_carrier_pos_semidef",
+   "statement": "|0><0| carrier is positive semidefinite",
+   "lean": {
+    "name": "UMST.Quantum.rhoZeroCarrier_posSemidef",
+    "file": "Lean/ErasureChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "rhoZeroCarrier_posSemidef",
+    "file": "Coq/ErasureChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "rhoZeroCarrier-posSemidef",
+    "file": "Agda/ErasureChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "rhoZeroCarrierPosSemidef",
+    "file": "Haskell/src/ErasureChannel.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "erasure.rho_zero_carrier_trace_one",
+   "statement": "|0><0| carrier has trace 1",
+   "lean": {
+    "name": "UMST.Quantum.rhoZeroCarrier_trace_one",
+    "file": "Lean/ErasureChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "rhoZeroCarrier_trace_one",
+    "file": "Coq/ErasureChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "rhoZeroCarrier-trace-one",
+    "file": "Agda/ErasureChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "rhoZeroCarrierTraceOne",
+    "file": "Haskell/src/ErasureChannel.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "erasure.reset_channel_output_eq_rho_zero",
+   "statement": "resetChannel.apply maps any density matrix to resetOutputState",
+   "lean": {
+    "name": "UMST.Quantum.resetChannel_output_eq_rhoZero",
+    "file": "Lean/ErasureChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "resetChannel_output_eq_rhoZero",
+    "file": "Coq/ErasureChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "resetChannel-output-eq-rhoZero",
+    "file": "Agda/ErasureChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "resetChannelOutputEqRhoZero",
+    "file": "Haskell/src/ErasureChannel.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "erasure.reset_output_state_diag_0",
+   "statement": "resetOutputState (0,0) diagonal entry is 1",
+   "lean": {
+    "name": "UMST.Quantum.resetOutputState_diag_0",
+    "file": "Lean/ErasureChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "resetOutputState_diag_0",
+    "file": "Coq/ErasureChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "resetOutputState-diag-0",
+    "file": "Agda/ErasureChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "resetOutputStateDiag0",
+    "file": "Haskell/src/ErasureChannel.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "erasure.reset_output_state_diag_1",
+   "statement": "resetOutputState (1,1) diagonal entry is 0",
+   "lean": {
+    "name": "UMST.Quantum.resetOutputState_diag_1",
+    "file": "Lean/ErasureChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "resetOutputState_diag_1",
+    "file": "Coq/ErasureChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "resetOutputState-diag-1",
+    "file": "Agda/ErasureChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "resetOutputStateDiag1",
+    "file": "Haskell/src/ErasureChannel.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "erasure.reset_channel_entropy_zero",
+   "statement": "resetChannel output has zero diagonal entropy",
+   "lean": {
+    "name": "UMST.Quantum.resetChannel_entropy_zero",
+    "file": "Lean/ErasureChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "resetChannel_entropy_zero",
+    "file": "Coq/ErasureChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "resetChannel-entropy-zero",
+    "file": "Agda/ErasureChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "resetChannelEntropyZero",
+    "file": "Haskell/src/ErasureChannel.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "erasure.reset_channel_path_entropy_bits_zero",
+   "statement": "resetChannel output has zero path entropy bits",
+   "lean": {
+    "name": "UMST.Quantum.resetChannel_pathEntropyBits_zero",
+    "file": "Lean/ErasureChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "resetChannel_pathEntropyBits_zero",
+    "file": "Coq/ErasureChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "resetChannel-pathEntropyBits-zero",
+    "file": "Agda/ErasureChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "resetChannelPathEntropyBitsZero",
+    "file": "Haskell/src/ErasureChannel.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "erasure.reset_channel_landauer_cost_zero",
+   "statement": "resetChannel output has zero Landauer cost",
+   "lean": {
+    "name": "UMST.Quantum.resetChannel_landauerCost_zero",
+    "file": "Lean/ErasureChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "resetChannel_landauerCost_zero",
+    "file": "Coq/ErasureChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "resetChannel-landauerCost-zero",
+    "file": "Agda/ErasureChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "resetChannelLandauerCostZero",
+    "file": "Haskell/src/ErasureChannel.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "erasure.reset_output_state_eq_rho_zero",
+   "statement": "resetOutputState equals rhoZero",
+   "lean": {
+    "name": "UMST.Quantum.resetOutputState_eq_rhoZero",
+    "file": "Lean/ErasureChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "resetOutputState_eq_rhoZero",
+    "file": "Coq/ErasureChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "resetOutputState-eq-rhoZero",
+    "file": "Agda/ErasureChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "resetOutputStateEqRhoZero",
+    "file": "Haskell/src/ErasureChannel.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "erasure.rho_zero_carrier_det_eq_zero",
+   "statement": "rhoZero carrier has determinant 0",
+   "lean": {
+    "name": "UMST.Quantum.rhoZero_carrier_det_eq_zero",
+    "file": "Lean/ErasureChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "rhoZero_carrier_det_eq_zero",
+    "file": "Coq/ErasureChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "rhoZero-carrier-det-eq-zero",
+    "file": "Agda/ErasureChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "rhoZeroCarrierDetEqZero",
+    "file": "Haskell/src/ErasureChannel.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "erasure.von_neumann_entropy_rho_zero",
+   "statement": "von Neumann entropy of rhoZero is 0",
+   "lean": {
+    "name": "UMST.Quantum.vonNeumannEntropy_rhoZero",
+    "file": "Lean/ErasureChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "vonNeumannEntropy_rhoZero",
+    "file": "Coq/ErasureChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "vonNeumannEntropy-rhoZero",
+    "file": "Agda/ErasureChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "vonNeumannEntropyRhoZero",
+    "file": "Haskell/src/ErasureChannel.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "erasure.reset_channel_output_von_neumann_zero",
+   "statement": "resetChannel output has zero von Neumann entropy",
+   "lean": {
+    "name": "UMST.Quantum.resetChannel_output_vonNeumannEntropy_zero",
+    "file": "Lean/ErasureChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "resetChannel_output_vonNeumannEntropy_zero",
+    "file": "Coq/ErasureChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "resetChannel-output-vonNeumannEntropy-zero",
+    "file": "Agda/ErasureChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "resetChannelOutputVonNeumannEntropyZero",
+    "file": "Haskell/src/ErasureChannel.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "erasure.reset_channel_diagonal_entropy_drop",
+   "statement": "diagonal entropy drop under reset equals pathEntropyBits * ln 2",
+   "lean": {
+    "name": "UMST.Quantum.resetChannel_diagonal_entropy_drop",
+    "file": "Lean/ErasureChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "resetChannel_diagonal_entropy_drop",
+    "file": "Coq/ErasureChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "resetChannel-diagonal-entropy-drop",
+    "file": "Agda/ErasureChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "resetChannelDiagonalEntropyDrop",
+    "file": "Haskell/src/ErasureChannel.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "erasure.reset_channel_diag_drop_rho_plus",
+   "statement": "resetting |+> erases exactly ln 2 nats of diagonal entropy",
+   "lean": {
+    "name": "UMST.Quantum.resetChannel_diagonal_entropy_drop_rhoPlus_eq_log_two",
+    "file": "Lean/ErasureChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "resetChannel_diagonal_entropy_drop_rhoPlus_eq_log_two",
+    "file": "Coq/ErasureChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "resetChannel-diagonal-entropy-drop-rhoPlus-eq-log-two",
+    "file": "Agda/ErasureChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "resetChannelDiagonalEntropyDropRhoPlusEqLogTwo",
+    "file": "Haskell/src/ErasureChannel.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "erasure.reset_channel_bits_drop_rho_plus",
+   "statement": "resetting |+> erases exactly 1 bit of path entropy",
+   "lean": {
+    "name": "UMST.Quantum.resetChannel_pathEntropyBits_drop_rhoPlus_eq_one",
+    "file": "Lean/ErasureChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "resetChannel_pathEntropyBits_drop_rhoPlus_eq_one",
+    "file": "Coq/ErasureChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "resetChannel-pathEntropyBits-drop-rhoPlus-eq-one",
+    "file": "Agda/ErasureChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "resetChannelPathEntropyBitsDropRhoPlusEqOne",
+    "file": "Haskell/src/ErasureChannel.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "erasure.ideal_reset_saturates",
+   "statement": "idealResetErasure dissipatedHeat equals landauerCostDiagonal",
+   "lean": {
+    "name": "UMST.DoubleSlit.idealResetErasure_saturates",
+    "file": "Lean/ErasureChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "idealResetErasure_saturates",
+    "file": "Coq/ErasureChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "idealResetErasure-saturates",
+    "file": "Agda/ErasureChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "idealResetErasureSaturates",
+    "file": "Haskell/src/ErasureChannel.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "erasure.ideal_reset_saturation_quality",
+   "statement": "idealResetErasure net dissipation minus output cost equals input Landauer cost",
+   "lean": {
+    "name": "UMST.DoubleSlit.idealResetErasure_saturationQuality",
+    "file": "Lean/ErasureChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "idealResetErasure_saturationQuality",
+    "file": "Coq/ErasureChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "idealResetErasure-saturationQuality",
+    "file": "Agda/ErasureChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "idealResetErasureSaturationQuality",
+    "file": "Haskell/src/ErasureChannel.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "erasure.ideal_reset_rho_plus_bit_energy",
+   "statement": "ideal reset of |+> dissipates exactly landauerBitEnergy T",
+   "lean": {
+    "name": "UMST.DoubleSlit.idealResetErasure_rhoPlus_dissipation_eq_landauerBitEnergy",
+    "file": "Lean/ErasureChannel.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "idealResetErasure_rhoPlus_dissipation_eq_landauerBitEnergy",
+    "file": "Coq/ErasureChannel.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "idealResetErasure-rhoPlus-dissipation-eq-landauerBitEnergy",
+    "file": "Agda/ErasureChannel.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "idealResetErasureRhoPlusDissipationEqLandauerBitEnergy",
+    "file": "Haskell/src/ErasureChannel.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "landauer_bound.log_two_pos",
+   "statement": "natural logarithm of 2 is strictly positive",
+   "lean": {
+    "name": "UMST.DoubleSlit.log_two_pos",
+    "file": "Lean/LandauerBound.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "log_two_pos",
+    "file": "Coq/LandauerBound.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "log-two-pos",
+    "file": "Agda/LandauerBound.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "logTwoPos",
+    "file": "Haskell/src/LandauerBound.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "landauer_bound.path_entropy_bits_nonneg",
+   "statement": "qubit pathEntropyBits is nonnegative",
+   "lean": {
+    "name": "UMST.DoubleSlit.pathEntropyBits_nonneg",
+    "file": "Lean/LandauerBound.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "pathEntropyBits_nonneg",
+    "file": "Coq/LandauerBound.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "pathEntropyBits-nonneg",
+    "file": "Agda/LandauerBound.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "pathEntropyBitsNonneg",
+    "file": "Haskell/src/LandauerBound.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "landauer_bound.path_entropy_bits_le_one",
+   "statement": "qubit pathEntropyBits is at most 1 bit",
+   "lean": {
+    "name": "UMST.DoubleSlit.pathEntropyBits_le_one",
+    "file": "Lean/LandauerBound.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "pathEntropyBits_le_one",
+    "file": "Coq/LandauerBound.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "pathEntropyBits-le-one",
+    "file": "Agda/LandauerBound.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "pathEntropyBitsLeOne",
+    "file": "Haskell/src/LandauerBound.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "landauer_bound.path_entropy_bits_n_nonneg",
+   "statement": "n-level pathEntropyBits_n is nonnegative",
+   "lean": {
+    "name": "UMST.DoubleSlit.pathEntropyBits_n_nonneg",
+    "file": "Lean/LandauerBound.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "pathEntropyBits_n_nonneg",
+    "file": "Coq/LandauerBound.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "pathEntropyBits-n-nonneg",
+    "file": "Agda/LandauerBound.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "pathEntropyBitsNNonneg",
+    "file": "Haskell/src/LandauerBound.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "landauer_bound.path_entropy_bits_n_le_logb_two",
+   "statement": "n-level pathEntropyBits_n is at most log2 n",
+   "lean": {
+    "name": "UMST.DoubleSlit.pathEntropyBits_n_le_logb_two",
+    "file": "Lean/LandauerBound.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "pathEntropyBits_n_le_logb_two",
+    "file": "Coq/LandauerBound.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "pathEntropyBits-n-le-logb-two",
+    "file": "Agda/LandauerBound.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "pathEntropyBitsNLeLogbTwo",
+    "file": "Haskell/src/LandauerBound.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "landauer_bound.cost_diagonal_n_nonneg",
+   "statement": "n-level landauerCostDiagonal_n is nonnegative for T >= 0",
+   "lean": {
+    "name": "UMST.DoubleSlit.landauerCostDiagonal_n_nonneg",
+    "file": "Lean/LandauerBound.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "landauerCostDiagonal_n_nonneg",
+    "file": "Coq/LandauerBound.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "landauerCostDiagonal-n-nonneg",
+    "file": "Agda/LandauerBound.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "landauerCostDiagonalNNonneg",
+    "file": "Haskell/src/LandauerBound.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "landauer_bound.cost_diagonal_n_le_logb",
+   "statement": "n-level landauerCostDiagonal_n <= landauerBitEnergy T * log2 n",
+   "lean": {
+    "name": "UMST.DoubleSlit.landauerCostDiagonal_n_le_logb_landauerBitEnergy",
+    "file": "Lean/LandauerBound.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "landauerCostDiagonal_n_le_logb_landauerBitEnergy",
+    "file": "Coq/LandauerBound.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "landauerCostDiagonal-n-le-logb-landauerBitEnergy",
+    "file": "Agda/LandauerBound.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "landauerCostDiagonalNLeLogbLandauerBitEnergy",
+    "file": "Haskell/src/LandauerBound.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "landauer_bound.path_entropy_bits_n_qubit_eq",
+   "statement": "pathEntropyBits_n on qubit equals pathEntropyBits",
+   "lean": {
+    "name": "UMST.DoubleSlit.pathEntropyBits_n_qubit_eq",
+    "file": "Lean/LandauerBound.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "pathEntropyBits_n_qubit_eq",
+    "file": "Coq/LandauerBound.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "pathEntropyBits-n-qubit-eq",
+    "file": "Agda/LandauerBound.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "pathEntropyBitsNQubitEq",
+    "file": "Haskell/src/LandauerBound.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "landauer_bound.cost_diagonal_nonneg",
+   "statement": "qubit landauerCostDiagonal is nonnegative for T >= 0",
+   "lean": {
+    "name": "UMST.DoubleSlit.landauerCostDiagonal_nonneg",
+    "file": "Lean/LandauerBound.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "landauerCostDiagonal_nonneg",
+    "file": "Coq/LandauerBound.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "landauerCostDiagonal-nonneg",
+    "file": "Agda/LandauerBound.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "landauerCostDiagonalNonneg",
+    "file": "Haskell/src/LandauerBound.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "landauer_bound.cost_diagonal_le_bit_energy",
+   "statement": "qubit landauerCostDiagonal <= landauerBitEnergy T",
+   "lean": {
+    "name": "UMST.DoubleSlit.landauerCostDiagonal_le_landauerBitEnergy",
+    "file": "Lean/LandauerBound.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "landauerCostDiagonal_le_landauerBitEnergy",
+    "file": "Coq/LandauerBound.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "landauerCostDiagonal-le-landauerBitEnergy",
+    "file": "Agda/LandauerBound.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "landauerCostDiagonalLeLandauerBitEnergy",
+    "file": "Haskell/src/LandauerBound.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "landauer_bound.cost_diagonal_which_path_invariant",
+   "statement": "landauerCostDiagonal is invariant under whichPathChannel",
+   "lean": {
+    "name": "UMST.DoubleSlit.landauerCostDiagonal_whichPathInvariant",
+    "file": "Lean/LandauerBound.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "landauerCostDiagonal_whichPathInvariant",
+    "file": "Coq/LandauerBound.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "landauerCostDiagonal-whichPathInvariant",
+    "file": "Agda/LandauerBound.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "landauerCostDiagonalWhichPathInvariant",
+    "file": "Haskell/src/LandauerBound.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "landauer_bound.cost_diagonal_n_qubit_eq",
+   "statement": "landauerCostDiagonal_n on qubit equals landauerCostDiagonal",
+   "lean": {
+    "name": "UMST.DoubleSlit.landauerCostDiagonal_n_qubit_eq",
+    "file": "Lean/LandauerBound.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "landauerCostDiagonal_n_qubit_eq",
+    "file": "Coq/LandauerBound.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "landauerCostDiagonal-n-qubit-eq",
+    "file": "Agda/LandauerBound.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "landauerCostDiagonalNQubitEq",
+    "file": "Haskell/src/LandauerBound.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "landauer_bound.pmic_qubit",
+   "statement": "Principle of Maximal Information Collapse: residualCoherenceCapacity lies in [0, 1]",
+   "lean": {
+    "name": "UMST.DoubleSlit.principle_of_maximal_information_collapse",
+    "file": "Lean/LandauerBound.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "principle_of_maximal_information_collapse",
+    "file": "Coq/LandauerBound.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "principle-of-maximal-information-collapse",
+    "file": "Agda/LandauerBound.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "principleOfMaximalInformationCollapse",
+    "file": "Haskell/src/LandauerBound.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "landauer_bound.maximal_extraction_collapses",
+   "statement": "maximal 1-bit extraction collapses residualCoherenceCapacity to 0",
+   "lean": {
+    "name": "UMST.DoubleSlit.maximal_extraction_collapses_coherence",
+    "file": "Lean/LandauerBound.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "maximal_extraction_collapses_coherence",
+    "file": "Coq/LandauerBound.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "maximal-extraction-collapses-coherence",
+    "file": "Agda/LandauerBound.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "maximalExtractionCollapsesCoherence",
+    "file": "Haskell/src/LandauerBound.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "landauer_bound.null_extraction_preserves",
+   "statement": "null 0-bit extraction preserves residualCoherenceCapacity = 1",
+   "lean": {
+    "name": "UMST.DoubleSlit.null_extraction_preserves_coherence",
+    "file": "Lean/LandauerBound.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "null_extraction_preserves_coherence",
+    "file": "Coq/LandauerBound.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "null-extraction-preserves-coherence",
+    "file": "Agda/LandauerBound.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "nullExtractionPreservesCoherence",
+    "file": "Haskell/src/LandauerBound.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "landauer_bound.pmic_n",
+   "statement": "General PMIC: n-level residualCoherenceCapacity_n lies in [0, 1] for n >= 2",
+   "lean": {
+    "name": "UMST.DoubleSlit.principle_of_maximal_information_collapse_n",
+    "file": "Lean/LandauerBound.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "principle_of_maximal_information_collapse_n",
+    "file": "Coq/LandauerBound.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "principle-of-maximal-information-collapse-n",
+    "file": "Agda/LandauerBound.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "principleOfMaximalInformationCollapseN",
+    "file": "Haskell/src/LandauerBound.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "landauer_bound.residual_n_qubit_eq",
+   "statement": "residualCoherenceCapacity_n on qubit reduces to residualCoherenceCapacity",
+   "lean": {
+    "name": "UMST.DoubleSlit.residualCoherenceCapacity_n_qubit_eq",
+    "file": "Lean/LandauerBound.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "residualCoherenceCapacity_n_qubit_eq",
+    "file": "Coq/LandauerBound.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "residualCoherenceCapacity-n-qubit-eq",
+    "file": "Agda/LandauerBound.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "residualCoherenceCapacityNQubitEq",
+    "file": "Haskell/src/LandauerBound.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "landauer_bound.cost_eq_bit_energy_times_extracted",
+   "statement": "landauerCostDiagonal equals landauerBitEnergy T * (1 - residualCoherenceCapacity)",
+   "lean": {
+    "name": "UMST.DoubleSlit.landauerCost_eq_bitEnergy_times_extracted",
+    "file": "Lean/LandauerBound.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "landauerCost_eq_bitEnergy_times_extracted",
+    "file": "Coq/LandauerBound.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "landauerCost-eq-bitEnergy-times-extracted",
+    "file": "Agda/LandauerBound.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "landauerCostEqBitEnergyTimesExtracted",
+    "file": "Haskell/src/LandauerBound.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "landauer_bound.erasure_dissipation_nonneg",
+   "statement": "Second Law erasure process dissipates nonnegative heat for T >= 0",
+   "lean": {
+    "name": "UMST.DoubleSlit.erasure_dissipation_nonneg",
+    "file": "Lean/LandauerBound.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "erasure_dissipation_nonneg",
+    "file": "Coq/LandauerBound.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "erasure-dissipation-nonneg",
+    "file": "Agda/LandauerBound.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "erasureDissipationNonneg",
+    "file": "Haskell/src/LandauerBound.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
   }
  ]
 }
