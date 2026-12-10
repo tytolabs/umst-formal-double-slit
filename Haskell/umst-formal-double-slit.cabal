@@ -83,6 +83,8 @@ library
         DataProcessingInequality,
         EpistemicTraceDerivedEpsilonCertificate,
         EpistemicSensing,
+        EpistemicTelemetryBridge,
+        EpistemicTraceDrivenCalibrationWitness,
         LandauerExtension,
         MonoidalState,
         TelemetryParser
@@ -206,7 +208,9 @@ library liquid-twins
         CompressionCost,
         DataProcessingInequality,
         EpistemicTraceDerivedEpsilonCertificate,
-        EpistemicSensing
+        EpistemicSensing,
+        EpistemicTelemetryBridge,
+        EpistemicTraceDrivenCalibrationWitness
     hs-source-dirs:   src
     build-depends:
         base          >= 4.20 && < 5,

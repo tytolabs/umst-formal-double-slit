@@ -14,3 +14,5 @@ CompressionCost.v
 DataProcessingInequality.v
 EpistemicTraceDerivedEpsilonCertificate.v
 EpistemicSensing.v
+EpistemicTelemetryBridge.v
+EpistemicTraceDrivenCalibrationWitness.v

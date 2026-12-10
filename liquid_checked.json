@@ -1,6 +1,6 @@
 {
-  "checked_at_wall": "2026-12-10T04:38:46Z",
-  "count": 8,
+  "checked_at_wall": "2026-12-10T05:20:47Z",
+  "count": 10,
   "entries": [
     {
       "file": "Haskell/src/ComplementarityExact.hs",
@@ -39,10 +39,22 @@
       "sha256": "b6dc57ae5004a0376004cd05efd86bf51eb914a4bd5701d0ef34c0c3dfdae2e6"
     },
     {
+      "file": "Haskell/src/EpistemicTelemetryBridge.hs",
+      "module": "EpistemicTelemetryBridge",
+      "result": "SAFE",
+      "sha256": "1e20d214e23998312d769f16fbeee8799152da1e79241502cdaaf9a6024cf807"
+    },
+    {
       "file": "Haskell/src/EpistemicTraceDerivedEpsilonCertificate.hs",
       "module": "EpistemicTraceDerivedEpsilonCertificate",
       "result": "SAFE",
       "sha256": "06d5836c70cf291e1452f99cfa0dd13895ab654e129e25f9dadd28a4d05f1dd6"
+    },
+    {
+      "file": "Haskell/src/EpistemicTraceDrivenCalibrationWitness.hs",
+      "module": "EpistemicTraceDrivenCalibrationWitness",
+      "result": "SAFE",
+      "sha256": "520acbd1a44d8c4d0b570485510e60a0ce0b983d2e8fbca6d370db6bbab595be"
     },
     {
       "file": "Haskell/src/EvidenceCostExact.hs",

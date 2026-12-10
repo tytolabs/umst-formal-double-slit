@@ -1,5 +1,5 @@
 {
-  "count": 519,
+  "count": 503,
   "entries": [
     {
       "file": "Lean/Chem/GroundStates.lean",
@@ -532,76 +532,6 @@
       "name": "telemetryApprox_zero_policyUtility_eq"
     },
     {
-      "file": "Lean/EpistemicTelemetryBridge.lean",
-      "kind": "def_prop",
-      "name": "RuntimeTelemetryAggregateConsistent"
-    },
-    {
-      "file": "Lean/EpistemicTelemetryBridge.lean",
-      "kind": "def_prop",
-      "name": "RuntimeTelemetrySchemaConsistent"
-    },
-    {
-      "file": "Lean/EpistemicTelemetryBridge.lean",
-      "kind": "def_prop",
-      "name": "RuntimeTelemetrySchemaWellFormed"
-    },
-    {
-      "file": "Lean/EpistemicTelemetryBridge.lean",
-      "kind": "theorem",
-      "name": "ofRollout_aggregateConsistent"
-    },
-    {
-      "file": "Lean/EpistemicTelemetryBridge.lean",
-      "kind": "theorem",
-      "name": "ofRollout_schemaConsistent"
-    },
-    {
-      "file": "Lean/EpistemicTelemetryBridge.lean",
-      "kind": "theorem",
-      "name": "ofRollout_schemaWellFormed"
-    },
-    {
-      "file": "Lean/EpistemicTelemetryBridge.lean",
-      "kind": "theorem",
-      "name": "telemetryAggregateConsistent_policyUtility_eq"
-    },
-    {
-      "file": "Lean/EpistemicTelemetryBridge.lean",
-      "kind": "theorem",
-      "name": "telemetryAggregateConsistent_toNumericTraceConsistent"
-    },
-    {
-      "file": "Lean/EpistemicTelemetryBridge.lean",
-      "kind": "theorem",
-      "name": "telemetrySchemaConsistent_policyUtility_eq"
-    },
-    {
-      "file": "Lean/EpistemicTelemetryBridge.lean",
-      "kind": "theorem",
-      "name": "telemetrySchemaConsistent_toAggregateConsistent"
-    },
-    {
-      "file": "Lean/EpistemicTelemetryBridge.lean",
-      "kind": "theorem",
-      "name": "telemetrySchemaConsistent_toEmittedRolloutConsistent"
-    },
-    {
-      "file": "Lean/EpistemicTelemetryBridge.lean",
-      "kind": "theorem",
-      "name": "telemetrySchemaConsistent_toNumericTraceConsistent"
-    },
-    {
-      "file": "Lean/EpistemicTelemetryBridge.lean",
-      "kind": "theorem",
-      "name": "telemetrySchemaConsistent_toPerStepConsistent"
-    },
-    {
-      "file": "Lean/EpistemicTelemetryBridge.lean",
-      "kind": "theorem",
-      "name": "telemetrySchemaConsistent_wellFormed"
-    },
-    {
       "file": "Lean/EpistemicTelemetryQuantitativeUtility.lean",
       "kind": "theorem",
       "name": "numericApprox_utility_diff_le"
@@ -660,16 +590,6 @@
       "file": "Lean/EpistemicTelemetrySolverCalibration.lean",
       "kind": "theorem",
       "name": "solverCalibration_utility_diff_le"
-    },
-    {
-      "file": "Lean/EpistemicTraceDrivenCalibrationWitness.lean",
-      "kind": "theorem",
-      "name": "traceCalibrationWitnessAt_bound_nonneg"
-    },
-    {
-      "file": "Lean/EpistemicTraceDrivenCalibrationWitness.lean",
-      "kind": "theorem",
-      "name": "traceCalibrationWitnessAt_utility_diff_le"
     },
     {
       "file": "Lean/EpistemicTrajectoryMI.lean",

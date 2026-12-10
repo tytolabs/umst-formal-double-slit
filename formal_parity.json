@@ -3882,6 +3882,454 @@
     "crate": "umst-hal",
     "item": "knowing::galois::acquirable_info_at"
    }
+  },
+  {
+   "id": "epistemic_bridge.runtime_telemetry_aggregate_consistent",
+   "statement": "aggregate runtime telemetry (trajMI, effortCost) matches abstract cumulative MI and Landauer cost",
+   "lean": {
+    "name": "UMST.DoubleSlit.RuntimeTelemetryAggregateConsistent",
+    "file": "Lean/EpistemicTelemetryBridge.lean",
+    "twin_kind": "Spec"
+   },
+   "coq": {
+    "name": "RuntimeTelemetryAggregateConsistent",
+    "file": "Coq/EpistemicTelemetryBridge.v",
+    "twin_kind": "Spec"
+   },
+   "agda": {
+    "name": "RuntimeTelemetryAggregateConsistent",
+    "file": "Agda/EpistemicTelemetryBridge.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "runtimeTelemetryAggregateConsistent",
+    "file": "Haskell/src/EpistemicTelemetryBridge.hs",
+    "twin_kind": "Spec"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::FeedbackObservation"
+   }
+  },
+  {
+   "id": "epistemic_bridge.runtime_telemetry_schema_consistent",
+   "statement": "per-step runtime telemetry (trajMI, effortCost) matches abstract rollout step MI and Landauer cost over first n steps",
+   "lean": {
+    "name": "UMST.DoubleSlit.RuntimeTelemetrySchemaConsistent",
+    "file": "Lean/EpistemicTelemetryBridge.lean",
+    "twin_kind": "Spec"
+   },
+   "coq": {
+    "name": "RuntimeTelemetrySchemaConsistent",
+    "file": "Coq/EpistemicTelemetryBridge.v",
+    "twin_kind": "Spec"
+   },
+   "agda": {
+    "name": "RuntimeTelemetrySchemaConsistent",
+    "file": "Agda/EpistemicTelemetryBridge.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "runtimeTelemetrySchemaConsistentAt",
+    "file": "Haskell/src/EpistemicTelemetryBridge.hs",
+    "twin_kind": "Spec"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::FeedbackObservation"
+   }
+  },
+  {
+   "id": "epistemic_bridge.runtime_telemetry_schema_well_formed",
+   "statement": "per-step runtime telemetry satisfies [0, ln 2] MI and [0, landauerBitEnergy T] cost bounds over first n steps",
+   "lean": {
+    "name": "UMST.DoubleSlit.RuntimeTelemetrySchemaWellFormed",
+    "file": "Lean/EpistemicTelemetryBridge.lean",
+    "twin_kind": "Spec"
+   },
+   "coq": {
+    "name": "RuntimeTelemetrySchemaWellFormed",
+    "file": "Coq/EpistemicTelemetryBridge.v",
+    "twin_kind": "Spec"
+   },
+   "agda": {
+    "name": "RuntimeTelemetrySchemaWellFormed",
+    "file": "Agda/EpistemicTelemetryBridge.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "runtimeTelemetrySchemaWellFormedAt",
+    "file": "Haskell/src/EpistemicTelemetryBridge.hs",
+    "twin_kind": "Spec"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::FeedbackObservation"
+   }
+  },
+  {
+   "id": "epistemic_bridge.schema_consistent_to_per_step",
+   "statement": "runtime telemetry schema consistency implies per-step numeric consistency",
+   "lean": {
+    "name": "UMST.DoubleSlit.telemetrySchemaConsistent_toPerStepConsistent",
+    "file": "Lean/EpistemicTelemetryBridge.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "telemetrySchemaConsistent_toPerStepConsistent",
+    "file": "Coq/EpistemicTelemetryBridge.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "telemetrySchemaConsistent-toPerStepConsistent",
+    "file": "Agda/EpistemicTelemetryBridge.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "telemetrySchemaConsistentToPerStepConsistent",
+    "file": "Haskell/src/EpistemicTelemetryBridge.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_bridge.schema_consistent_to_aggregate",
+   "statement": "runtime telemetry schema consistency implies aggregate MI and cost consistency",
+   "lean": {
+    "name": "UMST.DoubleSlit.telemetrySchemaConsistent_toAggregateConsistent",
+    "file": "Lean/EpistemicTelemetryBridge.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "telemetrySchemaConsistent_toAggregateConsistent",
+    "file": "Coq/EpistemicTelemetryBridge.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "telemetrySchemaConsistent-toAggregateConsistent",
+    "file": "Agda/EpistemicTelemetryBridge.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "telemetrySchemaConsistentToAggregateConsistent",
+    "file": "Haskell/src/EpistemicTelemetryBridge.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_bridge.schema_consistent_to_numeric_trace",
+   "statement": "runtime telemetry schema consistency implies numeric trace record consistency",
+   "lean": {
+    "name": "UMST.DoubleSlit.telemetrySchemaConsistent_toNumericTraceConsistent",
+    "file": "Lean/EpistemicTelemetryBridge.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "telemetrySchemaConsistent_toNumericTraceConsistent",
+    "file": "Coq/EpistemicTelemetryBridge.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "telemetrySchemaConsistent-toNumericTraceConsistent",
+    "file": "Agda/EpistemicTelemetryBridge.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "telemetrySchemaConsistentToNumericTraceConsistent",
+    "file": "Haskell/src/EpistemicTelemetryBridge.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_bridge.schema_consistent_to_emitted_rollout",
+   "statement": "runtime telemetry schema consistency implies emitted trace rollout consistency",
+   "lean": {
+    "name": "UMST.DoubleSlit.telemetrySchemaConsistent_toEmittedRolloutConsistent",
+    "file": "Lean/EpistemicTelemetryBridge.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "telemetrySchemaConsistent_toEmittedRolloutConsistent",
+    "file": "Coq/EpistemicTelemetryBridge.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "telemetrySchemaConsistent-toEmittedRolloutConsistent",
+    "file": "Agda/EpistemicTelemetryBridge.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "telemetrySchemaConsistentToEmittedRolloutConsistent",
+    "file": "Haskell/src/EpistemicTelemetryBridge.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_bridge.aggregate_consistent_to_numeric_trace",
+   "statement": "runtime telemetry aggregate consistency implies numeric trace record consistency",
+   "lean": {
+    "name": "UMST.DoubleSlit.telemetryAggregateConsistent_toNumericTraceConsistent",
+    "file": "Lean/EpistemicTelemetryBridge.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "telemetryAggregateConsistent_toNumericTraceConsistent",
+    "file": "Coq/EpistemicTelemetryBridge.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "telemetryAggregateConsistent-toNumericTraceConsistent",
+    "file": "Agda/EpistemicTelemetryBridge.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "telemetryAggregateConsistentToNumericTraceConsistent",
+    "file": "Haskell/src/EpistemicTelemetryBridge.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_bridge.schema_consistent_policy_utility_eq",
+   "statement": "consistent per-step runtime telemetry preserves policyUtility exactly",
+   "lean": {
+    "name": "UMST.DoubleSlit.telemetrySchemaConsistent_policyUtility_eq",
+    "file": "Lean/EpistemicTelemetryBridge.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "telemetrySchemaConsistent_policyUtility_eq",
+    "file": "Coq/EpistemicTelemetryBridge.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "telemetrySchemaConsistent-policyUtility-eq",
+    "file": "Agda/EpistemicTelemetryBridge.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "telemetrySchemaConsistentPolicyUtilityEq",
+    "file": "Haskell/src/EpistemicTelemetryBridge.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_bridge.aggregate_consistent_policy_utility_eq",
+   "statement": "consistent aggregate runtime telemetry preserves policyUtility exactly",
+   "lean": {
+    "name": "UMST.DoubleSlit.telemetryAggregateConsistent_policyUtility_eq",
+    "file": "Lean/EpistemicTelemetryBridge.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "telemetryAggregateConsistent_policyUtility_eq",
+    "file": "Coq/EpistemicTelemetryBridge.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "telemetryAggregateConsistent-policyUtility-eq",
+    "file": "Agda/EpistemicTelemetryBridge.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "telemetryAggregateConsistentPolicyUtilityEq",
+    "file": "Haskell/src/EpistemicTelemetryBridge.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_bridge.of_rollout_schema_consistent",
+   "statement": "canonical ofRollout runtime telemetry schema is rollout-consistent",
+   "lean": {
+    "name": "UMST.DoubleSlit.ofRollout_schemaConsistent",
+    "file": "Lean/EpistemicTelemetryBridge.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "ofRollout_schemaConsistent",
+    "file": "Coq/EpistemicTelemetryBridge.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "ofRollout-schemaConsistent",
+    "file": "Agda/EpistemicTelemetryBridge.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "ofRolloutSchemaConsistent",
+    "file": "Haskell/src/EpistemicTelemetryBridge.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_bridge.of_rollout_aggregate_consistent",
+   "statement": "canonical ofRollout runtime telemetry aggregate is rollout-consistent",
+   "lean": {
+    "name": "UMST.DoubleSlit.RuntimeTelemetryAggregate.ofRollout_aggregateConsistent",
+    "file": "Lean/EpistemicTelemetryBridge.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "ofRollout_aggregateConsistent",
+    "file": "Coq/EpistemicTelemetryBridge.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "ofRollout-aggregateConsistent",
+    "file": "Agda/EpistemicTelemetryBridge.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "ofRolloutAggregateConsistent",
+    "file": "Haskell/src/EpistemicTelemetryBridge.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_bridge.schema_consistent_well_formed",
+   "statement": "rollout-consistent runtime telemetry schema is well-formed",
+   "lean": {
+    "name": "UMST.DoubleSlit.telemetrySchemaConsistent_wellFormed",
+    "file": "Lean/EpistemicTelemetryBridge.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "telemetrySchemaConsistent_wellFormed",
+    "file": "Coq/EpistemicTelemetryBridge.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "telemetrySchemaConsistent-wellFormed",
+    "file": "Agda/EpistemicTelemetryBridge.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "telemetrySchemaConsistentWellFormed",
+    "file": "Haskell/src/EpistemicTelemetryBridge.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_bridge.of_rollout_schema_well_formed",
+   "statement": "canonical ofRollout runtime telemetry schema is well-formed",
+   "lean": {
+    "name": "UMST.DoubleSlit.ofRollout_schemaWellFormed",
+    "file": "Lean/EpistemicTelemetryBridge.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "ofRollout_schemaWellFormed",
+    "file": "Coq/EpistemicTelemetryBridge.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "ofRollout-schemaWellFormed",
+    "file": "Agda/EpistemicTelemetryBridge.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "ofRolloutSchemaWellFormed",
+    "file": "Haskell/src/EpistemicTelemetryBridge.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_cal_witness.utility_diff_le",
+   "statement": "trace calibration witness yields the calibrated policy utility deviation bound",
+   "lean": {
+    "name": "UMST.DoubleSlit.traceCalibrationWitnessAt_utility_diff_le",
+    "file": "Lean/EpistemicTraceDrivenCalibrationWitness.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "traceCalibrationWitnessAt_utility_diff_le",
+    "file": "Coq/EpistemicTraceDrivenCalibrationWitness.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "traceCalibrationWitnessAt-utility-diff-le",
+    "file": "Agda/EpistemicTraceDrivenCalibrationWitness.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "traceCalibrationWitnessAtUtilityDiffLe",
+    "file": "Haskell/src/EpistemicTraceDrivenCalibrationWitness.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_cal_witness.bound_nonneg",
+   "statement": "trace calibration witness utilityApproxBound is nonnegative",
+   "lean": {
+    "name": "UMST.DoubleSlit.traceCalibrationWitnessAt_bound_nonneg",
+    "file": "Lean/EpistemicTraceDrivenCalibrationWitness.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "traceCalibrationWitnessAt_bound_nonneg",
+    "file": "Coq/EpistemicTraceDrivenCalibrationWitness.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "traceCalibrationWitnessAt-bound-nonneg",
+    "file": "Agda/EpistemicTraceDrivenCalibrationWitness.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "traceCalibrationWitnessAtBoundNonneg",
+    "file": "Haskell/src/EpistemicTraceDrivenCalibrationWitness.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
   }
  ]
 }
