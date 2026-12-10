@@ -86,6 +86,8 @@ library
         EpistemicTelemetryBridge,
         EpistemicTraceDrivenCalibrationWitness,
         EpistemicRuntimeContract,
+        EpistemicMI,
+        KnowingFibreLawExact,
         LandauerExtension,
         MonoidalState,
         TelemetryParser
@@ -212,7 +214,9 @@ library liquid-twins
         EpistemicSensing,
         EpistemicTelemetryBridge,
         EpistemicTraceDrivenCalibrationWitness,
-        EpistemicRuntimeContract
+        EpistemicRuntimeContract,
+        EpistemicMI,
+        KnowingFibreLawExact
     hs-source-dirs:   src
     build-depends:
         base          >= 4.20 && < 5,

@@ -1,5 +1,5 @@
 {
-  "count": 491,
+  "count": 463,
   "entries": [
     {
       "file": "Lean/Chem/GroundStates.lean",
@@ -205,71 +205,6 @@
       "file": "Lean/EpistemicDynamics.lean",
       "kind": "theorem",
       "name": "rollout_zero"
-    },
-    {
-      "file": "Lean/EpistemicMI.lean",
-      "kind": "theorem",
-      "name": "epistemicLandauerCost_le_landauerBitEnergy"
-    },
-    {
-      "file": "Lean/EpistemicMI.lean",
-      "kind": "theorem",
-      "name": "epistemicLandauerCost_nonneg"
-    },
-    {
-      "file": "Lean/EpistemicMI.lean",
-      "kind": "theorem",
-      "name": "epistemicLandauerCost_null"
-    },
-    {
-      "file": "Lean/EpistemicMI.lean",
-      "kind": "theorem",
-      "name": "epistemicLandauerCost_whichPath"
-    },
-    {
-      "file": "Lean/EpistemicMI.lean",
-      "kind": "theorem",
-      "name": "epistemicMIBits_le_one"
-    },
-    {
-      "file": "Lean/EpistemicMI.lean",
-      "kind": "theorem",
-      "name": "epistemicMIBits_nonneg"
-    },
-    {
-      "file": "Lean/EpistemicMI.lean",
-      "kind": "theorem",
-      "name": "epistemicMIBits_null"
-    },
-    {
-      "file": "Lean/EpistemicMI.lean",
-      "kind": "theorem",
-      "name": "epistemicMIBits_whichPath"
-    },
-    {
-      "file": "Lean/EpistemicMI.lean",
-      "kind": "theorem",
-      "name": "epistemicMI_le_log_two"
-    },
-    {
-      "file": "Lean/EpistemicMI.lean",
-      "kind": "theorem",
-      "name": "epistemicMI_nonneg"
-    },
-    {
-      "file": "Lean/EpistemicMI.lean",
-      "kind": "theorem",
-      "name": "epistemicMI_null"
-    },
-    {
-      "file": "Lean/EpistemicMI.lean",
-      "kind": "theorem",
-      "name": "epistemicMI_whichPath"
-    },
-    {
-      "file": "Lean/EpistemicMI.lean",
-      "kind": "theorem",
-      "name": "epistemicMI_whichPath_apply"
     },
     {
       "file": "Lean/EpistemicNumericsContract.lean",
@@ -1355,81 +1290,6 @@
       "file": "Lean/KnowingFibreInstance.lean",
       "kind": "theorem",
       "name": "shannonEntropy_pathBornDist"
-    },
-    {
-      "file": "Lean/KnowingFibreLaw.lean",
-      "kind": "theorem",
-      "name": "erase_pathRecord_cost_ge_bits"
-    },
-    {
-      "file": "Lean/KnowingFibreLaw.lean",
-      "kind": "theorem",
-      "name": "erase_pathRecord_cost_ge_complementarity"
-    },
-    {
-      "file": "Lean/KnowingFibreLaw.lean",
-      "kind": "theorem",
-      "name": "erase_pathRecord_cost_ge_visibility_sq"
-    },
-    {
-      "file": "Lean/KnowingFibreLaw.lean",
-      "kind": "theorem",
-      "name": "erase_pathRecord_work"
-    },
-    {
-      "file": "Lean/KnowingFibreLaw.lean",
-      "kind": "theorem",
-      "name": "landauerBitEnergy_eq_kB"
-    },
-    {
-      "file": "Lean/KnowingFibreLaw.lean",
-      "kind": "theorem",
-      "name": "measureFeedback_extWork_le_landauerBitEnergy"
-    },
-    {
-      "file": "Lean/KnowingFibreLaw.lean",
-      "kind": "theorem",
-      "name": "measure_then_erase_no_net_work"
-    },
-    {
-      "file": "Lean/KnowingFibreLaw.lean",
-      "kind": "theorem",
-      "name": "negMulLog_ge_mul_one_sub"
-    },
-    {
-      "file": "Lean/KnowingFibreLaw.lean",
-      "kind": "theorem",
-      "name": "one_sub_distinguishability_sq_le_two_mul_entropy"
-    },
-    {
-      "file": "Lean/KnowingFibreLaw.lean",
-      "kind": "theorem",
-      "name": "pathRecordJoint_jointEntropy"
-    },
-    {
-      "file": "Lean/KnowingFibreLaw.lean",
-      "kind": "theorem",
-      "name": "pathRecordJoint_marginalX"
-    },
-    {
-      "file": "Lean/KnowingFibreLaw.lean",
-      "kind": "theorem",
-      "name": "pathRecordJoint_marginalY"
-    },
-    {
-      "file": "Lean/KnowingFibreLaw.lean",
-      "kind": "theorem",
-      "name": "pathRecordJoint_mutualInformation"
-    },
-    {
-      "file": "Lean/KnowingFibreLaw.lean",
-      "kind": "theorem",
-      "name": "readoutCost_le_landauerBitEnergy_of_secondLaw"
-    },
-    {
-      "file": "Lean/KnowingFibreLaw.lean",
-      "kind": "theorem",
-      "name": "whichPath_measureFeedback_secondLaw"
     },
     {
       "file": "Lean/KroneckerEigen.lean",

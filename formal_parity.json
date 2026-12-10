@@ -1093,12 +1093,16 @@
    },
    "haskell": {
     "name": "pathRecordJoint",
-    "file": "Haskell/test/KnowingFibreLawProps.hs",
+    "file": "Haskell/src/KnowingFibreLawExact.hs",
     "twin_kind": "Spec"
    },
    "second_law": {
     "class": "infrastructure",
     "reason": "the joint law (path, record) that the which-path measure-feedback instance takes as its prior; a distribution, no thermodynamic quantity"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
    }
   },
   {
@@ -1120,13 +1124,17 @@
     "twin_kind": "Proved"
    },
    "haskell": {
-    "name": "\"pathRecordJoint_marginalX\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs",
-    "twin_kind": "Property"
+    "name": "pathRecordJointMarginalX",
+    "file": "Haskell/src/KnowingFibreLawExact.hs",
+    "twin_kind": "LiquidChecked"
    },
    "second_law": {
     "class": "infrastructure",
     "reason": "a marginal of a fixed joint law, used by the measure-feedback instance of the which-path record"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
    }
   },
   {
@@ -1148,13 +1156,17 @@
     "twin_kind": "Proved"
    },
    "haskell": {
-    "name": "\"pathRecordJoint_marginalY\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs",
-    "twin_kind": "Property"
+    "name": "pathRecordJointMarginalY",
+    "file": "Haskell/src/KnowingFibreLawExact.hs",
+    "twin_kind": "LiquidChecked"
    },
    "second_law": {
     "class": "infrastructure",
     "reason": "a marginal of a fixed joint law, used by the measure-feedback instance of the which-path record"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
    }
   },
   {
@@ -1176,13 +1188,17 @@
     "twin_kind": "Proved"
    },
    "haskell": {
-    "name": "\"pathRecordJoint_jointEntropy\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs",
-    "twin_kind": "Property"
+    "name": "pathRecordJointJointEntropy",
+    "file": "Haskell/src/KnowingFibreLawExact.hs",
+    "twin_kind": "LiquidChecked"
    },
    "second_law": {
     "class": "infrastructure",
     "reason": "entropy of a fixed joint law, used by the measure-feedback instance of the which-path record"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
    }
   },
   {
@@ -1204,13 +1220,17 @@
     "twin_kind": "Proved"
    },
    "haskell": {
-    "name": "\"pathRecordJoint_mutualInformation\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs",
-    "twin_kind": "Property"
+    "name": "pathRecordJointMutualInformation",
+    "file": "Haskell/src/KnowingFibreLawExact.hs",
+    "twin_kind": "LiquidChecked"
    },
    "second_law": {
     "class": "infrastructure",
     "reason": "information of a fixed joint law, used by every measure-feedback statement on the record"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
    }
   },
   {
@@ -1232,13 +1252,17 @@
     "twin_kind": "Proved"
    },
    "haskell": {
-    "name": "\"whichPath_measureFeedback_secondLaw\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs",
-    "twin_kind": "Property"
+    "name": "whichPathMeasureFeedbackSecondLaw",
+    "file": "Haskell/src/KnowingFibreLawExact.hs",
+    "twin_kind": "LiquidChecked"
    },
    "second_law": {
     "class": "composed",
     "case": "measureFeedback"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
    }
   },
   {
@@ -1260,13 +1284,17 @@
     "twin_kind": "Proved"
    },
    "haskell": {
-    "name": "\"landauerBitEnergy_eq_kB\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs",
-    "twin_kind": "Property"
+    "name": "landauerBitEnergyEqKB",
+    "file": "Haskell/src/KnowingFibreLawExact.hs",
+    "twin_kind": "LiquidChecked"
    },
    "second_law": {
     "class": "infrastructure",
     "reason": "a units identity between the bit energy of LandauerEinsteinBridge and the k_B of the second law, used by the measure-feedback and erase bounds"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
    }
   },
   {
@@ -1288,13 +1316,17 @@
     "twin_kind": "Proved"
    },
    "haskell": {
-    "name": "\"measureFeedback_extWork_le_landauerBitEnergy\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs",
-    "twin_kind": "Property"
+    "name": "measureFeedbackExtWorkLeLandauerBitEnergy",
+    "file": "Haskell/src/KnowingFibreLawExact.hs",
+    "twin_kind": "LiquidChecked"
    },
    "second_law": {
     "class": "composed",
     "case": "measureFeedback"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
    }
   },
   {
@@ -1316,13 +1348,17 @@
     "twin_kind": "Proved"
    },
    "haskell": {
-    "name": "\"readoutCost_le_landauerBitEnergy_of_secondLaw\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs",
-    "twin_kind": "Property"
+    "name": "readoutCostLeLandauerBitEnergyOfSecondLaw",
+    "file": "Haskell/src/KnowingFibreLawExact.hs",
+    "twin_kind": "LiquidChecked"
    },
    "second_law": {
     "class": "composed",
     "case": "measureFeedback"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
    }
   },
   {
@@ -1344,13 +1380,17 @@
     "twin_kind": "Proved"
    },
    "haskell": {
-    "name": "\"erase_pathRecord_work\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs",
-    "twin_kind": "Property"
+    "name": "erasePathRecordWork",
+    "file": "Haskell/src/KnowingFibreLawExact.hs",
+    "twin_kind": "LiquidChecked"
    },
    "second_law": {
     "class": "composed",
     "case": "erase"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
    }
   },
   {
@@ -1372,13 +1412,17 @@
     "twin_kind": "Proved"
    },
    "haskell": {
-    "name": "\"erase_pathRecord_cost_ge_bits\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs",
-    "twin_kind": "Property"
+    "name": "erasePathRecordCostGeBits",
+    "file": "Haskell/src/KnowingFibreLawExact.hs",
+    "twin_kind": "LiquidChecked"
    },
    "second_law": {
     "class": "composed",
     "case": "erase"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
    }
   },
   {
@@ -1400,13 +1444,17 @@
     "twin_kind": "Proved"
    },
    "haskell": {
-    "name": "\"negMulLog_ge_mul_one_sub\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs",
-    "twin_kind": "Property"
+    "name": "negMulLogGeMulOneSub",
+    "file": "Haskell/src/KnowingFibreLawExact.hs",
+    "twin_kind": "LiquidChecked"
    },
    "second_law": {
     "class": "infrastructure",
     "reason": "an inequality of the logarithm, used by the complementarity bounds on the erasure cost"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
    }
   },
   {
@@ -1428,13 +1476,17 @@
     "twin_kind": "Proved"
    },
    "haskell": {
-    "name": "\"one_sub_distinguishability_sq_le_two_mul_entropy\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs",
-    "twin_kind": "Property"
+    "name": "oneSubDistinguishabilitySqLeTwoMulEntropy",
+    "file": "Haskell/src/KnowingFibreLawExact.hs",
+    "twin_kind": "LiquidChecked"
    },
    "second_law": {
     "class": "infrastructure",
     "reason": "an entropy inequality of the path distribution, used by the erase-case complementarity bounds"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
    }
   },
   {
@@ -1456,13 +1508,17 @@
     "twin_kind": "Proved"
    },
    "haskell": {
-    "name": "\"erase_pathRecord_cost_ge_complementarity\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs",
-    "twin_kind": "Property"
+    "name": "erasePathRecordCostGeComplementarity",
+    "file": "Haskell/src/KnowingFibreLawExact.hs",
+    "twin_kind": "LiquidChecked"
    },
    "second_law": {
     "class": "composed",
     "case": "erase"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
    }
   },
   {
@@ -1484,13 +1540,17 @@
     "twin_kind": "Proved"
    },
    "haskell": {
-    "name": "\"erase_pathRecord_cost_ge_visibility_sq\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs",
-    "twin_kind": "Property"
+    "name": "erasePathRecordCostGeVisibilitySq",
+    "file": "Haskell/src/KnowingFibreLawExact.hs",
+    "twin_kind": "LiquidChecked"
    },
    "second_law": {
     "class": "composed",
     "case": "erase"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
    }
   },
   {
@@ -1512,13 +1572,17 @@
     "twin_kind": "Proved"
    },
    "haskell": {
-    "name": "\"measure_then_erase_no_net_work\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs",
-    "twin_kind": "Property"
+    "name": "measureThenEraseNoNetWork",
+    "file": "Haskell/src/KnowingFibreLawExact.hs",
+    "twin_kind": "LiquidChecked"
    },
    "second_law": {
     "class": "composed",
     "case": "measureFeedback and erase (a mixed chain at one bath)"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
    }
   },
   {
@@ -1540,13 +1604,17 @@
     "twin_kind": "Proved"
    },
    "haskell": {
-    "name": "\"resetProcess_of_secondLaw\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs",
-    "twin_kind": "Property"
+    "name": "resetProcessOfSecondLaw",
+    "file": "Haskell/src/KnowingFibreLawExact.hs",
+    "twin_kind": "LiquidChecked"
    },
    "second_law": {
     "class": "composed",
     "case": "erase"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
    }
   },
   {
@@ -4665,6 +4733,370 @@
    "consumer": {
     "crate": "umst-hal",
     "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_mi.null",
+   "statement": "null probe extracts zero epistemic MI",
+   "lean": {
+    "name": "UMST.DoubleSlit.epistemicMI_null",
+    "file": "Lean/EpistemicMI.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "epistemicMI_null",
+    "file": "Coq/EpistemicMI.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "epistemicMI-null",
+    "file": "Agda/EpistemicMI.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "epistemicMINull",
+    "file": "Haskell/src/EpistemicMI.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_mi.which_path",
+   "statement": "whichPath probe epistemic MI equals whichPathMI",
+   "lean": {
+    "name": "UMST.DoubleSlit.epistemicMI_whichPath",
+    "file": "Lean/EpistemicMI.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "epistemicMI_whichPath",
+    "file": "Coq/EpistemicMI.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "epistemicMI-whichPath",
+    "file": "Agda/EpistemicMI.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "epistemicMIWhichPath",
+    "file": "Haskell/src/EpistemicMI.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_mi.nonneg",
+   "statement": "probe-indexed EpistemicMI is nonnegative",
+   "lean": {
+    "name": "UMST.DoubleSlit.epistemicMI_nonneg",
+    "file": "Lean/EpistemicMI.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "epistemicMI_nonneg",
+    "file": "Coq/EpistemicMI.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "epistemicMI-nonneg",
+    "file": "Agda/EpistemicMI.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "epistemicMINonneg",
+    "file": "Haskell/src/EpistemicMI.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_mi.le_log_two",
+   "statement": "probe-indexed EpistemicMI is at most ln 2",
+   "lean": {
+    "name": "UMST.DoubleSlit.epistemicMI_le_log_two",
+    "file": "Lean/EpistemicMI.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "epistemicMI_le_log_two",
+    "file": "Coq/EpistemicMI.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "epistemicMI-le-log-two",
+    "file": "Agda/EpistemicMI.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "epistemicMILeLogTwo",
+    "file": "Haskell/src/EpistemicMI.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_mi.bits_nonneg",
+   "statement": "bit-equivalent epistemicMIBits is nonnegative",
+   "lean": {
+    "name": "UMST.DoubleSlit.epistemicMIBits_nonneg",
+    "file": "Lean/EpistemicMI.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "epistemicMIBits_nonneg",
+    "file": "Coq/EpistemicMI.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "epistemicMIBits-nonneg",
+    "file": "Agda/EpistemicMI.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "epistemicMIBitsNonneg",
+    "file": "Haskell/src/EpistemicMI.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_mi.bits_le_one",
+   "statement": "bit-equivalent epistemicMIBits is at most 1 bit",
+   "lean": {
+    "name": "UMST.DoubleSlit.epistemicMIBits_le_one",
+    "file": "Lean/EpistemicMI.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "epistemicMIBits_le_one",
+    "file": "Coq/EpistemicMI.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "epistemicMIBits-le-one",
+    "file": "Agda/EpistemicMI.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "epistemicMIBitsLeOne",
+    "file": "Haskell/src/EpistemicMI.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_mi.bits_null",
+   "statement": "null probe epistemicMIBits is zero",
+   "lean": {
+    "name": "UMST.DoubleSlit.epistemicMIBits_null",
+    "file": "Lean/EpistemicMI.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "epistemicMIBits_null",
+    "file": "Coq/EpistemicMI.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "epistemicMIBits-null",
+    "file": "Agda/EpistemicMI.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "epistemicMIBitsNull",
+    "file": "Haskell/src/EpistemicMI.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_mi.bits_which_path",
+   "statement": "whichPath probe epistemicMIBits equals pathEntropyBits",
+   "lean": {
+    "name": "UMST.DoubleSlit.epistemicMIBits_whichPath",
+    "file": "Lean/EpistemicMI.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "epistemicMIBits_whichPath",
+    "file": "Coq/EpistemicMI.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "epistemicMIBits-whichPath",
+    "file": "Agda/EpistemicMI.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "epistemicMIBitsWhichPath",
+    "file": "Haskell/src/EpistemicMI.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_mi.which_path_apply",
+   "statement": "EpistemicMI of whichPath probe is invariant under applying whichPathProbe",
+   "lean": {
+    "name": "UMST.DoubleSlit.epistemicMI_whichPath_apply",
+    "file": "Lean/EpistemicMI.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "epistemicMI_whichPath_apply",
+    "file": "Coq/EpistemicMI.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "epistemicMI-whichPath-apply",
+    "file": "Agda/EpistemicMI.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "epistemicMIWhichPathApply",
+    "file": "Haskell/src/EpistemicMI.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_mi.landauer_cost_nonneg",
+   "statement": "epistemicLandauerCost is nonnegative for T >= 0",
+   "lean": {
+    "name": "UMST.DoubleSlit.epistemicLandauerCost_nonneg",
+    "file": "Lean/EpistemicMI.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "epistemicLandauerCost_nonneg",
+    "file": "Coq/EpistemicMI.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "epistemicLandauerCost-nonneg",
+    "file": "Agda/EpistemicMI.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "epistemicLandauerCostNonneg",
+    "file": "Haskell/src/EpistemicMI.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "epistemic_mi.landauer_cost_le_bit_energy",
+   "statement": "epistemicLandauerCost never exceeds landauerBitEnergy T for T >= 0",
+   "lean": {
+    "name": "UMST.DoubleSlit.epistemicLandauerCost_le_landauerBitEnergy",
+    "file": "Lean/EpistemicMI.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "epistemicLandauerCost_le_landauerBitEnergy",
+    "file": "Coq/EpistemicMI.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "epistemicLandauerCost-le-landauerBitEnergy",
+    "file": "Agda/EpistemicMI.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "epistemicLandauerCostLeLandauerBitEnergy",
+    "file": "Haskell/src/EpistemicMI.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "epistemic_mi.landauer_cost_null",
+   "statement": "epistemicLandauerCost of null probe is zero",
+   "lean": {
+    "name": "UMST.DoubleSlit.epistemicLandauerCost_null",
+    "file": "Lean/EpistemicMI.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "epistemicLandauerCost_null",
+    "file": "Coq/EpistemicMI.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "epistemicLandauerCost-null",
+    "file": "Agda/EpistemicMI.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "epistemicLandauerCostNull",
+    "file": "Haskell/src/EpistemicMI.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "epistemic_mi.landauer_cost_which_path",
+   "statement": "epistemicLandauerCost of whichPath probe equals landauerCostDiagonal",
+   "lean": {
+    "name": "UMST.DoubleSlit.epistemicLandauerCost_whichPath",
+    "file": "Lean/EpistemicMI.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "epistemicLandauerCost_whichPath",
+    "file": "Coq/EpistemicMI.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "epistemicLandauerCost-whichPath",
+    "file": "Agda/EpistemicMI.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "epistemicLandauerCostWhichPath",
+    "file": "Haskell/src/EpistemicMI.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
    }
   }
  ]

@@ -2,7 +2,7 @@
  "schema": "umst_twin_debt_v1",
  "rule": "The formal_parity.json rows whose Coq, Agda or Haskell twin does not carry the Lean statement (an axiom-backed proof, a QuickCheck property, or a definition standing for a proof), by the twin_kind each entry carries. The list may only shrink: formal-parity coverage refuses an entry the base list does not hold (TwinDebtGrew).",
  "generated_from": "079e2637193049a37740e5b7760093633dd6e9ec",
- "count": 48,
+ "count": 32,
  "entries": [
   {
    "id": "ground_states.capacity_eq_length"
@@ -87,54 +87,6 @@
   },
   {
    "id": "knowing.instance.shannonEntropy_pathBornDist"
-  },
-  {
-   "id": "knowing.law.erase_pathRecord_cost_ge_bits"
-  },
-  {
-   "id": "knowing.law.erase_pathRecord_cost_ge_complementarity"
-  },
-  {
-   "id": "knowing.law.erase_pathRecord_cost_ge_visibility_sq"
-  },
-  {
-   "id": "knowing.law.erase_pathRecord_work"
-  },
-  {
-   "id": "knowing.law.landauerBitEnergy_eq_kB"
-  },
-  {
-   "id": "knowing.law.measureFeedback_extWork_le_landauerBitEnergy"
-  },
-  {
-   "id": "knowing.law.measure_then_erase_no_net_work"
-  },
-  {
-   "id": "knowing.law.negMulLog_ge_mul_one_sub"
-  },
-  {
-   "id": "knowing.law.one_sub_distinguishability_sq_le_two_mul_entropy"
-  },
-  {
-   "id": "knowing.law.pathRecordJoint_jointEntropy"
-  },
-  {
-   "id": "knowing.law.pathRecordJoint_marginalX"
-  },
-  {
-   "id": "knowing.law.pathRecordJoint_marginalY"
-  },
-  {
-   "id": "knowing.law.pathRecordJoint_mutualInformation"
-  },
-  {
-   "id": "knowing.law.readoutCost_le_landauerBitEnergy_of_secondLaw"
-  },
-  {
-   "id": "knowing.law.resetProcess_of_secondLaw"
-  },
-  {
-   "id": "knowing.law.whichPath_measureFeedback_secondLaw"
   },
   {
    "id": "knowing.measurementCost_le_landauerBitEnergy"
