@@ -1,6 +1,6 @@
 {
-  "checked_at_wall": "2026-12-10T06:00:13Z",
-  "count": 13,
+  "checked_at_wall": "2026-12-10T08:33:16Z",
+  "count": 15,
   "entries": [
     {
       "file": "Haskell/src/ComplementarityExact.hs",
@@ -75,10 +75,22 @@
       "sha256": "1c5ccf6a12a93993be843045a7fe724c46138c7df245013c7c39224bcd52c7e5"
     },
     {
+      "file": "Haskell/src/InformationCostIdentity.hs",
+      "module": "InformationCostIdentity",
+      "result": "SAFE",
+      "sha256": "1e4706111f8bbbc15949d88499fa83ace95a1084c13c30723a0cde4e43ee7c76"
+    },
+    {
       "file": "Haskell/src/KnowingFibreLawExact.hs",
       "module": "KnowingFibreLawExact",
       "result": "SAFE",
       "sha256": "dfd3cf3c171723efc94a11a0f915fab33f70f1e2f19a5d2f3a308f8b2e63c5c7"
+    },
+    {
+      "file": "Haskell/src/MeasurementCostExact.hs",
+      "module": "MeasurementCostExact",
+      "result": "SAFE",
+      "sha256": "a6f6df6e174de94502c34680580ba7fea31a94cb591b7bed5fbfea3dbb125f62"
     }
   ],
   "rule": "Each entry is a Haskell file of the cabal library liquid-twins that LiquidHaskell checked SAFE, with the SHA-256 of the text it checked. formal-parity coverage counts a Haskell twin with a refinement signature as LiquidChecked only when its file's present text has the digest recorded here; formal-parity liquid-check --write is the one writer, and the preflight's liquid step reruns the check and refuses a ledger that differs (LiquidLedgerStale).",

@@ -2,7 +2,7 @@
  "schema": "umst_twin_debt_v1",
  "rule": "The formal_parity.json rows whose Coq, Agda or Haskell twin does not carry the Lean statement (an axiom-backed proof, a QuickCheck property, or a definition standing for a proof), by the twin_kind each entry carries. The list may only shrink: formal-parity coverage refuses an entry the base list does not hold (TwinDebtGrew).",
  "generated_from": "079e2637193049a37740e5b7760093633dd6e9ec",
- "count": 32,
+ "count": 30,
  "entries": [
   {
    "id": "ground_states.capacity_eq_length"
@@ -56,9 +56,6 @@
    "id": "knowing.englert"
   },
   {
-   "id": "knowing.historyCost_whichPath_repeat"
-  },
-  {
    "id": "knowing.instance.MeasureFeedbackHypothesis"
   },
   {
@@ -87,9 +84,6 @@
   },
   {
    "id": "knowing.instance.shannonEntropy_pathBornDist"
-  },
-  {
-   "id": "knowing.measurementCost_le_landauerBitEnergy"
   },
   {
    "id": "learning.evidenceBitsPerJoule_le"

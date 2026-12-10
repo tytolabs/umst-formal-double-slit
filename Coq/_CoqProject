@@ -18,3 +18,5 @@ EpistemicTelemetryBridge.v
 EpistemicTraceDrivenCalibrationWitness.v
 EpistemicRuntimeContract.v
 EpistemicMI.v
+InformationCostIdentity.v
+MeasurementCost.v

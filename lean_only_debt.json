@@ -1,5 +1,5 @@
 {
-  "count": 463,
+  "count": 445,
   "entries": [
     {
       "file": "Lean/Chem/GroundStates.lean",
@@ -1172,46 +1172,6 @@
       "name": "vonNeumannDiagonal_whichPath_apply"
     },
     {
-      "file": "Lean/InformationCostIdentity.lean",
-      "kind": "theorem",
-      "name": "epistemic_landauer_as_bit_times_scale"
-    },
-    {
-      "file": "Lean/InformationCostIdentity.lean",
-      "kind": "theorem",
-      "name": "epistemic_landauer_monotone_in_probe_bits"
-    },
-    {
-      "file": "Lean/InformationCostIdentity.lean",
-      "kind": "theorem",
-      "name": "infoEnergyLowerBound_monotone_bits"
-    },
-    {
-      "file": "Lean/InformationCostIdentity.lean",
-      "kind": "theorem",
-      "name": "landauer_ratio_le_one_minus_residual"
-    },
-    {
-      "file": "Lean/InformationCostIdentity.lean",
-      "kind": "theorem",
-      "name": "one_minus_ratio_le_residualCoherence"
-    },
-    {
-      "file": "Lean/InformationCostIdentity.lean",
-      "kind": "theorem",
-      "name": "residualCoherence_antitone_pathEntropyBits"
-    },
-    {
-      "file": "Lean/InformationCostIdentity.lean",
-      "kind": "theorem",
-      "name": "residualCoherence_eq_one_minus_epistemic_bits"
-    },
-    {
-      "file": "Lean/InformationCostIdentity.lean",
-      "kind": "theorem",
-      "name": "residual_antitone_in_path_bits"
-    },
-    {
       "file": "Lean/KleinInequality.lean",
       "kind": "theorem",
       "name": "diag_unitary_conj_re_eq"
@@ -1580,56 +1540,6 @@
       "file": "Lean/MeasurementChannel.lean",
       "kind": "theorem",
       "name": "whichPath_map_eq_diagonal"
-    },
-    {
-      "file": "Lean/MeasurementCost.lean",
-      "kind": "theorem",
-      "name": "historyCost_le"
-    },
-    {
-      "file": "Lean/MeasurementCost.lean",
-      "kind": "theorem",
-      "name": "historyCost_nonneg"
-    },
-    {
-      "file": "Lean/MeasurementCost.lean",
-      "kind": "theorem",
-      "name": "historyCost_null"
-    },
-    {
-      "file": "Lean/MeasurementCost.lean",
-      "kind": "theorem",
-      "name": "historyCost_whichPath_repeat"
-    },
-    {
-      "file": "Lean/MeasurementCost.lean",
-      "kind": "theorem",
-      "name": "measurementCost_le_landauerBitEnergy"
-    },
-    {
-      "file": "Lean/MeasurementCost.lean",
-      "kind": "theorem",
-      "name": "measurementCost_nonneg"
-    },
-    {
-      "file": "Lean/MeasurementCost.lean",
-      "kind": "theorem",
-      "name": "measurementCost_null"
-    },
-    {
-      "file": "Lean/MeasurementCost.lean",
-      "kind": "theorem",
-      "name": "measurementCost_whichPath"
-    },
-    {
-      "file": "Lean/MeasurementCost.lean",
-      "kind": "theorem",
-      "name": "measurementCost_whichPathRollout"
-    },
-    {
-      "file": "Lean/MeasurementCost.lean",
-      "kind": "theorem",
-      "name": "measurementCost_whichPath_channel_invariant"
     },
     {
       "file": "Lean/PMICEntropyInterior.lean",

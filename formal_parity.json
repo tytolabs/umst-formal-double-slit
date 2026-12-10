@@ -1692,13 +1692,17 @@
     "twin_kind": "Proved"
    },
    "haskell": {
-    "name": "\"measurementCost_le_landauerBitEnergy\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs",
-    "twin_kind": "Property"
+    "name": "measurementCostLeLandauerBitEnergy",
+    "file": "Haskell/src/MeasurementCostExact.hs",
+    "twin_kind": "LiquidChecked"
    },
    "second_law": {
     "class": "disconnected",
     "reason": "the cost bound proved from the definition of the cost (k_B T times an information of at most ln 2) without a SecondLaw case; its composed form is knowing.law.readoutCost_le_landauerBitEnergy_of_secondLaw, the same bound for a readout admissible under the measure-feedback case"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
    }
   },
   {
@@ -1720,9 +1724,9 @@
     "twin_kind": "Proved"
    },
    "haskell": {
-    "name": "\"historyCost_whichPath_repeat\"",
-    "file": "Haskell/test/KnowingFibreLawProps.hs",
-    "twin_kind": "Property"
+    "name": "historyCostWhichPathRepeat",
+    "file": "Haskell/src/MeasurementCostExact.hs",
+    "twin_kind": "LiquidChecked"
    },
    "second_law": {
     "class": "disconnected",
@@ -5092,6 +5096,454 @@
    "haskell": {
     "name": "epistemicLandauerCostWhichPath",
     "file": "Haskell/src/EpistemicMI.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "info_cost.residual_eq_one_minus_epistemic_bits",
+   "statement": "residual coherence from epistemic MI bits equals residualCoherenceCapacity",
+   "lean": {
+    "name": "UMST.AgentDynamics.residualCoherence_eq_one_minus_epistemic_bits",
+    "file": "Lean/InformationCostIdentity.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "residualCoherence_eq_one_minus_epistemic_bits",
+    "file": "Coq/InformationCostIdentity.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "residualCoherence-eq-one-minus-epistemic-bits",
+    "file": "Agda/InformationCostIdentity.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "residualCoherenceEqOneMinusEpistemicBits",
+    "file": "Haskell/src/InformationCostIdentity.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "info_cost.epistemic_landauer_as_bit_times_scale",
+   "statement": "epistemicLandauerCost equals landauerBitEnergy T times epistemicMIBits",
+   "lean": {
+    "name": "UMST.AgentDynamics.epistemic_landauer_as_bit_times_scale",
+    "file": "Lean/InformationCostIdentity.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "epistemic_landauer_as_bit_times_scale",
+    "file": "Coq/InformationCostIdentity.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "epistemic-landauer-as-bit-times-scale",
+    "file": "Agda/InformationCostIdentity.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "epistemicLandauerAsBitTimesScale",
+    "file": "Haskell/src/InformationCostIdentity.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "info_cost.info_energy_lower_bound_monotone_bits",
+   "statement": "infoEnergyLowerBound is monotone in extracted bits for T >= 0",
+   "lean": {
+    "name": "UMST.AgentDynamics.infoEnergyLowerBound_monotone_bits",
+    "file": "Lean/InformationCostIdentity.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "infoEnergyLowerBound_monotone_bits",
+    "file": "Coq/InformationCostIdentity.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "infoEnergyLowerBound-monotone-bits",
+    "file": "Agda/InformationCostIdentity.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "infoEnergyLowerBoundMonotoneBits",
+    "file": "Haskell/src/InformationCostIdentity.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "info_cost.epistemic_landauer_monotone_in_probe_bits",
+   "statement": "epistemicLandauerCost is monotone in probe epistemicMIBits for T >= 0",
+   "lean": {
+    "name": "UMST.AgentDynamics.epistemic_landauer_monotone_in_probe_bits",
+    "file": "Lean/InformationCostIdentity.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "epistemic_landauer_monotone_in_probe_bits",
+    "file": "Coq/InformationCostIdentity.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "epistemic-landauer-monotone-in-probe-bits",
+    "file": "Agda/InformationCostIdentity.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "epistemicLandauerMonotoneInProbeBits",
+    "file": "Haskell/src/InformationCostIdentity.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "info_cost.landauer_ratio_le_one_minus_residual",
+   "statement": "realized dissipation Q >= epistemicLandauerCost implies epistemicMIBits <= Q / landauerBitEnergy T",
+   "lean": {
+    "name": "UMST.AgentDynamics.landauer_ratio_le_one_minus_residual",
+    "file": "Lean/InformationCostIdentity.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "landauer_ratio_le_one_minus_residual",
+    "file": "Coq/InformationCostIdentity.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "landauer-ratio-le-one-minus-residual",
+    "file": "Agda/InformationCostIdentity.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "landauerRatioLeOneMinusResidual",
+    "file": "Haskell/src/InformationCostIdentity.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "info_cost.one_minus_ratio_le_residual_coherence",
+   "statement": "1 - Q / landauerBitEnergy T <= residualCoherenceCapacity under Q >= epistemicLandauerCost",
+   "lean": {
+    "name": "UMST.AgentDynamics.one_minus_ratio_le_residualCoherence",
+    "file": "Lean/InformationCostIdentity.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "one_minus_ratio_le_residualCoherence",
+    "file": "Coq/InformationCostIdentity.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "one-minus-ratio-le-residualCoherence",
+    "file": "Agda/InformationCostIdentity.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "oneMinusRatioLeResidualCoherence",
+    "file": "Haskell/src/InformationCostIdentity.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "info_cost.residual_antitone_in_path_bits",
+   "statement": "1 - bits is antitone in extracted path bits",
+   "lean": {
+    "name": "UMST.AgentDynamics.residual_antitone_in_path_bits",
+    "file": "Lean/InformationCostIdentity.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "residual_antitone_in_path_bits",
+    "file": "Coq/InformationCostIdentity.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "residual-antitone-in-path-bits",
+    "file": "Agda/InformationCostIdentity.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "residualAntitoneInPathBits",
+    "file": "Haskell/src/InformationCostIdentity.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "info_cost.residual_coherence_antitone_path_entropy",
+   "statement": "residualCoherenceCapacity is antitone in pathEntropyBits",
+   "lean": {
+    "name": "UMST.AgentDynamics.residualCoherence_antitone_pathEntropyBits",
+    "file": "Lean/InformationCostIdentity.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "residualCoherence_antitone_pathEntropyBits",
+    "file": "Coq/InformationCostIdentity.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "residualCoherence-antitone-pathEntropyBits",
+    "file": "Agda/InformationCostIdentity.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "residualCoherenceAntitonePathEntropyBits",
+    "file": "Haskell/src/InformationCostIdentity.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "meas_cost.nonneg",
+   "statement": "measurementCost is nonnegative for T >= 0",
+   "lean": {
+    "name": "UMST.DoubleSlit.measurementCost_nonneg",
+    "file": "Lean/MeasurementCost.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "measurementCost_nonneg",
+    "file": "Coq/MeasurementCost.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "measurementCost-nonneg",
+    "file": "Agda/MeasurementCostExact.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "measurementCostNonneg",
+    "file": "Haskell/src/MeasurementCostExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "meas_cost.null_zero",
+   "statement": "measurementCost of null probe is zero",
+   "lean": {
+    "name": "UMST.DoubleSlit.measurementCost_null",
+    "file": "Lean/MeasurementCost.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "measurementCost_null",
+    "file": "Coq/MeasurementCost.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "measurementCost-null",
+    "file": "Agda/MeasurementCostExact.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "measurementCostNull",
+    "file": "Haskell/src/MeasurementCostExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "meas_cost.which_path_eq_diagonal",
+   "statement": "measurementCost of whichPath probe equals landauerCostDiagonal",
+   "lean": {
+    "name": "UMST.DoubleSlit.measurementCost_whichPath",
+    "file": "Lean/MeasurementCost.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "measurementCost_whichPath",
+    "file": "Coq/MeasurementCost.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "measurementCost-whichPath",
+    "file": "Agda/MeasurementCostExact.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "measurementCostWhichPath",
+    "file": "Haskell/src/MeasurementCostExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "meas_cost.which_path_channel_invariant",
+   "statement": "whichPath measurementCost is invariant under the whichPath Kraus channel",
+   "lean": {
+    "name": "UMST.DoubleSlit.measurementCost_whichPath_channel_invariant",
+    "file": "Lean/MeasurementCost.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "measurementCost_whichPath_channel_invariant",
+    "file": "Coq/MeasurementCost.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "measurementCost-whichPath-channel-invariant",
+    "file": "Agda/MeasurementCostExact.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "measurementCostWhichPathChannelInvariant",
+    "file": "Haskell/src/MeasurementCostExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "meas_cost.history_nonneg",
+   "statement": "cumulative historyCost of n readouts is nonnegative for T >= 0",
+   "lean": {
+    "name": "UMST.DoubleSlit.historyCost_nonneg",
+    "file": "Lean/MeasurementCost.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "historyCost_nonneg",
+    "file": "Coq/MeasurementCost.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "historyCost-nonneg",
+    "file": "Agda/MeasurementCostExact.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "historyCostNonneg",
+    "file": "Haskell/src/MeasurementCostExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "meas_cost.history_le",
+   "statement": "cumulative historyCost of n readouts is at most n * landauerBitEnergy T",
+   "lean": {
+    "name": "UMST.DoubleSlit.historyCost_le",
+    "file": "Lean/MeasurementCost.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "historyCost_le",
+    "file": "Coq/MeasurementCost.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "historyCost-le",
+    "file": "Agda/MeasurementCostExact.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "historyCostLe",
+    "file": "Haskell/src/MeasurementCostExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "meas_cost.history_null",
+   "statement": "cumulative historyCost under the null probe policy is zero",
+   "lean": {
+    "name": "UMST.DoubleSlit.historyCost_null",
+    "file": "Lean/MeasurementCost.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "historyCost_null",
+    "file": "Coq/MeasurementCost.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "historyCost-null",
+    "file": "Agda/MeasurementCostExact.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "historyCostNull",
+    "file": "Haskell/src/MeasurementCostExact.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "meas_cost.which_path_rollout_invariant",
+   "statement": "every repetition along whichPathRollout has the same measurementCost as the first",
+   "lean": {
+    "name": "UMST.DoubleSlit.measurementCost_whichPathRollout",
+    "file": "Lean/MeasurementCost.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "measurementCost_whichPathRollout",
+    "file": "Coq/MeasurementCost.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "measurementCost-whichPathRollout",
+    "file": "Agda/MeasurementCostExact.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "measurementCostWhichPathRollout",
+    "file": "Haskell/src/MeasurementCostExact.hs",
     "twin_kind": "LiquidChecked"
    },
    "consumer": {
