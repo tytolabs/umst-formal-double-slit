@@ -12,3 +12,5 @@ Learning/EvidenceCost.v
 EpistemicRuntimeSchemaContract.v
 CompressionCost.v
 DataProcessingInequality.v
+EpistemicTraceDerivedEpsilonCertificate.v
+EpistemicSensing.v

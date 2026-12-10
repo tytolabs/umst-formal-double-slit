@@ -2902,6 +2902,986 @@
     "crate": "umst-hal",
     "item": "knowing::galois::acquirable_info_at"
    }
+  },
+  {
+   "id": "epistemic_cert.trace_residual_mi_nonneg",
+   "statement": "trace-derived aggregate MI residual |aggMI - cumMI| is nonnegative",
+   "lean": {
+    "name": "UMST.DoubleSlit.traceResidualMI_nonneg",
+    "file": "Lean/EpistemicTraceDerivedEpsilonCertificate.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "traceResidualMI_nonneg",
+    "file": "Coq/EpistemicTraceDerivedEpsilonCertificate.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "traceResidualMI-nonneg",
+    "file": "Agda/EpistemicTraceDerivedEpsilonCertificate.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "traceResidualMINonneg",
+    "file": "Haskell/src/EpistemicTraceDerivedEpsilonCertificate.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_cert.trace_residual_cost_nonneg",
+   "statement": "trace-derived aggregate cost residual |aggCost - cumCost| is nonnegative",
+   "lean": {
+    "name": "UMST.DoubleSlit.traceResidualCost_nonneg",
+    "file": "Lean/EpistemicTraceDerivedEpsilonCertificate.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "traceResidualCost_nonneg",
+    "file": "Coq/EpistemicTraceDerivedEpsilonCertificate.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "traceResidualCost-nonneg",
+    "file": "Agda/EpistemicTraceDerivedEpsilonCertificate.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "traceResidualCostNonneg",
+    "file": "Haskell/src/EpistemicTraceDerivedEpsilonCertificate.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_cert.trace_residual_numeric_approx_consistent",
+   "statement": "trace-derived MI and cost residuals satisfy NumericTraceApproxConsistent",
+   "lean": {
+    "name": "UMST.DoubleSlit.traceResidual_numericApproxConsistent",
+    "file": "Lean/EpistemicTraceDerivedEpsilonCertificate.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "traceResidual_numericApproxConsistent",
+    "file": "Coq/EpistemicTraceDerivedEpsilonCertificate.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "traceResidual-numericApproxConsistent",
+    "file": "Agda/EpistemicTraceDerivedEpsilonCertificate.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "traceResidualNumericApproxConsistent",
+    "file": "Haskell/src/EpistemicTraceDerivedEpsilonCertificate.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_cert.utility_diff_le",
+   "statement": "policy utility deviation under a trace-derived epsilon certificate is bounded by utilityApproxBound",
+   "lean": {
+    "name": "UMST.DoubleSlit.traceEpsilonCertificate_utility_diff_le",
+    "file": "Lean/EpistemicTraceDerivedEpsilonCertificate.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "traceEpsilonCertificate_utility_diff_le",
+    "file": "Coq/EpistemicTraceDerivedEpsilonCertificate.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "traceEpsilonCertificate-utility-diff-le",
+    "file": "Agda/EpistemicTraceDerivedEpsilonCertificate.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "traceEpsilonCertificateUtilityDiffLe",
+    "file": "Haskell/src/EpistemicTraceDerivedEpsilonCertificate.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_cert.bound_nonneg",
+   "statement": "trace-derived utilityApproxBound is nonnegative",
+   "lean": {
+    "name": "UMST.DoubleSlit.traceEpsilonCertificate_bound_nonneg",
+    "file": "Lean/EpistemicTraceDerivedEpsilonCertificate.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "traceEpsilonCertificate_bound_nonneg",
+    "file": "Coq/EpistemicTraceDerivedEpsilonCertificate.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "traceEpsilonCertificate-bound-nonneg",
+    "file": "Agda/EpistemicTraceDerivedEpsilonCertificate.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "traceEpsilonCertificateBoundNonneg",
+    "file": "Haskell/src/EpistemicTraceDerivedEpsilonCertificate.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_sensing.is_max_mi_probe_at",
+   "statement": "pointwise maximal-strength witness over a probe set at state rho",
+   "lean": {
+    "name": "UMST.DoubleSlit.IsMaxMIProbeAt",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Spec"
+   },
+   "coq": {
+    "name": "IsMaxMIProbeAt",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Spec"
+   },
+   "agda": {
+    "name": "IsMaxMIProbeAt",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "isMaxMIProbeAt",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "Spec"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.probe_dominates_at",
+   "statement": "pointwise dominance: probe P extracts at least as much strength as Q at state rho",
+   "lean": {
+    "name": "UMST.DoubleSlit.ProbeDominatesAt",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Spec"
+   },
+   "coq": {
+    "name": "ProbeDominatesAt",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Spec"
+   },
+   "agda": {
+    "name": "ProbeDominatesAt",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "probeDominatesAt",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "Spec"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.probe_dominates",
+   "statement": "global dominance: probe P dominates Q across all path-qubit states",
+   "lean": {
+    "name": "UMST.DoubleSlit.ProbeDominates",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Spec"
+   },
+   "coq": {
+    "name": "ProbeDominates",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Spec"
+   },
+   "agda": {
+    "name": "ProbeDominates",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "probeDominates",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "Spec"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.is_max_probe_index_at",
+   "statement": "maximal probe index witness in a finite probe family at state rho",
+   "lean": {
+    "name": "UMST.DoubleSlit.IsMaxProbeIndexAt",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Spec"
+   },
+   "coq": {
+    "name": "IsMaxProbeIndexAt",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Spec"
+   },
+   "agda": {
+    "name": "IsMaxProbeIndexAt",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "isMaxProbeIndexAt",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "Spec"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.probe_strength_nonneg",
+   "statement": "probe strength surrogate is nonnegative",
+   "lean": {
+    "name": "UMST.DoubleSlit.ProbeStrength_nonneg",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "ProbeStrength_nonneg",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "ProbeStrength-nonneg",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "probeStrengthNonneg",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.probe_strength_le_one",
+   "statement": "probe strength surrogate is bounded above by 1",
+   "lean": {
+    "name": "UMST.DoubleSlit.ProbeStrength_le_one",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "ProbeStrength_le_one",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "ProbeStrength-le-one",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "probeStrengthLeOne",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.which_path_probe_apply",
+   "statement": "whichPathProbe applies the Luders which-path channel",
+   "lean": {
+    "name": "UMST.DoubleSlit.whichPathProbe_apply",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "whichPathProbe_apply",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "whichPathProbe-apply",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "whichPathProbeApply",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.which_path_probe_strength",
+   "statement": "whichPathProbe strength equals whichPathDistinguishability",
+   "lean": {
+    "name": "UMST.DoubleSlit.whichPathProbe_strength",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "whichPathProbe_strength",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "whichPathProbe-strength",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "whichPathProbeStrength",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.which_path_probe_is_max_on_singleton",
+   "statement": "whichPathProbe is maximal on its singleton probe set",
+   "lean": {
+    "name": "UMST.DoubleSlit.whichPathProbe_isMax_on_singleton",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "whichPathProbe_isMax_on_singleton",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "whichPathProbe-isMax-on-singleton",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "whichPathProbeIsMaxOnSingleton",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.which_path_probe_strength_invariant",
+   "statement": "whichPathProbe strength is invariant under applying whichPathProbe",
+   "lean": {
+    "name": "UMST.DoubleSlit.whichPathProbe_strength_invariant",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "whichPathProbe_strength_invariant",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "whichPathProbe-strength-invariant",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "whichPathProbeStrengthInvariant",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.which_path_mi_nonneg",
+   "statement": "which-path diagonal entropy surrogate whichPathMI is nonnegative",
+   "lean": {
+    "name": "UMST.DoubleSlit.whichPathMI_nonneg",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "whichPathMI_nonneg",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "whichPathMI-nonneg",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "whichPathMINonneg",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.which_path_mi_le_log_two",
+   "statement": "which-path diagonal entropy surrogate whichPathMI is at most ln 2",
+   "lean": {
+    "name": "UMST.DoubleSlit.whichPathMI_le_log_two",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "whichPathMI_le_log_two",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "whichPathMI-le-log-two",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "whichPathMILeLogTwo",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.which_path_mi_which_path_apply",
+   "statement": "whichPathMI is preserved under applying whichPathProbe",
+   "lean": {
+    "name": "UMST.DoubleSlit.whichPathMI_whichPath_apply",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "whichPathMI_whichPath_apply",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "whichPathMI-whichPath-apply",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "whichPathMIWhichPathApply",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.null_probe_strength",
+   "statement": "nullProbe extracts zero probe strength",
+   "lean": {
+    "name": "UMST.DoubleSlit.nullProbe_strength",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "nullProbe_strength",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "nullProbe-strength",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "nullProbeStrength",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.null_probe_apply",
+   "statement": "nullProbe acts as the identity channel on path-qubit states",
+   "lean": {
+    "name": "UMST.DoubleSlit.nullProbe_apply",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "nullProbe_apply",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "nullProbe-apply",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "nullProbeApply",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.which_path_probe_dominates_null_probe",
+   "statement": "whichPathProbe globally dominates nullProbe",
+   "lean": {
+    "name": "UMST.DoubleSlit.whichPathProbe_dominates_nullProbe",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "whichPathProbe_dominates_nullProbe",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "whichPathProbe-dominates-nullProbe",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "whichPathProbeDominatesNullProbe",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.interference_preserved_null_probe",
+   "statement": "nullProbe preserves fringe visibility exactly",
+   "lean": {
+    "name": "UMST.DoubleSlit.interference_preserved_nullProbe",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "interference_preserved_nullProbe",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "interference-preserved-nullProbe",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "interferencePreservedNullProbe",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.collapse_on_which_path_probe",
+   "statement": "whichPathProbe collapses fringe visibility to zero",
+   "lean": {
+    "name": "UMST.DoubleSlit.collapse_on_whichPathProbe",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "collapse_on_whichPathProbe",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "collapse-on-whichPathProbe",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "collapseOnWhichPathProbe",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.which_path_probe_is_max_on_null_pair",
+   "statement": "whichPathProbe is maximal on the two-probe set {nullProbe, whichPathProbe}",
+   "lean": {
+    "name": "UMST.DoubleSlit.whichPathProbe_isMax_on_null_pair",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "whichPathProbe_isMax_on_null_pair",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "whichPathProbe-isMax-on-null-pair",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "whichPathProbeIsMaxOnNullPair",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.exists_max_probe_index_at",
+   "statement": "every nonempty finite probe family attains a maximal probe index at state rho",
+   "lean": {
+    "name": "UMST.DoubleSlit.exists_maxProbeIndexAt",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "exists_maxProbeIndexAt",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "exists-maxProbeIndexAt",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "existsMaxProbeIndexAt",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.argmax_probe_index_at_spec",
+   "statement": "argmaxProbeIndexAt satisfies IsMaxProbeIndexAt",
+   "lean": {
+    "name": "UMST.DoubleSlit.argmaxProbeIndexAt_spec",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "argmaxProbeIndexAt_spec",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "argmaxProbeIndexAt-spec",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "argmaxProbeIndexAtSpec",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.null_which_family_zero",
+   "statement": "index 0 of nullWhichFamily is nullProbe",
+   "lean": {
+    "name": "UMST.DoubleSlit.nullWhichFamily_zero",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "nullWhichFamily_zero",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "nullWhichFamily-zero",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "nullWhichFamilyZero",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.null_which_family_one",
+   "statement": "index 1 of nullWhichFamily is whichPathProbe",
+   "lean": {
+    "name": "UMST.DoubleSlit.nullWhichFamily_one",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "nullWhichFamily_one",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "nullWhichFamily-one",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "nullWhichFamilyOne",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.argmax_null_which_family_eq_which_of_pos",
+   "statement": "strictly positive distinguishability selects whichPathProbe (index 1) from nullWhichFamily",
+   "lean": {
+    "name": "UMST.DoubleSlit.argmax_nullWhichFamily_eq_which_of_pos",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "argmax_nullWhichFamily_eq_which_of_pos",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "argmax-nullWhichFamily-eq-which-of-pos",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "argmaxNullWhichFamilyEqWhichOfPos",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.landauer_cost_from_probe_strength_nonneg",
+   "statement": "SI Landauer cost from probe strength is nonnegative for T >= 0",
+   "lean": {
+    "name": "UMST.DoubleSlit.LandauerCostFromProbeStrength_nonneg",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "LandauerCostFromProbeStrength_nonneg",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "LandauerCostFromProbeStrength-nonneg",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "landauerCostFromProbeStrengthNonneg",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.landauer_cost_from_probe_strength_le_bit_energy",
+   "statement": "SI Landauer cost from probe strength never exceeds landauerBitEnergy T",
+   "lean": {
+    "name": "UMST.DoubleSlit.LandauerCostFromProbeStrength_le_landauerBitEnergy",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "LandauerCostFromProbeStrength_le_landauerBitEnergy",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "LandauerCostFromProbeStrength-le-landauerBitEnergy",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "landauerCostFromProbeStrengthLeLandauerBitEnergy",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.landauer_cost_from_probe_strength_null_probe",
+   "statement": "SI Landauer cost of nullProbe is zero",
+   "lean": {
+    "name": "UMST.DoubleSlit.LandauerCostFromProbeStrength_nullProbe",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "LandauerCostFromProbeStrength_nullProbe",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "LandauerCostFromProbeStrength-nullProbe",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "landauerCostFromProbeStrengthNullProbe",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.landauer_cost_from_probe_strength_mono",
+   "statement": "SI Landauer cost is monotone in probe strength for T >= 0",
+   "lean": {
+    "name": "UMST.DoubleSlit.LandauerCostFromProbeStrength_mono",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "LandauerCostFromProbeStrength_mono",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "LandauerCostFromProbeStrength-mono",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "landauerCostFromProbeStrengthMono",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::required_energy_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.measurement_update_which_path_info_monotone",
+   "statement": "which-path measurement update does not decrease acquired information",
+   "lean": {
+    "name": "UMST.DoubleSlit.measurementUpdateWhichPath_info_monotone",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "measurementUpdateWhichPath_info_monotone",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "measurementUpdateWhichPath-info-monotone",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "measurementUpdateWhichPathInfoMonotone",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
+  },
+  {
+   "id": "epistemic_sensing.measurement_update_which_path_visibility_drop",
+   "statement": "which-path measurement update does not increase fringe visibility",
+   "lean": {
+    "name": "UMST.DoubleSlit.measurementUpdateWhichPath_visibility_drop",
+    "file": "Lean/EpistemicSensing.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "measurementUpdateWhichPath_visibility_drop",
+    "file": "Coq/EpistemicSensing.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "measurementUpdateWhichPath-visibility-drop",
+    "file": "Agda/EpistemicSensing.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "measurementUpdateWhichPathVisibilityDrop",
+    "file": "Haskell/src/EpistemicSensing.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::galois::acquirable_info_at"
+   }
   }
  ]
 }

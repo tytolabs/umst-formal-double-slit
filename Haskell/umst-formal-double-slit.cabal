@@ -81,6 +81,8 @@ library
         EpistemicRuntimeSchemaContract,
         CompressionCost,
         DataProcessingInequality,
+        EpistemicTraceDerivedEpsilonCertificate,
+        EpistemicSensing,
         LandauerExtension,
         MonoidalState,
         TelemetryParser
@@ -202,7 +204,9 @@ library liquid-twins
         ComplementarityExact,
         EpistemicRuntimeSchemaContract,
         CompressionCost,
-        DataProcessingInequality
+        DataProcessingInequality,
+        EpistemicTraceDerivedEpsilonCertificate,
+        EpistemicSensing
     hs-source-dirs:   src
     build-depends:
         base          >= 4.20 && < 5,

@@ -1,5 +1,5 @@
 {
-  "count": 554,
+  "count": 519,
   "entries": [
     {
       "file": "Lean/Chem/GroundStates.lean",
@@ -502,156 +502,6 @@
       "name": "traceStep_landauer_le_bitEnergy"
     },
     {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "def_prop",
-      "name": "IsMaxMIProbeAt"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "def_prop",
-      "name": "IsMaxProbeIndexAt"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "theorem",
-      "name": "LandauerCostFromProbeStrength_le_landauerBitEnergy"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "theorem",
-      "name": "LandauerCostFromProbeStrength_mono"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "theorem",
-      "name": "LandauerCostFromProbeStrength_nonneg"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "theorem",
-      "name": "LandauerCostFromProbeStrength_nullProbe"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "def_prop",
-      "name": "ProbeDominates"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "def_prop",
-      "name": "ProbeDominatesAt"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "theorem",
-      "name": "ProbeStrength_le_one"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "theorem",
-      "name": "ProbeStrength_nonneg"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "theorem",
-      "name": "argmaxProbeIndexAt_spec"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "theorem",
-      "name": "argmax_nullWhichFamily_eq_which_of_pos"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "theorem",
-      "name": "collapse_on_whichPathProbe"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "theorem",
-      "name": "exists_maxProbeIndexAt"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "theorem",
-      "name": "interference_preserved_nullProbe"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "theorem",
-      "name": "measurementUpdateWhichPath_info_monotone"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "theorem",
-      "name": "measurementUpdateWhichPath_visibility_drop"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "theorem",
-      "name": "nullProbe_apply"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "theorem",
-      "name": "nullProbe_strength"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "theorem",
-      "name": "nullWhichFamily_one"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "theorem",
-      "name": "nullWhichFamily_zero"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "theorem",
-      "name": "whichPathMI_le_log_two"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "theorem",
-      "name": "whichPathMI_nonneg"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "theorem",
-      "name": "whichPathMI_whichPath_apply"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "theorem",
-      "name": "whichPathProbe_apply"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "theorem",
-      "name": "whichPathProbe_dominates_nullProbe"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "theorem",
-      "name": "whichPathProbe_isMax_on_null_pair"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "theorem",
-      "name": "whichPathProbe_isMax_on_singleton"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "theorem",
-      "name": "whichPathProbe_strength"
-    },
-    {
-      "file": "Lean/EpistemicSensing.lean",
-      "kind": "theorem",
-      "name": "whichPathProbe_strength_invariant"
-    },
-    {
       "file": "Lean/EpistemicTelemetryApproximation.lean",
       "kind": "def_prop",
       "name": "NumericTraceApproxConsistent"
@@ -810,31 +660,6 @@
       "file": "Lean/EpistemicTelemetrySolverCalibration.lean",
       "kind": "theorem",
       "name": "solverCalibration_utility_diff_le"
-    },
-    {
-      "file": "Lean/EpistemicTraceDerivedEpsilonCertificate.lean",
-      "kind": "theorem",
-      "name": "traceEpsilonCertificate_bound_nonneg"
-    },
-    {
-      "file": "Lean/EpistemicTraceDerivedEpsilonCertificate.lean",
-      "kind": "theorem",
-      "name": "traceEpsilonCertificate_utility_diff_le"
-    },
-    {
-      "file": "Lean/EpistemicTraceDerivedEpsilonCertificate.lean",
-      "kind": "theorem",
-      "name": "traceResidualCost_nonneg"
-    },
-    {
-      "file": "Lean/EpistemicTraceDerivedEpsilonCertificate.lean",
-      "kind": "theorem",
-      "name": "traceResidualMI_nonneg"
-    },
-    {
-      "file": "Lean/EpistemicTraceDerivedEpsilonCertificate.lean",
-      "kind": "theorem",
-      "name": "traceResidual_numericApproxConsistent"
     },
     {
       "file": "Lean/EpistemicTraceDrivenCalibrationWitness.lean",
