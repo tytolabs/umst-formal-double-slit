@@ -1922,6 +1922,286 @@
     "crate": "umst-hal",
     "item": "knowing::galois::knowing_budget"
    }
+  },
+  {
+   "id": "epistemic_schema.emitted_trace_well_formed",
+   "statement": "numeric sanity predicate EmittedTraceWellFormed bounding emitted stepMI, stepCost, and confidence on the first n steps",
+   "lean": {
+    "name": "UMST.DoubleSlit.EmittedTraceWellFormed",
+    "file": "Lean/EpistemicRuntimeSchemaContract.lean",
+    "twin_kind": "Spec"
+   },
+   "coq": {
+    "name": "EmittedTraceWellFormed",
+    "file": "Coq/EpistemicRuntimeSchemaContract.v",
+    "twin_kind": "Spec"
+   },
+   "agda": {
+    "name": "EmittedTraceWellFormed",
+    "file": "Agda/EpistemicRuntimeSchemaContract.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "emittedTraceWellFormedAt",
+    "file": "Haskell/src/EpistemicRuntimeSchemaContract.hs",
+    "twin_kind": "Spec"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::FeedbackObservation"
+   }
+  },
+  {
+   "id": "epistemic_schema.emitted_trace_rollout_consistent",
+   "statement": "semantic consistency predicate EmittedTraceRolloutConsistent equating emitted stepMI and stepCost with abstract rollout terms on the first n steps",
+   "lean": {
+    "name": "UMST.DoubleSlit.EmittedTraceRolloutConsistent",
+    "file": "Lean/EpistemicRuntimeSchemaContract.lean",
+    "twin_kind": "Spec"
+   },
+   "coq": {
+    "name": "EmittedTraceRolloutConsistent",
+    "file": "Coq/EpistemicRuntimeSchemaContract.v",
+    "twin_kind": "Spec"
+   },
+   "agda": {
+    "name": "EmittedTraceRolloutConsistent",
+    "file": "Agda/EpistemicRuntimeSchemaContract.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "emittedTraceRolloutConsistentAt",
+    "file": "Haskell/src/EpistemicRuntimeSchemaContract.hs",
+    "twin_kind": "Spec"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::FeedbackObservation"
+   }
+  },
+  {
+   "id": "epistemic_schema.rollout_consistent_to_per_step",
+   "statement": "emitted trace rollout consistency implies per-step numeric consistency after forgetting metadata",
+   "lean": {
+    "name": "UMST.DoubleSlit.emittedRolloutConsistent_toPerStepConsistent",
+    "file": "Lean/EpistemicRuntimeSchemaContract.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "emittedRolloutConsistent_toPerStepConsistent",
+    "file": "Coq/EpistemicRuntimeSchemaContract.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "emittedRolloutConsistent-toPerStepConsistent",
+    "file": "Agda/EpistemicRuntimeSchemaContract.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "emittedRolloutConsistentToPerStepConsistent",
+    "file": "Haskell/src/EpistemicRuntimeSchemaContract.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_schema.rollout_consistent_to_aggregate",
+   "statement": "emitted trace rollout consistency implies aggregate MI and Landauer cost consistency over the first n steps",
+   "lean": {
+    "name": "UMST.DoubleSlit.emittedRolloutConsistent_toAggregateConsistent",
+    "file": "Lean/EpistemicRuntimeSchemaContract.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "emittedRolloutConsistent_toAggregateConsistent",
+    "file": "Coq/EpistemicRuntimeSchemaContract.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "emittedRolloutConsistent-toAggregateConsistent",
+    "file": "Agda/EpistemicRuntimeSchemaContract.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "emittedRolloutConsistentToAggregateConsistent",
+    "file": "Haskell/src/EpistemicRuntimeSchemaContract.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_schema.rollout_consistent_to_numeric_trace",
+   "statement": "emitted trace rollout consistency implies numeric trace record consistency",
+   "lean": {
+    "name": "UMST.DoubleSlit.emittedRolloutConsistent_toNumericTraceConsistent",
+    "file": "Lean/EpistemicRuntimeSchemaContract.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "emittedRolloutConsistent_toNumericTraceConsistent",
+    "file": "Coq/EpistemicRuntimeSchemaContract.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "emittedRolloutConsistent-toNumericTraceConsistent",
+    "file": "Agda/EpistemicRuntimeSchemaContract.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "emittedRolloutConsistentToNumericTraceConsistent",
+    "file": "Haskell/src/EpistemicRuntimeSchemaContract.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_schema.rollout_consistent_policy_utility_eq",
+   "statement": "emitted trace rollout consistency preserves exact policy utility against the abstract rollout",
+   "lean": {
+    "name": "UMST.DoubleSlit.emittedRolloutConsistent_policyUtility_eq",
+    "file": "Lean/EpistemicRuntimeSchemaContract.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "emittedRolloutConsistent_policyUtility_eq",
+    "file": "Coq/EpistemicRuntimeSchemaContract.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "emittedRolloutConsistent-policyUtility-eq",
+    "file": "Agda/EpistemicRuntimeSchemaContract.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "emittedRolloutConsistentPolicyUtilityEq",
+    "file": "Haskell/src/EpistemicRuntimeSchemaContract.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_schema.of_rollout_consistent",
+   "statement": "canonical emitted schema ofRollout is rollout-consistent on all steps k < n",
+   "lean": {
+    "name": "UMST.DoubleSlit.ofRollout_rolloutConsistent",
+    "file": "Lean/EpistemicRuntimeSchemaContract.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "ofRollout_rolloutConsistent",
+    "file": "Coq/EpistemicRuntimeSchemaContract.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "ofRollout-rolloutConsistent",
+    "file": "Agda/EpistemicRuntimeSchemaContract.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "ofRolloutRolloutConsistent",
+    "file": "Haskell/src/EpistemicRuntimeSchemaContract.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_schema.of_rollout_well_formed",
+   "statement": "canonical emitted schema ofRollout satisfies EmittedTraceWellFormed under non-negative bath temperature",
+   "lean": {
+    "name": "UMST.DoubleSlit.ofRollout_wellFormed",
+    "file": "Lean/EpistemicRuntimeSchemaContract.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "ofRollout_wellFormed",
+    "file": "Coq/EpistemicRuntimeSchemaContract.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "ofRollout-wellFormed",
+    "file": "Agda/EpistemicRuntimeSchemaContract.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "ofRolloutWellFormed",
+    "file": "Haskell/src/EpistemicRuntimeSchemaContract.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_schema.of_rollout_numeric_trace_consistent",
+   "statement": "canonical emitted schema ofRollout yields a numeric trace record consistent with the abstract rollout",
+   "lean": {
+    "name": "UMST.DoubleSlit.ofRollout_numericTraceConsistent",
+    "file": "Lean/EpistemicRuntimeSchemaContract.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "ofRollout_numericTraceConsistent",
+    "file": "Coq/EpistemicRuntimeSchemaContract.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "ofRollout-numericTraceConsistent",
+    "file": "Agda/EpistemicRuntimeSchemaContract.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "ofRolloutNumericTraceConsistent",
+    "file": "Haskell/src/EpistemicRuntimeSchemaContract.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_schema.of_rollout_policy_utility_eq",
+   "statement": "canonical emitted schema ofRollout preserves exact policy utility against the abstract rollout",
+   "lean": {
+    "name": "UMST.DoubleSlit.ofRollout_policyUtility_eq",
+    "file": "Lean/EpistemicRuntimeSchemaContract.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "ofRollout_policyUtility_eq",
+    "file": "Coq/EpistemicRuntimeSchemaContract.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "ofRollout-policyUtility-eq",
+    "file": "Agda/EpistemicRuntimeSchemaContract.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "ofRolloutPolicyUtilityEq",
+    "file": "Haskell/src/EpistemicRuntimeSchemaContract.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
   }
  ]
 }

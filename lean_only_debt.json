@@ -1,5 +1,5 @@
 {
-  "count": 589,
+  "count": 579,
   "entries": [
     {
       "file": "Lean/Chem/GroundStates.lean",
@@ -625,56 +625,6 @@
       "file": "Lean/EpistemicRuntimeContract.lean",
       "kind": "theorem",
       "name": "traceStep_landauer_le_bitEnergy"
-    },
-    {
-      "file": "Lean/EpistemicRuntimeSchemaContract.lean",
-      "kind": "def_prop",
-      "name": "EmittedTraceRolloutConsistent"
-    },
-    {
-      "file": "Lean/EpistemicRuntimeSchemaContract.lean",
-      "kind": "def_prop",
-      "name": "EmittedTraceWellFormed"
-    },
-    {
-      "file": "Lean/EpistemicRuntimeSchemaContract.lean",
-      "kind": "theorem",
-      "name": "emittedRolloutConsistent_policyUtility_eq"
-    },
-    {
-      "file": "Lean/EpistemicRuntimeSchemaContract.lean",
-      "kind": "theorem",
-      "name": "emittedRolloutConsistent_toAggregateConsistent"
-    },
-    {
-      "file": "Lean/EpistemicRuntimeSchemaContract.lean",
-      "kind": "theorem",
-      "name": "emittedRolloutConsistent_toNumericTraceConsistent"
-    },
-    {
-      "file": "Lean/EpistemicRuntimeSchemaContract.lean",
-      "kind": "theorem",
-      "name": "emittedRolloutConsistent_toPerStepConsistent"
-    },
-    {
-      "file": "Lean/EpistemicRuntimeSchemaContract.lean",
-      "kind": "theorem",
-      "name": "ofRollout_numericTraceConsistent"
-    },
-    {
-      "file": "Lean/EpistemicRuntimeSchemaContract.lean",
-      "kind": "theorem",
-      "name": "ofRollout_policyUtility_eq"
-    },
-    {
-      "file": "Lean/EpistemicRuntimeSchemaContract.lean",
-      "kind": "theorem",
-      "name": "ofRollout_rolloutConsistent"
-    },
-    {
-      "file": "Lean/EpistemicRuntimeSchemaContract.lean",
-      "kind": "theorem",
-      "name": "ofRollout_wellFormed"
     },
     {
       "file": "Lean/EpistemicSensing.lean",

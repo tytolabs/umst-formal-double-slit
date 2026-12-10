@@ -78,6 +78,7 @@ library
         EpistemicGaloisExact,
         EvidenceCostExact,
         ComplementarityExact,
+        EpistemicRuntimeSchemaContract,
         LandauerExtension,
         MonoidalState,
         TelemetryParser
@@ -196,7 +197,8 @@ library liquid-twins
     exposed-modules:
         EpistemicGaloisExact,
         EvidenceCostExact,
-        ComplementarityExact
+        ComplementarityExact,
+        EpistemicRuntimeSchemaContract
     hs-source-dirs:   src
     build-depends:
         base          >= 4.20 && < 5,
