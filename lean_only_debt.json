@@ -1,5 +1,5 @@
 {
-  "count": 503,
+  "count": 491,
   "entries": [
     {
       "file": "Lean/Chem/GroundStates.lean",
@@ -440,66 +440,6 @@
       "file": "Lean/EpistemicPolicy.lean",
       "kind": "theorem",
       "name": "policyUtility_le_cumulativeMI"
-    },
-    {
-      "file": "Lean/EpistemicRuntimeContract.lean",
-      "kind": "def_prop",
-      "name": "RuntimeTraceCoherent"
-    },
-    {
-      "file": "Lean/EpistemicRuntimeContract.lean",
-      "kind": "def_prop",
-      "name": "RuntimeTraceContractLandauer"
-    },
-    {
-      "file": "Lean/EpistemicRuntimeContract.lean",
-      "kind": "def_prop",
-      "name": "RuntimeTraceContractMI"
-    },
-    {
-      "file": "Lean/EpistemicRuntimeContract.lean",
-      "kind": "theorem",
-      "name": "constrainedOptimal_traceUtilityDominates"
-    },
-    {
-      "file": "Lean/EpistemicRuntimeContract.lean",
-      "kind": "theorem",
-      "name": "policyAdmissible_iff_traceStepsAdmissible"
-    },
-    {
-      "file": "Lean/EpistemicRuntimeContract.lean",
-      "kind": "theorem",
-      "name": "rollout_satisfies_traceCoherent"
-    },
-    {
-      "file": "Lean/EpistemicRuntimeContract.lean",
-      "kind": "theorem",
-      "name": "rollout_satisfies_traceContractLandauer"
-    },
-    {
-      "file": "Lean/EpistemicRuntimeContract.lean",
-      "kind": "theorem",
-      "name": "rollout_satisfies_traceContractMI"
-    },
-    {
-      "file": "Lean/EpistemicRuntimeContract.lean",
-      "kind": "theorem",
-      "name": "traceStateAt_succ"
-    },
-    {
-      "file": "Lean/EpistemicRuntimeContract.lean",
-      "kind": "theorem",
-      "name": "traceStateAt_zero"
-    },
-    {
-      "file": "Lean/EpistemicRuntimeContract.lean",
-      "kind": "theorem",
-      "name": "traceStep_MI_le_log_two"
-    },
-    {
-      "file": "Lean/EpistemicRuntimeContract.lean",
-      "kind": "theorem",
-      "name": "traceStep_landauer_le_bitEnergy"
     },
     {
       "file": "Lean/EpistemicTelemetryApproximation.lean",

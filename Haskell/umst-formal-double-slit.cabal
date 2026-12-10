@@ -85,6 +85,7 @@ library
         EpistemicSensing,
         EpistemicTelemetryBridge,
         EpistemicTraceDrivenCalibrationWitness,
+        EpistemicRuntimeContract,
         LandauerExtension,
         MonoidalState,
         TelemetryParser
@@ -210,7 +211,8 @@ library liquid-twins
         EpistemicTraceDerivedEpsilonCertificate,
         EpistemicSensing,
         EpistemicTelemetryBridge,
-        EpistemicTraceDrivenCalibrationWitness
+        EpistemicTraceDrivenCalibrationWitness,
+        EpistemicRuntimeContract
     hs-source-dirs:   src
     build-depends:
         base          >= 4.20 && < 5,

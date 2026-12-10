@@ -4330,6 +4330,342 @@
     "crate": "umst-hal",
     "item": "knowing::measure_feedback::admit_feedback"
    }
+  },
+  {
+   "id": "epistemic_contract.runtime_trace_coherent",
+   "statement": "coherence of runtime trace with the rollout recursion at step 0 and every step k < n",
+   "lean": {
+    "name": "UMST.DoubleSlit.RuntimeTraceCoherent",
+    "file": "Lean/EpistemicRuntimeContract.lean",
+    "twin_kind": "Spec"
+   },
+   "coq": {
+    "name": "RuntimeTraceCoherent",
+    "file": "Coq/EpistemicRuntimeContract.v",
+    "twin_kind": "Spec"
+   },
+   "agda": {
+    "name": "RuntimeTraceCoherent",
+    "file": "Agda/EpistemicRuntimeContract.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "runtimeTraceCoherentAt",
+    "file": "Haskell/src/EpistemicRuntimeContract.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::FeedbackObservation"
+   }
+  },
+  {
+   "id": "epistemic_contract.runtime_trace_contract_mi",
+   "statement": "runtime contract equating cumulativeEpistemicMI with the finite sum of step MIs along the rollout trace",
+   "lean": {
+    "name": "UMST.DoubleSlit.RuntimeTraceContractMI",
+    "file": "Lean/EpistemicRuntimeContract.lean",
+    "twin_kind": "Spec"
+   },
+   "coq": {
+    "name": "RuntimeTraceContractMI",
+    "file": "Coq/EpistemicRuntimeContract.v",
+    "twin_kind": "Spec"
+   },
+   "agda": {
+    "name": "RuntimeTraceContractMI",
+    "file": "Agda/EpistemicRuntimeContract.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "runtimeTraceContractMI",
+    "file": "Haskell/src/EpistemicRuntimeContract.hs",
+    "twin_kind": "Spec"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::FeedbackObservation"
+   }
+  },
+  {
+   "id": "epistemic_contract.runtime_trace_contract_landauer",
+   "statement": "runtime contract equating cumulativeEpistemicLandauerCost with the finite sum of step Landauer costs along the rollout trace",
+   "lean": {
+    "name": "UMST.DoubleSlit.RuntimeTraceContractLandauer",
+    "file": "Lean/EpistemicRuntimeContract.lean",
+    "twin_kind": "Spec"
+   },
+   "coq": {
+    "name": "RuntimeTraceContractLandauer",
+    "file": "Coq/EpistemicRuntimeContract.v",
+    "twin_kind": "Spec"
+   },
+   "agda": {
+    "name": "RuntimeTraceContractLandauer",
+    "file": "Agda/EpistemicRuntimeContract.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "runtimeTraceContractLandauer",
+    "file": "Haskell/src/EpistemicRuntimeContract.hs",
+    "twin_kind": "Spec"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::FeedbackObservation"
+   }
+  },
+  {
+   "id": "epistemic_contract.trace_state_at_zero",
+   "statement": "initial rollout trace state traceStateAt pi rho0 0 equals rho0",
+   "lean": {
+    "name": "UMST.DoubleSlit.traceStateAt_zero",
+    "file": "Lean/EpistemicRuntimeContract.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "traceStateAt_zero",
+    "file": "Coq/EpistemicRuntimeContract.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "traceStateAt-zero",
+    "file": "Agda/EpistemicRuntimeContract.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "traceStateAtZero",
+    "file": "Haskell/src/EpistemicRuntimeContract.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_contract.trace_state_at_succ",
+   "statement": "rollout trace state at k + 1 equals stepProbe (pi k) (traceStateAt pi rho0 k)",
+   "lean": {
+    "name": "UMST.DoubleSlit.traceStateAt_succ",
+    "file": "Lean/EpistemicRuntimeContract.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "traceStateAt_succ",
+    "file": "Coq/EpistemicRuntimeContract.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "traceStateAt-succ",
+    "file": "Agda/EpistemicRuntimeContract.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "traceStateAtSucc",
+    "file": "Haskell/src/EpistemicRuntimeContract.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_contract.rollout_satisfies_trace_coherent",
+   "statement": "the canonical rollout satisfies RuntimeTraceCoherent",
+   "lean": {
+    "name": "UMST.DoubleSlit.rollout_satisfies_traceCoherent",
+    "file": "Lean/EpistemicRuntimeContract.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "rollout_satisfies_traceCoherent",
+    "file": "Coq/EpistemicRuntimeContract.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "rollout-satisfies-traceCoherent",
+    "file": "Agda/EpistemicRuntimeContract.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "rolloutSatisfiesTraceCoherent",
+    "file": "Haskell/src/EpistemicRuntimeContract.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_contract.rollout_satisfies_trace_contract_mi",
+   "statement": "the canonical rollout satisfies RuntimeTraceContractMI",
+   "lean": {
+    "name": "UMST.DoubleSlit.rollout_satisfies_traceContractMI",
+    "file": "Lean/EpistemicRuntimeContract.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "rollout_satisfies_traceContractMI",
+    "file": "Coq/EpistemicRuntimeContract.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "rollout-satisfies-traceContractMI",
+    "file": "Agda/EpistemicRuntimeContract.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "rolloutSatisfiesTraceContractMI",
+    "file": "Haskell/src/EpistemicRuntimeContract.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_contract.rollout_satisfies_trace_contract_landauer",
+   "statement": "the canonical rollout satisfies RuntimeTraceContractLandauer",
+   "lean": {
+    "name": "UMST.DoubleSlit.rollout_satisfies_traceContractLandauer",
+    "file": "Lean/EpistemicRuntimeContract.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "rollout_satisfies_traceContractLandauer",
+    "file": "Coq/EpistemicRuntimeContract.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "rollout-satisfies-traceContractLandauer",
+    "file": "Agda/EpistemicRuntimeContract.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "rolloutSatisfiesTraceContractLandauer",
+    "file": "Haskell/src/EpistemicRuntimeContract.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_contract.policy_admissible_iff_trace_steps_admissible",
+   "statement": "policy admissibility is equivalent to stepwise probe admissibility along the rollout trace",
+   "lean": {
+    "name": "UMST.DoubleSlit.policyAdmissible_iff_traceStepsAdmissible",
+    "file": "Lean/EpistemicRuntimeContract.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "policyAdmissible_iff_traceStepsAdmissible",
+    "file": "Coq/EpistemicRuntimeContract.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "policyAdmissible-iff-traceStepsAdmissible",
+    "file": "Agda/EpistemicRuntimeContract.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "policyAdmissibleIffTraceStepsAdmissible",
+    "file": "Haskell/src/EpistemicRuntimeContract.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_contract.constrained_optimal_trace_utility_dominates",
+   "statement": "a constrained-optimal policy index dominates every admissible competitor in policyUtility",
+   "lean": {
+    "name": "UMST.DoubleSlit.constrainedOptimal_traceUtilityDominates",
+    "file": "Lean/EpistemicRuntimeContract.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "constrainedOptimal_traceUtilityDominates",
+    "file": "Coq/EpistemicRuntimeContract.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "constrainedOptimal-traceUtilityDominates",
+    "file": "Agda/EpistemicRuntimeContract.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "constrainedOptimalTraceUtilityDominates",
+    "file": "Haskell/src/EpistemicRuntimeContract.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_contract.trace_step_mi_le_log_two",
+   "statement": "per-step EpistemicMI along the rollout trace is bounded above by ln 2",
+   "lean": {
+    "name": "UMST.DoubleSlit.traceStep_MI_le_log_two",
+    "file": "Lean/EpistemicRuntimeContract.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "traceStep_MI_le_log_two",
+    "file": "Coq/EpistemicRuntimeContract.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "traceStep-MI-le-log-two",
+    "file": "Agda/EpistemicRuntimeContract.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "traceStepMILeLogTwo",
+    "file": "Haskell/src/EpistemicRuntimeContract.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
+  },
+  {
+   "id": "epistemic_contract.trace_step_landauer_le_bit_energy",
+   "statement": "per-step epistemicLandauerCost along the rollout trace is bounded above by landauerBitEnergy T",
+   "lean": {
+    "name": "UMST.DoubleSlit.traceStep_landauer_le_bitEnergy",
+    "file": "Lean/EpistemicRuntimeContract.lean",
+    "twin_kind": "Proved"
+   },
+   "coq": {
+    "name": "traceStep_landauer_le_bitEnergy",
+    "file": "Coq/EpistemicRuntimeContract.v",
+    "twin_kind": "Proved"
+   },
+   "agda": {
+    "name": "traceStep-landauer-le-bitEnergy",
+    "file": "Agda/EpistemicRuntimeContract.agda",
+    "twin_kind": "Proved"
+   },
+   "haskell": {
+    "name": "traceStepLandauerLeBitEnergy",
+    "file": "Haskell/src/EpistemicRuntimeContract.hs",
+    "twin_kind": "LiquidChecked"
+   },
+   "consumer": {
+    "crate": "umst-hal",
+    "item": "knowing::measure_feedback::admit_feedback"
+   }
   }
  ]
 }
