@@ -666,9 +666,19 @@ to the table in `umst-formal`, regenerate in both repositories, and build.
 | μ₀ | vacuum magnetic permeability | derived | ≈ 1.25663706126 × 10⁻⁶ | N A⁻² | `2 * fineStructure * planck / (elementaryCharge * elementaryCharge * speedOfLight)` | `vacuumPermeability_value`, `vacuumPermeability_derivation`, `vacuumPermeability_within_CODATA2022` |
 | ln2_lo | lower end of the rational enclosure of ln 2 | cited | 6.931471803 × 10⁻¹, uncertainty not stated | 1 | MathlibLogTwoBounds | a definition (cited) |
 | ln2_hi | upper end of the rational enclosure of ln 2 | cited | 6.931471808 × 10⁻¹, uncertainty not stated | 1 | MathlibLogTwoBounds | a definition (cited) |
+| sigma_0_steel | structural steel Hall-Petch lattice friction stress | cited | 7 × 10⁷ ± 1 × 10⁷ | Pa | Hall1951 | a definition (cited) |
+| k_y_steel | structural steel Hall-Petch grain-size strengthening coefficient | cited | 6 × 10⁵ ± 5 × 10⁴ | Pa*m^(1/2) | Petch1953 | a definition (cited) |
+| theta_0_over_mu_km | Kocks-Mecking Stage II athermal dislocation storage slope (Table 1) | cited | 5 × 10⁻³ ± 5 × 10⁻⁴ | 1 | KocksMecking2003 | a definition (cited) |
+| k_2_km | Kocks-Mecking dynamic recovery coefficient (Table 1) | cited | 1 × 10¹ ± 2 | 1 | KocksMecking2003 | a definition (cited) |
+| C_af_steel | Armstrong-Frederick kinematic hardening modulus of structural steel | cited | 2 × 10⁹ ± 2 × 10⁸ | Pa | ArmstrongFrederick1966 | a definition (cited) |
+| gamma_af_steel | Armstrong-Frederick kinematic hardening recall coefficient | cited | 1 × 10¹ ± 2 | 1 | ArmstrongFrederick1966 | a definition (cited) |
 
+- ArmstrongFrederick1966: P. J. Armstrong and C. O. Frederick, A mathematical representation of the multiaxial Bauschinger effect, CEGB Report RD/B/N731 (1966), republished Mater. High Temp. 24 (2007) 1-26, DOI 10.3184/096034007X207589, Section 3 and Fig. 4: structural steel kinematic hardening modulus C_AF = 2000 +/- 200 MPa and dynamic recall coefficient gamma_AF = 10 +/- 2.
 - CODATA2022: Mohr, Tiesinga, Newell and Taylor, CODATA recommended values of the fundamental physical constants: 2022, Rev. Mod. Phys. 97 (2025).
+- Hall1951: E. O. Hall, The Deformation and Ageing of Mild Steel: III Discussion of Results, Proc. Phys. Soc. B 64 (1951) 747-753, eq. 1, DOI 10.1088/0370-1301/64/9/303: Hall-Petch yield stress sigma_y = sigma_0 + k_y d^(-1/2) for mild/structural steel, friction stress sigma_0 = 70 +/- 10 MPa.
+- KocksMecking2003: U. F. Kocks and H. Mecking, Physics and phenomenology of strain hardening: the FCC case, Prog. Mater. Sci. 48 (2003) 171-273, DOI 10.1016/S0079-6425(02)00003-8, Table 1 and Section 3.2: dimensionless Stage II athermal dislocation storage slope theta_0/mu = 1/200 +/- 1/2000 and Voce dynamic recovery coefficient k_2 = 10 +/- 2.
 - MathlibLogTwoBounds: Mathlib, Mathlib/Data/Complex/ExponentialBounds.lean at the revision umst-formal pins in Lean/lake-manifest.json: Real.log_two_gt_d9 states 0.6931471803 < log 2 and Real.log_two_lt_d9 states log 2 < 0.6931471808; umst-formal re-proves the lower end against its rational value in UnfoldTermination.ln2Lower_lt_log_two.
+- Petch1953: N. J. Petch, The Cleavage Strength of Polycrystals, J. Iron Steel Inst. 174 (1953) 25-28, eq. 1: polycrystalline mild/structural steel Hall-Petch grain-boundary strengthening coefficient k_y = 0.60 +/- 0.05 MPa*m^(1/2) (600000 +/- 50000 Pa*m^(1/2)).
 - SI2019: BIPM, The International System of Units (SI), 9th edition (2019), Table 1: the seven defining constants are exact by definition.
 
 Where these constants enter the second law:
@@ -693,7 +703,7 @@ source, in [umst-formal][umst-formal], which this repository imports (Lean throu
 | Lean | 55 | 571 | 557 | 14 | 0 |
 | Coq | 22 | 334 | 313 | 21 | 0 |
 | Agda | 21 | 172 | 167 | 5 | 0 |
-| Haskell | 34 | 113 checked | 113 | 0 | 0 |
+| Haskell | 35 | 113 checked | 113 | 0 | 0 |
 <!-- census:end -->
 
 ### Parity

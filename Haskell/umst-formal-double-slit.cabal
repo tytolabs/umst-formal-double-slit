@@ -69,6 +69,7 @@ library
     -- Modules exported by the library.
     exposed-modules:
         UMST.Constants.SI,
+        UMST.Constants.Integers,
         UMST.Chem.GroundStates,
         DensityState,
         MeasurementChannel,
