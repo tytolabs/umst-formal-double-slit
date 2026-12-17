@@ -672,6 +672,10 @@ to the table in `umst-formal`, regenerate in both repositories, and build.
 | k_2_km | Kocks-Mecking dynamic recovery coefficient (Table 1) | cited | 1 × 10¹ ± 2 | 1 | KocksMecking2003 | a definition (cited) |
 | C_af_steel | Armstrong-Frederick kinematic hardening modulus of structural steel | cited | 2 × 10⁹ ± 2 × 10⁸ | Pa | ArmstrongFrederick1966 | a definition (cited) |
 | gamma_af_steel | Armstrong-Frederick kinematic hardening recall coefficient | cited | 1 × 10¹ ± 2 | 1 | ArmstrongFrederick1966 | a definition (cited) |
+| phi_felt | nonwoven fibre felt reference porosity | cited | 8.2 × 10⁻¹ ± 5 × 10⁻² | 1 | VanWyk1946 | a definition (cited) |
+| mu_skin_tpu | thermoplastic polyurethane membrane skin initial shear modulus | cited | 1.2 × 10⁷ ± 1.5 × 10⁶ | Pa | QiBoyce2005 | a definition (cited) |
+| mu_elastomer_nr | vulcanised natural rubber elastomer shear modulus | cited | 4 × 10⁵ ± 4 × 10⁴ | Pa | Treloar1944 | a definition (cited) |
+| E_fibre_carbon | structural carbon fibre axial Young modulus | cited | 2.3 × 10¹¹ ± 5 × 10⁹ | Pa | Soden1998WWFEI | a definition (cited) |
 
 - ArmstrongFrederick1966: P. J. Armstrong and C. O. Frederick, A mathematical representation of the multiaxial Bauschinger effect, CEGB Report RD/B/N731 (1966), republished Mater. High Temp. 24 (2007) 1-26, DOI 10.3184/096034007X207589, Section 3 and Fig. 4: structural steel kinematic hardening modulus C_AF = 2000 +/- 200 MPa and dynamic recall coefficient gamma_AF = 10 +/- 2.
 - CODATA2022: Mohr, Tiesinga, Newell and Taylor, CODATA recommended values of the fundamental physical constants: 2022, Rev. Mod. Phys. 97 (2025).
@@ -679,7 +683,11 @@ to the table in `umst-formal`, regenerate in both repositories, and build.
 - KocksMecking2003: U. F. Kocks and H. Mecking, Physics and phenomenology of strain hardening: the FCC case, Prog. Mater. Sci. 48 (2003) 171-273, DOI 10.1016/S0079-6425(02)00003-8, Table 1 and Section 3.2: dimensionless Stage II athermal dislocation storage slope theta_0/mu = 1/200 +/- 1/2000 and Voce dynamic recovery coefficient k_2 = 10 +/- 2.
 - MathlibLogTwoBounds: Mathlib, Mathlib/Data/Complex/ExponentialBounds.lean at the revision umst-formal pins in Lean/lake-manifest.json: Real.log_two_gt_d9 states 0.6931471803 < log 2 and Real.log_two_lt_d9 states log 2 < 0.6931471808; umst-formal re-proves the lower end against its rational value in UnfoldTermination.ln2Lower_lt_log_two.
 - Petch1953: N. J. Petch, The Cleavage Strength of Polycrystals, J. Iron Steel Inst. 174 (1953) 25-28, eq. 1: polycrystalline mild/structural steel Hall-Petch grain-boundary strengthening coefficient k_y = 0.60 +/- 0.05 MPa*m^(1/2) (600000 +/- 50000 Pa*m^(1/2)).
+- QiBoyce2005: H. J. Qi and M. C. Boyce, Stress-strain behavior of thermoplastic polyurethanes, Mech. Mater. 37(8) (2005) 817-839, Table 1, DOI 10.1016/j.mechmat.2004.08.001: elastomeric polyurethane membrane skin initial shear modulus mu = 12.0 +/- 1.5 MPa.
 - SI2019: BIPM, The International System of Units (SI), 9th edition (2019), Table 1: the seven defining constants are exact by definition.
+- Soden1998WWFEI: P. D. Soden, M. J. Hinton, and A. S. Kaddour, Lamina properties, lay-up configurations and loading conditions for a range of fibre-reinforced composite laminates, Compos. Sci. Technol. 58(7) (1998) 1011-1022, Table 1, DOI 10.1016/S0266-3538(98)00078-5: structural carbon fibre axial Young modulus E_f1 = 230 +/- 5 GPa.
+- Treloar1944: L. R. G. Treloar, Stress-strain data for vulcanised rubber under various types of deformation, Trans. Faraday Soc. 40 (1944) 59-70, Table 1, DOI 10.1039/TF9444000059: vulcanised natural rubber elastomer shear modulus mu = 0.40 +/- 0.04 MPa.
+- VanWyk1946: C. M. van Wyk, Note on the Compressibility of Wool, J. Textile Inst. Trans. 37(12) (1946) T285-T292, eq. 10, DOI 10.1080/19447024608659279: nonwoven fibre felt reference porosity phi = 0.82 +/- 0.05.
 
 Where these constants enter the second law:
 
