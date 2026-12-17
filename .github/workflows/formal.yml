@@ -71,6 +71,18 @@ jobs:
           export PATH="${ROCQ_BIN}:${PATH}"
           echo "Using rocq from: $ROCQ_BIN"
           rocq compile --version
+          # Clone & build sibling public umst-formal Coq library so `../../umst-formal/Coq` (`UMSTFormal.*`) resolves.
+          if [ ! -d ../umst-formal ]; then
+            git clone --depth 1 https://github.com/tytolabs/umst-formal.git ../umst-formal
+          fi
+          (
+            cd ../umst-formal/Coq
+            git config --global --add safe.directory "$(pwd)/.."
+            grep -E '^-' _CoqProject > _CoqProject.all
+            git -C .. ls-files 'Coq/*.v' 'Coq/**/*.v' | sed 's#^Coq/##' | sort -u >> _CoqProject.all
+            rocq makefile -f _CoqProject.all -o Makefile.all
+            make -f Makefile.all -j2
+          )
           cd Coq
           # Every tracked .v, under the logical mappings of _CoqProject (a hand-picked list let 122 files go unchecked).
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
@@ -102,6 +114,11 @@ jobs:
       - name: agda-check (all Agda/ modules)
         run: |
           set -e
+          # Clone sibling public umst-formal so Agda/umst-formal-double-slit.agda-lib (`depend: standard-library, umst-formal`) resolves.
+          if [ ! -d ../umst-formal ]; then
+            git clone --depth 1 https://github.com/tytolabs/umst-formal.git ../umst-formal
+          fi
+          echo "$(cd ../umst-formal/Agda && pwd)/umst-formal.agda-lib" >> ~/.agda/libraries
           cd Agda
           # Every tracked .agda (a hand-picked list let 124 files go unchecked).
           git config --global --add safe.directory "$GITHUB_WORKSPACE"

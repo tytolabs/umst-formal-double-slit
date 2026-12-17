@@ -691,9 +691,9 @@ source, in [umst-formal][umst-formal], which this repository imports (Lean throu
 | Language | Files | Proved | Laws (over variables or hypotheses) | Closed computations | Open (sorry, admit, axiom, postulate) |
 |---|---:|---:|---:|---:|---:|
 | Lean | 55 | 571 | 557 | 14 | 0 |
-| Coq | 7 | 88 | 80 | 8 | 0 |
-| Agda | 6 | 87 | 86 | 1 | 0 |
-| Haskell | 16 | 113 checked | 113 | 0 | 0 |
+| Coq | 22 | 334 | 313 | 21 | 0 |
+| Agda | 21 | 172 | 167 | 5 | 0 |
+| Haskell | 34 | 113 checked | 113 | 0 | 0 |
 <!-- census:end -->
 
 ### Parity
@@ -705,7 +705,22 @@ source, in [umst-formal][umst-formal], which this repository imports (Lean throu
 | `knowing` | 34 | 34 | 34 | 34 | 34 |
 | `learning` | 3 | 3 | 3 | 3 | 3 |
 | `epistemic_galois` | 6 | 6 | 6 | 6 | 6 |
-| **all** | **68** | **68** | **68** | **68** | **68** |
+| `epistemic_schema` | 10 | 10 | 10 | 10 | 10 |
+| `compression_cost` | 6 | 6 | 6 | 6 | 6 |
+| `dpi` | 19 | 19 | 19 | 19 | 19 |
+| `epistemic_cert` | 5 | 5 | 5 | 5 | 5 |
+| `epistemic_sensing` | 30 | 30 | 30 | 30 | 30 |
+| `epistemic_bridge` | 14 | 14 | 14 | 14 | 14 |
+| `epistemic_cal_witness` | 2 | 2 | 2 | 2 | 2 |
+| `epistemic_contract` | 12 | 12 | 12 | 12 | 12 |
+| `epistemic_mi` | 13 | 13 | 13 | 13 | 13 |
+| `info_cost` | 8 | 8 | 8 | 8 | 8 |
+| `meas_cost` | 8 | 8 | 8 | 8 | 8 |
+| `erasure` | 26 | 26 | 26 | 26 | 26 |
+| `landauer_bound` | 19 | 19 | 19 | 19 | 19 |
+| `meas_chan` | 16 | 16 | 16 | 16 | 16 |
+| `info_entropy` | 15 | 15 | 15 | 15 | 15 |
+| **all** | **271** | **271** | **271** | **271** | **271** |
 
 0 entries are named absences, each with its reason in `formal_parity.json` (bound 0); `scripts/check_formal_parity.py` checks every named declaration exists.
 

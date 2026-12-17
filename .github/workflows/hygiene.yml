@@ -31,8 +31,16 @@ jobs:
         # FORMAL_GAPS.json does not list; regenerate with `python3 scripts/formal_gaps.py --emit FORMAL_GAPS.json`.
         run: python3 scripts/formal_gaps.py --check FORMAL_GAPS.json
 
-      - name: Constants modules and README table match constants/constants.json
-        run: python3 scripts/gen_constants.py --check
+      - name: Constants modules and README table match constants/constants.json (Rust constants-gen)
+        run: |
+          set -euo pipefail
+          if [ ! -d ../umst-formal ]; then
+            git clone --depth 1 https://github.com/tytolabs/umst-formal.git ../umst-formal
+          fi
+          if [ ! -d ../umst-manifold ]; then
+            git clone --depth 1 https://github.com/tytolabs/umst-manifold.git ../umst-manifold
+          fi
+          cargo run --locked -q --manifest-path ../umst-formal/Cargo.toml -p constants-gen -- --check --root .
 
       - name: Ground-state modules match chemistry/ground_states.json (cited NIST data)
         run: python3 scripts/gen_ground_states.py --check

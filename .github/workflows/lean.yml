@@ -68,10 +68,15 @@ jobs:
             echo "FAIL: sorry in a project module"; exit 1
           fi
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
       - name: Install Optional Sim Dependencies
         working-directory: ${{ github.workspace }}
         run: |
           set -e
+          python3 -m pip install --upgrade pip
           python3 -m pip install -r sim/requirements-optional.txt
 
       - name: Python sim + tests
